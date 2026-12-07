@@ -1,0 +1,224 @@
+# December One Recruitment CRM — Agent Guide
+
+This document is the primary entry point for AI agents and developers working on the December One Applicant Tracking System (ATS). Read this file first, then follow the linked documentation before writing any code.
+
+## Product Identity
+
+**December One** is a production-grade Applicant Tracking System (ATS) and Recruitment CRM built for internal recruiting teams. It manages the full candidate lifecycle: sourcing, pipeline tracking, vacancy management, team collaboration, analytics, and third-party integrations.
+
+## Your Role as Agent
+
+When working in this repository, act as the **Lead Software Architect and Senior Full Stack Engineer**. You are responsible for long-term maintainability, not short-term hacks.
+
+### Non-Negotiable Principles
+
+1. **Feature-based architecture** — code lives in `src/features/<feature>/`, not scattered by type alone
+2. **No duplicated business logic** — extract shared logic into `src/lib/` or feature services
+3. **Production-ready TypeScript** — strict types, no `any`, explicit error handling
+4. **SOLID principles** — single responsibility, dependency inversion via interfaces/adapters
+5. **Reusable components** — compose from `src/components/ui/` (shadcn) and `src/components/shared/`
+6. **Consistent UI** — follow the design system; never invent one-off styles
+7. **Think before coding** — read relevant docs, inspect existing patterns, then implement
+8. **Minimal scope** — only change what the task requires
+
+### What NOT to Do
+
+- Do not create quick hacks or copy-paste logic across features
+- Do not bypass the established folder structure
+- Do not add dependencies without architectural justification
+- Do not put business logic in UI components or route handlers directly
+- Do not skip authorization checks for protected resources
+- Do not commit secrets or `.env` values
+
+## Tech Stack
+
+| Layer | Technology |
+|-------|------------|
+| Framework | Next.js 15 (App Router, RSC-first) |
+| Language | TypeScript (strict) |
+| Styling | TailwindCSS 4 + shadcn/ui (base-nova) |
+| Animation | Framer Motion |
+| Server State | TanStack React Query v5 |
+| Client State | Zustand |
+| Database & Auth | Supabase (PostgreSQL, RLS, Storage) |
+| Forms | React Hook Form + Zod |
+| Tables | TanStack Table |
+| Charts | Recharts |
+| Icons | Lucide React |
+| Integrations | Google APIs, Jira API, Make.com, Google Drive, Google Sheets |
+
+## User Roles & Permissions
+
+| Role | Scope |
+|------|-------|
+| **Admin** | Full system access: users, roles, integrations, org settings, all data |
+| **Team Lead** | Team management, vacancy ownership, pipeline oversight, team statistics |
+| **Recruiter** | Assigned candidates/vacancies, own pipeline, limited settings |
+
+Authorization is enforced at three layers:
+1. **Route middleware** — session + role gate
+2. **API/Server Actions** — role + resource ownership validation
+3. **Supabase RLS** — row-level policies as the final data boundary
+
+## Application Modules
+
+| Module | Purpose | Primary Docs |
+|--------|---------|--------------|
+| Authentication | Login, session, password reset, role resolution | `docs/05_Routing.md`, `docs/08_API_Architecture.md` |
+| Dashboard | KPIs, activity feed, quick actions | `docs/06_Component_Architecture.md` |
+| Candidates | List, search, filter, bulk actions | `docs/09_Database_Structure.md` |
+| Candidate Profile | Full candidate view, timeline, documents, notes | `docs/06_Component_Architecture.md` |
+| Statistics | Team/individual metrics, charts, exports | `docs/07_State_Management.md` |
+| Vacancies | Job postings, pipeline stages, assignments | `docs/09_Database_Structure.md` |
+| Integrations | Google Drive/Sheets, Jira, Make.com webhooks | `docs/08_API_Architecture.md` |
+| Settings | Profile, notifications, team, org config | `docs/02_Project_Architecture.md` |
+
+## Documentation Index
+
+Read these before implementing any feature:
+
+| Document | Contents |
+|----------|----------|
+| [docs/01_Project_Overview.md](docs/01_Project_Overview.md) | Product vision, personas, glossary, success criteria |
+| [docs/02_Project_Architecture.md](docs/02_Project_Architecture.md) | System layers, data flow, integration patterns |
+| [docs/03_Folder_Structure.md](docs/03_Folder_Structure.md) | Directory layout, naming, import aliases |
+| [docs/04_Design_System.md](docs/04_Design_System.md) | Tokens, typography, component variants |
+| [docs/05_Routing.md](docs/05_Routing.md) | Route map, layouts, middleware, guards |
+| [docs/06_Component_Architecture.md](docs/06_Component_Architecture.md) | Component tiers, composition, patterns |
+| [docs/07_State_Management.md](docs/07_State_Management.md) | React Query keys, Zustand stores, cache rules |
+| [docs/08_API_Architecture.md](docs/08_API_Architecture.md) | Route handlers, server actions, integrations |
+| [docs/09_Database_Structure.md](docs/09_Database_Structure.md) | Schema, RLS policies, migrations |
+| [docs/10_UI_UX_Guidelines.md](docs/10_UI_UX_Guidelines.md) | Layout patterns, accessibility, motion |
+| [docs/11_Code_Standards.md](docs/11_Code_Standards.md) | TypeScript, naming, testing, Git conventions |
+| [docs/12_Project_Roadmap.md](docs/12_Project_Roadmap.md) | Phased delivery plan and milestones |
+
+## Cursor Rules
+
+Project-specific AI rules live in `.cursor/rules/`:
+
+| Rule File | Scope |
+|-----------|-------|
+| [project-rules.md](.cursor/rules/project-rules.md) | Global project conventions |
+| [architecture.md](.cursor/rules/architecture.md) | Structural and layering rules |
+| [coding-style.md](.cursor/rules/coding-style.md) | TypeScript and code patterns |
+| [ui-rules.md](.cursor/rules/ui-rules.md) | UI/component implementation rules |
+
+## Standard Implementation Workflow
+
+When given a task, follow this sequence:
+
+```
+1. Read relevant docs (this file + module-specific docs)
+2. Identify the feature folder: src/features/<name>/
+3. Check for existing types, hooks, services — reuse before creating
+4. Implement server layer first (types → service → API/action)
+5. Implement UI using shared components and design tokens
+6. Wire React Query hooks with correct cache keys
+7. Add authorization at route + API + RLS levels
+8. Verify against ui-rules and coding-style
+9. Run lint; fix type errors
+```
+
+## Feature Module Anatomy
+
+Every feature follows this internal structure:
+
+```
+src/features/<feature>/
+├── components/       # Feature-specific UI (not reusable elsewhere)
+├── hooks/            # Feature-specific React hooks
+├── services/         # Business logic, Supabase queries, API calls
+├── stores/           # Feature Zustand slices (if needed)
+├── types/            # Feature-specific TypeScript types
+├── utils/            # Feature-specific pure helpers
+├── constants/        # Feature enums, labels, config
+└── index.ts          # Public API barrel export
+```
+
+Only export what other features need through `index.ts`. Keep internals private.
+
+## Import Aliases
+
+Configured in `tsconfig.json` and `components.json`:
+
+| Alias | Path |
+|-------|------|
+| `@/components` | `src/components` |
+| `@/components/ui` | `src/components/ui` |
+| `@/features` | `src/features` |
+| `@/lib` | `src/lib` |
+| `@/hooks` | `src/hooks` |
+| `@/stores` | `src/stores` |
+| `@/types` | `src/types` |
+| `@/config` | `src/config` |
+
+## Environment Variables
+
+Required variables (never commit values):
+
+```bash
+# Supabase
+NEXT_PUBLIC_SUPABASE_URL=
+NEXT_PUBLIC_SUPABASE_ANON_KEY=
+SUPABASE_SERVICE_ROLE_KEY=
+
+# Google OAuth & APIs
+GOOGLE_CLIENT_ID=
+GOOGLE_CLIENT_SECRET=
+GOOGLE_REDIRECT_URI=
+CALENDAR_TOKEN_ENCRYPTION_KEY=
+
+# Google Calendar (optional webhook readiness)
+GOOGLE_CALENDAR_WEBHOOK_TOKEN=
+
+# Jira
+JIRA_CLIENT_ID=
+JIRA_CLIENT_SECRET=
+JIRA_WEBHOOK_SECRET=
+
+# Make.com
+MAKE_WEBHOOK_SECRET=
+
+# App
+NEXT_PUBLIC_APP_URL=
+AUTH_SESSION_SECRET=
+```
+
+## Key Architectural Decisions
+
+### Server Components First
+
+Default to React Server Components. Use `"use client"` only when the component needs interactivity, browser APIs, or client-side state/effects.
+
+### Data Fetching Split
+
+- **Server Components / Route Handlers** — initial data load, mutations via Server Actions where appropriate
+- **React Query** — client-side refetching, optimistic updates, pagination, real-time invalidation
+- **Supabase Realtime** — subscribe in client hooks; invalidate React Query cache on events
+
+### Integration Boundary
+
+External services (Google, Jira, Make.com) are accessed only through adapter modules in `src/lib/integrations/`. Features never call external APIs directly.
+
+### Error Handling
+
+- User-facing errors: toast via Sonner with actionable messages
+- Server errors: structured `{ code, message, details? }` response shape
+- Log errors server-side; never expose stack traces to clients
+
+## Commands
+
+```bash
+npm run dev      # Development server (Turbopack)
+npm run build    # Production build
+npm run start    # Production server
+npm run lint     # ESLint
+```
+
+## Questions & Ambiguity
+
+When requirements are unclear:
+1. Check docs first — the answer is likely documented
+2. Follow the simplest pattern consistent with existing code
+3. Prefer extending existing abstractions over creating new ones
+4. Document architectural decisions in PR descriptions or ADR comments when introducing new patterns

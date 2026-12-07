@@ -1,0 +1,3698 @@
+{
+  "common": {
+    "actions": {
+      "save": "Save Changes",
+      "saveShort": "Save",
+      "cancel": "Cancel",
+      "confirm": "Confirm",
+      "clearFilters": "Clear Filters",
+      "viewAll": "View all",
+      "refresh": "Refresh",
+      "logOut": "Log out",
+      "create": "Create",
+      "add": "Add",
+      "edit": "Edit",
+      "close": "Close",
+      "view": "View",
+      "creating": "Creating…",
+      "signingIn": "Signing in…",
+      "createTask": "Create Task",
+      "createPosition": "Create Position",
+      "editing": "Editing"
+    },
+    "search": {
+      "label": "Search",
+      "clear": "Clear search",
+      "placeholder": "Search candidates, positions, recruiters, tasks..."
+    },
+    "empty": {
+      "noResults": "No results found",
+      "page": "Page",
+      "noDocuments": "No documents uploaded.",
+      "emDash": "—"
+    },
+    "never": "Never",
+    "password": {
+      "show": "Show password",
+      "hide": "Hide password"
+    },
+    "pagination": {
+      "displaying": "Displaying {start}–{end} of {total} users",
+      "candidatesDisplaying": "Displaying {start}–{end} of {total} candidates",
+      "previous": "Previous",
+      "next": "Next",
+      "previousPage": "Previous page",
+      "nextPage": "Next page"
+    },
+    "copy": {
+      "name": "Name",
+      "phone": "Phone",
+      "nameCopied": "{label} copied",
+      "copyName": "Copy Name",
+      "copyPhone": "Copy Phone",
+      "copy": "Copy",
+      "openProfile": "Open Profile",
+      "clipboard": "Copied to clipboard",
+      "failed": "Unable to copy to clipboard"
+    },
+    "aria": {
+      "openNavigation": "Open navigation menu",
+      "userMenu": "User menu",
+      "mainNavigation": "Main navigation",
+      "navigation": "Navigation",
+      "closePreview": "Close preview",
+      "markComplete": "Mark \"{title}\" as complete",
+      "uploadAvatar": "Upload avatar",
+      "globalSearch": "Open global search",
+      "downloadDocument": "Download {label}",
+      "candidateQuickPreview": "Candidate quick preview",
+      "pipelineCandidatePreview": "Pipeline candidate preview",
+      "togglePermission": "Toggle {permission}",
+      "notifications": "Notifications",
+      "unread": "Unread"
+    },
+    "labels": {
+      "candidate": "Candidate",
+      "recruiter": "Recruiter",
+      "position": "Position",
+      "status": "Status",
+      "priority": "Priority",
+      "deadline": "Deadline",
+      "description": "Description",
+      "email": "Email",
+      "phone": "Phone",
+      "role": "Role",
+      "department": "Department",
+      "name": "Name",
+      "actions": "Actions",
+      "timeline": "Timeline",
+      "language": "Language",
+      "timezone": "Timezone",
+      "theme": "Theme",
+      "teamLead": "Team Lead",
+      "lastLogin": "Last Login",
+      "stage": "Stage",
+      "riskLevel": "Risk Level",
+      "createdDate": "Created Date",
+      "new": "New",
+      "fullName": "Full Name",
+      "age": "Age",
+      "city": "City",
+      "district": "District",
+      "availableFrom": "Available From",
+      "currentStage": "Current Stage",
+      "risk": "Risk",
+      "documents": "Documents",
+      "hiringManager": "Hiring Manager",
+      "startDate": "Start Date",
+      "requirements": "Requirements",
+      "notes": "Notes",
+      "currency": "Currency",
+      "salaryFrom": "Salary From",
+      "salaryTo": "Salary To",
+      "hiringGoal": "Hiring Goal",
+      "currentHired": "Current Hired",
+      "positionName": "Position Name",
+      "unread": "Unread",
+      "keywords": "Keywords"
+    }
+  },
+  "navigation": {
+    "dashboard": "Dashboard",
+    "candidates": "Candidates",
+    "pipeline": "Pipeline",
+    "positions": "Positions",
+    "tasks": "Tasks",
+    "activity": "Activity Feed",
+    "statistics": "Statistics",
+    "integrations": "Integrations",
+    "users": "Users",
+    "settings": "Settings",
+    "notifications": "Notifications",
+    "myProfile": "My Profile",
+    "profile": "Profile",
+    "analytics": "Analytics",
+    "calendar": "Calendar",
+    "xray": "X-Ray",
+    "departments": "Departments",
+    "dataCenter": "Data Center",
+    "applications": "Applications",
+    "system": "System",
+    "roles": "Roles",
+    "audit": "Audit Log"
+  },
+  "layout": {
+    "workspaceName": "December One Workspace",
+    "productTagline": "Recruitment CRM",
+    "themeToggleSoon": "Theme toggle (coming soon)",
+    "homeAria": "{name} home",
+    "switchToDarkTheme": "Switch to dark theme",
+    "switchToLightTheme": "Switch to light theme",
+    "activeBase": "Active Base",
+    "activeBaseAria": "Choose the active candidate base"
+  },
+  "auth": {
+    "login": {
+      "title": "Welcome back",
+      "subtitle": "Sign in to your December One workspace",
+      "email": "Email",
+      "password": "Password",
+      "rememberMe": "Remember me",
+      "forgotPassword": "Forgot password?",
+      "submit": "Sign in",
+      "secureAccess": "Secure access",
+      "demoAccounts": "Demo accounts",
+      "passwordHint": "Password for all accounts:",
+      "invalidCredentials": "Invalid email or password",
+      "invalidCredentialsHint": "Use a demo account below to sign in.",
+      "emailPlaceholder": "you@company.com",
+      "passwordPlaceholder": "Enter your password",
+      "mainAria": "Sign in"
+    },
+    "brand": {
+      "headline": "Hire smarter.",
+      "headlineAccent": "Move faster.",
+      "description": "The applicant tracking system built for modern recruiting teams.",
+      "securityNote": "Enterprise-grade security & role-based access",
+      "ariaLabel": "Company branding"
+    },
+    "guard": {
+      "checkingSession": "Checking your session…"
+    },
+    "accessDenied": {
+      "badge": "Restricted area",
+      "title": "Access denied",
+      "description": "You don't have permission to view this page. Contact your administrator if you believe this is a mistake.",
+      "requiredAccess": "Required access:",
+      "backToDashboard": "Back to Dashboard",
+      "accountSettings": "Account Settings",
+      "routeRestricted": "{label} access restricted",
+      "roleRestricted": "This page is limited to specific roles within your organization.",
+      "permissionRestricted": "You do not have the permissions required to open {label}."
+    },
+    "roles": {
+      "admin": "Admin",
+      "team_lead": "Team Lead",
+      "recruiter": "Recruiter",
+      "super_admin": "Super Administrator",
+      "hiring_manager": "Hiring Manager"
+    },
+    "permissions": {
+      "view_candidates": "View Candidates",
+      "edit_candidates": "Edit Candidates",
+      "delete_candidates": "Delete Candidates",
+      "create_positions": "Create Positions",
+      "manage_users": "Manage Users",
+      "view_statistics": "View Statistics",
+      "assign_tasks": "Assign Tasks",
+      "manage_integrations": "Manage Integrations",
+      "edit_positions": "Edit Positions",
+      "use_bridge": "Use DEC ONE Bridge",
+      "use_xray": "Use X-Ray Search",
+      "view_positions": "View Positions",
+      "manage_roles": "Manage Roles",
+      "impersonate_users": "Impersonate Users",
+      "view_system_status": "View System Status",
+      "view_system_logs": "View System Logs",
+      "manage_system_settings": "Manage System Settings",
+      "view_candidate_pii": "View Candidate PII",
+      "access_dashboard": "Access Dashboard",
+      "create_candidates": "Create Candidates",
+      "change_candidate_stage": "Change Candidate Stage",
+      "assign_candidate_owner": "Assign Candidate Owner",
+      "export_candidates": "Export Candidates",
+      "access_pipeline": "Access Pipeline",
+      "access_applications": "Access Applications",
+      "access_tasks": "Access Tasks",
+      "access_activity": "Access Activity",
+      "access_settings": "Access Settings",
+      "view_audit_log": "View Audit Log",
+      "view_calendar": "View Calendar",
+      "view_team_calendars": "View Team Calendars",
+      "create_meetings": "Schedule Meetings",
+      "edit_meetings": "Edit Meetings",
+      "cancel_meetings": "Cancel Meetings",
+      "manage_calendar_connections": "Manage Calendar Connections",
+      "manage_external_people": "Manage External Participants",
+      "view_analytics": "View Analytics",
+      "view_recruiter_analytics": "View Recruiter Analytics",
+      "view_department_analytics": "View Department Analytics",
+      "create_report_templates": "Create Report Templates",
+      "edit_report_templates": "Edit Report Templates",
+      "delete_report_templates": "Delete Report Templates",
+      "create_reports": "Create Reports",
+      "edit_reports": "Edit Reports",
+      "export_reports": "Export Reports"
+    },
+    "permissionDescriptions": {
+      "view_candidates": "Browse and open candidate profiles in the pipeline.",
+      "edit_candidates": "Update candidate records, notes, and recruitment data.",
+      "delete_candidates": "Remove candidates from the recruitment database.",
+      "create_positions": "Create and manage open job positions.",
+      "manage_users": "Invite users, assign roles, and manage team access.",
+      "view_statistics": "Access recruitment analytics and performance reports.",
+      "assign_tasks": "Create and assign recruitment tasks to team members.",
+      "manage_integrations": "Configure Google, Jira, Make.com, and other integrations.",
+      "edit_positions": "Update job position details and status.",
+      "use_bridge": "Create and manage a personal API key for the DEC ONE Bridge browser extension.",
+      "use_xray": "Run X-Ray sourcing queries and manage your own search history.",
+      "view_positions": "Browse job positions relevant to the hiring process.",
+      "manage_roles": "View roles and configure module access for account types.",
+      "impersonate_users": "Open a temporary, audited view as another user.",
+      "view_system_status": "Inspect ATS health, availability, and technical settings.",
+      "view_system_logs": "Review technical events and system errors.",
+      "manage_system_settings": "Control system parameters and functional module availability.",
+      "view_candidate_pii": "Access candidate personal data for technical diagnostics.",
+      "access_dashboard": "Open the main dashboard.",
+      "create_candidates": "Add new candidate profiles.",
+      "change_candidate_stage": "Move candidates between pipeline stages.",
+      "assign_candidate_owner": "Reassign candidate ownership.",
+      "export_candidates": "Export candidate lists and reports.",
+      "access_pipeline": "Open the visual recruitment pipeline.",
+      "access_applications": "Review incoming applications.",
+      "access_tasks": "Open and manage recruitment tasks.",
+      "access_activity": "View the workspace activity feed.",
+      "access_settings": "Open workspace settings.",
+      "view_audit_log": "Review access-control changes and administrative actions.",
+      "view_calendar": "Open the recruiting calendar and your own meetings.",
+      "view_team_calendars": "See meetings organized by other recruiters and team members.",
+      "create_meetings": "Create meetings for candidates and vacancies.",
+      "edit_meetings": "Reschedule and update meetings you are allowed to manage.",
+      "cancel_meetings": "Cancel meetings you are allowed to manage.",
+      "manage_calendar_connections": "Connect and disconnect Google Calendar accounts used for scheduling.",
+      "manage_external_people": "Maintain external participants who do not have an ATS account.",
+      "view_analytics": "Open the analytics workspace and recruitment dashboards.",
+      "view_recruiter_analytics": "Review recruiting performance metrics by recruiter.",
+      "view_department_analytics": "Review recruiting performance metrics by department.",
+      "create_report_templates": "Create reusable templates for analytics reports.",
+      "edit_report_templates": "Update existing analytics report templates.",
+      "delete_report_templates": "Remove analytics report templates.",
+      "create_reports": "Generate reports from recruitment analytics.",
+      "edit_reports": "Update and rerun generated analytics reports.",
+      "export_reports": "Export analytics reports to CSV, Excel, or PDF."
+    },
+    "validation": {
+      "emailRequired": "Email is required",
+      "emailInvalid": "Enter a valid email address",
+      "passwordRequired": "Password is required"
+    }
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "subtitle": "Recruitment Control Center",
+    "greeting": {
+      "fallbackName": "Recruiter",
+      "welcome": "Good to see you, {name}",
+      "roleBadge": "{role} view",
+      "subtitle": {
+        "default": "Your personalized recruitment overview.",
+        "recruiter": "Your pipeline, tasks, and interviews for today.",
+        "team_lead": "Team performance and hiring funnel at a glance.",
+        "admin": "System-wide overview of users, vacancies, and activity.",
+        "super_admin": "Technical health, users, and integrations at a glance.",
+        "hiring_manager": "Your vacancies, candidates, and interviews."
+      }
+    },
+    "quickActions": {
+      "newCandidate": "New Candidate",
+      "createTask": "Create Task",
+      "scheduleInterview": "Schedule Interview",
+      "createVacancy": "Create Vacancy"
+    },
+    "customize": {
+      "hint": "Customize widget order and visibility on your dashboard.",
+      "editingHint": "Reorder or hide widgets. Changes save automatically.",
+      "customize": "Customize",
+      "done": "Done",
+      "reset": "Reset layout",
+      "widgetList": "Widgets",
+      "moveUp": "Move up",
+      "moveDown": "Move down",
+      "hideWidget": "Hide widget",
+      "showWidget": "Show widget",
+      "hiddenHint": "Hidden widgets stay saved in your preferences and can be shown again anytime.",
+      "widgets": {
+        "quickActions": "Quick Actions",
+        "todaysTasks": "Today's Tasks",
+        "todaysInterviews": "Today's Interviews",
+        "myPipeline": "My Pipeline",
+        "hiringProgress": "Hiring Progress",
+        "newCandidates": "New Candidates",
+        "hotCandidates": "Hot Candidates",
+        "securityCheckQueue": "Security Check Queue",
+        "recentActivity": "Recent Activity",
+        "teamPerformance": "Team Performance",
+        "recruiterWorkload": "Recruiter Workload",
+        "hiringFunnel": "Hiring Funnel",
+        "openVacancies": "Open Vacancies",
+        "tasksAttention": "Tasks Requiring Attention",
+        "teamActivity": "Latest Team Activity",
+        "systemOverview": "System Overview",
+        "usersOverview": "Users",
+        "departmentsOverview": "Departments",
+        "vacanciesOverview": "Vacancies",
+        "candidatesOverview": "Candidates",
+        "tasksOverview": "Tasks",
+        "integrationsOverview": "Integrations",
+        "latestActivity": "Latest Activity"
+      }
+    },
+    "sections": {
+      "quickActions": {
+        "title": "Quick Actions",
+        "description": "Jump into common recruitment workflows"
+      },
+      "todaysTasks": {
+        "title": "Today's Tasks",
+        "description": "Priority actions for your day"
+      },
+      "todaysInterviews": {
+        "title": "Today's Interviews",
+        "description": "Scheduled interviews for today"
+      },
+      "myPipeline": {
+        "title": "My Pipeline",
+        "description": "Candidates assigned to you by stage"
+      },
+      "hiringProgress": {
+        "title": "Hiring Progress",
+        "description": "Active vacancies and remaining hires"
+      },
+      "newCandidates": {
+        "title": "New Candidates",
+        "description": "Recently added to your pipeline"
+      },
+      "hotCandidates": {
+        "title": "Hot Candidates",
+        "description": "High-priority candidates needing action"
+      },
+      "securityCheckQueue": {
+        "title": "Security Check Queue",
+        "description": "Candidates awaiting clearance"
+      },
+      "recentActivity": {
+        "title": "Recent Activity",
+        "description": "Latest updates across your workspace"
+      },
+      "teamPerformance": {
+        "title": "Team Performance",
+        "description": "Key hiring metrics for your team"
+      },
+      "recruiterWorkload": {
+        "title": "Recruiter Workload",
+        "description": "Active load across recruiters",
+        "candidates": "candidates",
+        "tasks": "tasks",
+        "applications": "applications",
+        "interviews": "interviews"
+      },
+      "hiringFunnel": {
+        "title": "Hiring Funnel",
+        "description": "Pipeline conversion by stage"
+      },
+      "openVacancies": {
+        "title": "Open Vacancies",
+        "description": "Active hiring needs across departments"
+      },
+      "tasksAttention": {
+        "title": "Tasks Requiring Attention",
+        "description": "{count} items need action"
+      },
+      "teamActivity": {
+        "title": "Latest Team Activity",
+        "description": "Recent actions from your team"
+      },
+      "systemOverview": {
+        "title": "System Overview",
+        "description": "Organization-wide recruitment snapshot"
+      },
+      "usersOverview": {
+        "title": "Users",
+        "description": "Team members and role distribution"
+      },
+      "departmentsOverview": {
+        "title": "Departments",
+        "description": "Organizational structure overview"
+      },
+      "vacanciesOverview": {
+        "title": "Vacancies",
+        "description": "Open positions and hiring urgency"
+      },
+      "candidatesOverview": {
+        "title": "Candidates",
+        "description": "Pipeline volume and active stages"
+      },
+      "tasksOverview": {
+        "title": "Tasks",
+        "description": "Open recruitment tasks and deadlines"
+      },
+      "integrationsOverview": {
+        "title": "Integrations",
+        "description": "Connected services and sync status"
+      },
+      "latestActivity": {
+        "title": "Latest Activity",
+        "description": "Recent events across the workspace"
+      },
+      "referralsOverview": {
+        "title": "Recommendations",
+        "description": "Referral pipeline health at a glance"
+      },
+      "referrals": {
+        "new": {
+          "title": "New Recommendations",
+          "description": "Awaiting recruiter review"
+        },
+        "converted": {
+          "title": "Converted Today",
+          "description": "Recommendations added to pipeline today"
+        },
+        "duplicates": {
+          "title": "Duplicates",
+          "description": "Matches with existing candidates"
+        }
+      },
+      "needAttention": {
+        "title": "Need Attention",
+        "description": "{count} items need action"
+      },
+      "upcomingInterviews": {
+        "title": "Upcoming Interviews",
+        "description": "Scheduled for today"
+      },
+      "recruitmentFunnel": {
+        "title": "Recruitment Funnel",
+        "description": "Pipeline conversion by stage"
+      },
+      "recentCandidates": {
+        "title": "Recent Candidates",
+        "description": "Latest activity across your pipeline"
+      },
+      "empty": {
+        "noTasks": "No active tasks right now."
+      }
+    },
+    "empty": {
+      "noTasks": "No active tasks right now."
+    },
+    "interviewStatus": {
+      "scheduled": "Scheduled",
+      "in_progress": "In progress",
+      "completed": "Completed",
+      "cancelled": "Cancelled"
+    },
+    "securityStatus": {
+      "pending": "Pending",
+      "in_review": "In review",
+      "escalated": "Escalated"
+    },
+    "integrationStatus": {
+      "connected": "Connected",
+      "warning": "Needs attention",
+      "disconnected": "Disconnected",
+      "lastSync": "Last sync {time}"
+    },
+    "needAttentionCard": {
+      "title": "Items needing action",
+      "description": "Review and resolve promptly"
+    },
+    "stats": {
+      "candidates": "Candidates",
+      "openPositions": "Open Positions",
+      "tasks": "Tasks",
+      "todaysInterviews": "Today's Interviews"
+    },
+    "taskStatus": {
+      "pending": "Pending",
+      "in_progress": "In Progress",
+      "scheduled": "Scheduled",
+      "completed": "Completed"
+    }
+  },
+  "candidates": {
+    "title": "Candidates",
+    "subtitle": "Manage and track every recruitment candidate.",
+    "addCandidate": "Add Candidate",
+    "createCandidate": "Create Candidate",
+    "drawer": {
+      "title": "Add Candidate",
+      "description": "Create a new candidate and add them to the pipeline.",
+      "placeholders": {
+        "fullName": "Olena Kovalenko",
+        "phone": "+380 67 123 4567",
+        "email": "olena.kovalenko@email.ua",
+        "selectPosition": "Select position",
+        "selectRecruiter": "Select recruiter",
+        "notes": "Additional notes about the candidate..."
+      },
+      "resume": {
+        "title": "Resume (optional)",
+        "select": "Attach a PDF, DOC or DOCX",
+        "hint": "PDF, DOC or DOCX up to 5 MB.",
+        "remove": "Remove resume",
+        "invalidType": "Only PDF, DOC and DOCX files are supported.",
+        "tooLarge": "The file is larger than 5 MB.",
+        "readFailed": "Could not read the file."
+      }
+    },
+    "validation": {
+      "fullNameRequired": "Full name is required",
+      "minAge": "Minimum age is 18",
+      "maxAge": "Maximum age is 70",
+      "phoneRequired": "Phone number is required",
+      "emailRequired": "Valid email is required",
+      "positionRequired": "Position is required",
+      "recruiterRequired": "Recruiter is required",
+      "cityRequired": "City is required",
+      "districtRequired": "District is required",
+      "availableFromRequired": "Available from date is required"
+    },
+    "timeline": {
+      "title": "Activity Timeline",
+      "description": "Complete history of recruitment events for this candidate",
+      "searchPlaceholder": "Search timeline...",
+      "searchAria": "Search timeline",
+      "showMore": "Show More",
+      "showLess": "Show Less",
+      "empty": {
+        "title": "No events found.",
+        "description": "Try adjusting filters or search terms."
+      },
+      "filters": {
+        "all": "All",
+        "recruitment": "Recruitment",
+        "security": "Security",
+        "documents": "Documents",
+        "automation": "Automation"
+      }
+    },
+    "table": {
+      "fullName": "Full Name",
+      "age": "Age",
+      "phone": "Phone",
+      "position": "Position",
+      "recruiter": "Recruiter",
+      "currentStage": "Current Stage",
+      "risk": "Risk",
+      "created": "Created",
+      "actions": "Actions",
+      "fullNameEn": "Full Name (English)",
+      "columns": "Columns",
+      "customize": "Customize columns",
+      "visibility": "Visible columns",
+      "order": "Column order",
+      "reorderHint": "Drag to reorder. Hidden columns stay saved.",
+      "reset": "Reset columns",
+      "dragHandle": "Drag {column}",
+      "minOne": "At least one column must stay visible",
+      "editColumns": "Edit columns",
+      "doneEditing": "Done",
+      "restoreColumn": "Add column",
+      "hiddenColumns": "Hidden columns",
+      "hideColumn": "Hide {column}",
+      "dragColumn": "Drag {column}",
+      "new": "New"
+    },
+    "empty": {
+      "title": "No candidates match your search",
+      "description": "Try adjusting your filters or search terms. You can also add a new candidate to get started."
+    },
+    "preview": {
+      "title": "Candidate preview",
+      "openProfile": "Open Profile",
+      "copyName": "Copy Name",
+      "copyPhone": "Copy Phone",
+      "ariaLabel": "Candidate quick preview",
+      "openSourceProfile": "Open source profile",
+      "sourceProfile": "Source profile"
+    },
+    "toast": {
+      "added": "{name} added to candidates",
+      "duplicateBlocked": "Duplicate detected — {name} already exists",
+      "createFailed": "Could not create the candidate"
+    },
+    "profile": {
+      "notFound": {
+        "title": "Candidate not found",
+        "description": "This profile may have been removed or the link is invalid.",
+        "back": "Back to Candidates"
+      },
+      "toast": {
+        "pipelineUpdated": "Pipeline updated · added to Activity Timeline",
+        "statusUpdated": "Status updated · added to Activity Timeline",
+        "referralUpdated": "Referral information updated · added to Activity Timeline",
+        "changesSaved": "Changes saved",
+        "rejected": "Candidate rejected · added to Activity Timeline",
+        "securityCheckRequired": "Send the candidate to a security check first",
+        "deleted": "Candidate deleted"
+      },
+      "sections": {
+        "recruitmentProgress": {
+          "title": "Recruitment Progress",
+          "description": "Current stage in the hiring pipeline"
+        },
+        "personalInfo": "Personal Information",
+        "recruitmentInfo": "Recruitment Information",
+        "referral": {
+          "title": "Referral Information",
+          "description": "Track how this candidate entered the pipeline"
+        },
+        "riskAssessment": "Risk Assessment",
+        "riskLevel": "Risk Level",
+        "riskReasons": "Risk Reasons",
+        "documents": {
+          "title": "Documents",
+          "description": "Uploaded candidate documents"
+        },
+        "cvExperience": "CV / Experience",
+        "recruiterNotes": "Recruiter Notes",
+        "candidateSummary": {
+          "title": "Candidate Summary",
+          "description": "Key profile details and current recruitment status",
+          "name": "Name",
+          "nameEn": "Name (English)",
+          "nameEnAuto": "Auto-transliterated",
+          "nameEnManual": "Edited manually",
+          "phone": "Phone",
+          "age": "Age",
+          "position": "Position",
+          "recruiter": "Recruiter",
+          "sourceProfile": "Source profile",
+          "risk": "Risk",
+          "currentStatus": "Current Status"
+        }
+      },
+      "notesPlaceholder": "Add recruiter notes...",
+      "noNotes": "No notes added yet.",
+      "backToCandidates": "Back to Candidates",
+      "currentStage": "Current Stage",
+      "stageHistory": "Stage history",
+      "stageHistoryHidden": "Hidden ({count})",
+      "stageHistoryShowLess": "Collapse",
+      "stageMoveHint": "Select a stage to move the candidate",
+      "rejection": {
+        "button": "Reject",
+        "title": "Rejection reason",
+        "description": "Choose a reason to move the candidate to «Rejected».",
+        "reasons": {
+          "notSuitable": "Not a fit",
+          "declined": "Declined",
+          "noResponse": "No response",
+          "securityFailed": "Failed security check",
+          "counterOffer": "Counter offer"
+        }
+      },
+      "editing": "Editing",
+      "interactions": {
+        "types": {
+          "profile_updated": "Profile updated",
+          "candidate_created": "Candidate created",
+          "stage_changed": "Stage changed",
+          "base_changed": "Base changed",
+          "comment_added": "Comment added",
+          "comment_updated": "Comment updated",
+          "comment_deleted": "Comment deleted",
+          "resume_uploaded": "Resume uploaded",
+          "keyword_added": "Keyword added",
+          "keyword_updated": "Keyword updated",
+          "keyword_removed": "Keyword removed"
+        },
+        "title": "Interaction history",
+        "description": "Base, comments and the full action history for this candidate.",
+        "base": "Candidate base",
+        "stageAtCreation": "Creation stage",
+        "keywords": "Keywords",
+        "keywordPlaceholder": "Add a keyword",
+        "addKeyword": "Add",
+        "removeKeyword": "Remove {keyword}",
+        "addComment": "New comment",
+        "commentPlaceholder": "Write a comment…",
+        "saveComment": "Save comment",
+        "history": "Interaction history",
+        "stageHistory": "Stage history",
+        "empty": "No interactions yet.",
+        "stage": "Stage",
+        "toast": {
+          "baseChanged": "Candidate base updated",
+          "commentAdded": "Comment added"
+        },
+        "errors": {
+          "saveFailed": "Could not save changes."
+        }
+      },
+      "addedFrom": "Added from",
+      "origins": {
+        "manual": "Manual",
+        "cv": "CV upload",
+        "utility": "Utility",
+        "googleForms": "Google Forms",
+        "googleSheets": "Google Sheets",
+        "application": "Application",
+        "linkedin": "LinkedIn",
+        "workUa": "Work.ua",
+        "djinni": "Djinni",
+        "referral": "Referral",
+        "telegram": "Telegram",
+        "website": "Website",
+        "other": "Other",
+        "custom": "Other source",
+        "unknown": "Unknown"
+      },
+      "restricted": {
+        "title": "Limited candidate profile",
+        "description": "This candidate is managed by another recruiter. Only the candidate name and recruiter are available."
+      },
+      "recommend": {
+        "sectionTitle": "Recommend",
+        "sectionDescription": "Share this candidate with another vacancy or team.",
+        "sectionHint": "Create a recommendation from the candidate profile — the details are prefilled automatically.",
+        "button": "Recommend",
+        "title": "Recommend candidate",
+        "description": "The candidate will appear in the recommendations list and become available to the team.",
+        "candidate": "Candidate",
+        "phone": "Phone",
+        "phoneRequired": "Add the candidate phone before recommending.",
+        "recommendedBy": "Recommended by",
+        "position": "Vacancy",
+        "positionPlaceholder": "Select a vacancy",
+        "comment": "Comment",
+        "commentPlaceholder": "Why are you recommending this candidate?",
+        "submit": "Create recommendation",
+        "success": "Recommendation created",
+        "error": "Failed to create the recommendation"
+      },
+      "delete": {
+        "button": "Delete",
+        "title": "Delete candidate?",
+        "description": "Remove {name} from the pipeline. This action cannot be undone.",
+        "confirm": "Delete candidate"
+      },
+      "rejected": "Rejected",
+      "current": "Current stage",
+      "completed": "Completed"
+    },
+    "referral": {
+      "badge": {
+        "label": "Referral: {name}"
+      },
+      "fields": {
+        "source": "Candidate Source",
+        "employeeName": "Referral Employee Name",
+        "department": "Referral Department",
+        "notes": "Referral Notes"
+      },
+      "placeholders": {
+        "source": "Select source",
+        "employeeName": "Enter employee name",
+        "department": "Select department",
+        "notes": "Optional notes about this referral…"
+      },
+      "filters": {
+        "source": "Source"
+      },
+      "sources": {
+        "work_ua": "Work.ua",
+        "linkedin": "LinkedIn",
+        "djinni": "Djinni",
+        "referral": "Referral",
+        "telegram": "Telegram",
+        "website": "Website",
+        "other": "Other"
+      }
+    },
+    "documents": {
+      "downloaded": "{label} downloaded",
+      "empty": {
+        "title": "No documents uploaded",
+        "description": "Upload CV, passport, and other required files to complete the candidate profile."
+      },
+      "required": {
+        "title": "Required Documents",
+        "description": "Track mandatory files for this candidate."
+      },
+      "status": {
+        "uploaded": "Uploaded",
+        "missing": "Missing",
+        "pending": "Pending"
+      },
+      "types": {
+        "cv": "CV",
+        "passport": "Passport",
+        "tax_number": "Tax Number (photo)",
+        "reserve_plus": "Reserve+",
+        "military_id": "Military ID",
+        "certificate": "Certificate",
+        "other": "Other"
+      },
+      "actions": {
+        "replace": "Replace",
+        "deleteAria": "Delete {label}"
+      },
+      "upload": {
+        "title": "Upload Document",
+        "replaceTitle": "Replace Document",
+        "description": "Add a new file to the candidate profile.",
+        "replaceDescription": "Replace the existing file while keeping the document type.",
+        "chooseType": "What are you uploading?",
+        "chooseTypeDescription": "Select a document type to continue.",
+        "changeType": "Change type",
+        "documentType": "Document Type",
+        "file": "File",
+        "filePlaceholder": "Choose PDF or image file",
+        "filePlaceholderPassport": "Choose one or more photos",
+        "filePlaceholderTaxNumber": "Choose a tax number photo",
+        "filePlaceholderReservePlus": "Choose a Reserve+ PDF",
+        "fileHint": "PDF, JPG, PNG, WEBP · max 5 MB",
+        "fileHintPassport": "JPG, PNG, WEBP · select multiple photos; they are compressed automatically",
+        "fileHintTaxNumber": "One photo: JPG, PNG, WEBP · max 5 MB",
+        "fileHintReservePlus": "One Reserve+ PDF · eVOD_ files are recognized automatically",
+        "notes": "Notes",
+        "notesPlaceholder": "Optional notes about this document…",
+        "uploadedByHint": "Will be recorded as uploaded by {name}.",
+        "submit": "Upload",
+        "selectedFiles": "Selected files: {count}",
+        "errors": {
+          "invalidType": "Only PDF and image files are supported.",
+          "invalidPassportType": "Only JPG, PNG, WEBP or GIF photos are supported for a passport.",
+          "invalidTaxNumberType": "A tax number needs one JPG, PNG, WEBP or GIF photo.",
+          "invalidReservePlusType": "A Reserve+ document needs one PDF file.",
+          "tooLarge": "File must be 5 MB or smaller.",
+          "photoTooLarge": "Each photo must be 30 MB or smaller.",
+          "tooManyPhotos": "You can select up to {count} photos.",
+          "compressionFailed": "Could not compress the photos to 5 MB. Try smaller files.",
+          "fileRequired": "Select a file to upload.",
+          "uploadFailed": "Unable to upload document. Try again.",
+          "invalidCvType": "Only PDF, DOCX and TXT files are supported for a CV."
+        },
+        "fileHintCv": "CV: PDF, DOCX or TXT up to 5 MB. Scanned PDFs are recognized locally."
+      },
+      "preview": {
+        "uploadedOn": "Uploaded {date}",
+        "uploadedBy": "Uploaded by {name}",
+        "notes": "Notes: {text}",
+        "download": "Download",
+        "legacyPlaceholder": "Preview is unavailable for legacy mock documents. Download to export a placeholder file.",
+        "unsupportedPreview": "Preview is not available for this file type. Use download instead."
+      },
+      "delete": {
+        "title": "Delete document?",
+        "description": "Remove \"{label}\" from this candidate profile. This action cannot be undone.",
+        "confirm": "Delete"
+      },
+      "toast": {
+        "uploaded": "{label} uploaded",
+        "replaced": "{label} replaced",
+        "deleted": "{label} deleted",
+        "deleteFailed": "Unable to delete document",
+        "cvEnriched": "CV details added to the candidate profile",
+        "cvNoChanges": "No new CV details to add",
+        "cvParseFailed": "Could not read this CV. The file was saved, but no details were extracted.",
+        "cvNoText": "No readable text found in this CV. The file was saved, but no details were extracted.",
+        "reserveEnriched": "Reserve+ details added to the candidate profile",
+        "reserveNoChanges": "No new Reserve+ details to add",
+        "reserveParseFailed": "Could not read this Reserve+ document. The file was saved, but no details were extracted.",
+        "reserveNoText": "No readable text found in this Reserve+ document. The file was saved, but no details were extracted."
+      }
+    },
+    "automation": {
+      "actions": {
+        "title": "Recruitment Actions",
+        "description": "Trigger recruitment workflows prepared for Make automation",
+        "securityCheck": {
+          "label": "Send to Security Check",
+          "description": "Create Jira task via Make automation",
+          "completed": "Security Check Created",
+          "approved": "Security Check Approved",
+          "approve": "Approve Security Check",
+          "approveSuccess": "Security check approved",
+          "approveError": "Unable to approve security check",
+          "reject": "Security check failed",
+          "rejectSuccess": "Candidate moved to «Rejected»",
+          "rejectError": "Unable to record the negative result",
+          "failedReason": "Failed security check"
+        },
+        "onboarding": {
+          "label": "Onboarding Form",
+          "description": "Fill in onboarding details and download a file",
+          "completed": "Onboarding Created"
+        },
+        "cleverStaff": {
+          "label": "Export to CleverStaff",
+          "description": "Sync candidate profile to CleverStaff"
+        },
+        "interview": {
+          "label": "Schedule Interview",
+          "description": "Book interview slot with calendar sync"
+        }
+      },
+      "status": {
+        "title": "Automation Status",
+        "description": "Integration state for recruitment workflows",
+        "created": "Created",
+        "pending": "Pending",
+        "exported": "Exported",
+        "notExported": "Not Exported",
+        "connected": "Connected",
+        "disconnected": "Disconnected",
+        "securityCheck": "Security Check",
+        "onboarding": "Onboarding",
+        "cleverStaff": "CleverStaff",
+        "googleDrive": "Google Drive",
+        "noJiraTask": "No Jira task created yet",
+        "board": "Board: {board}",
+        "subtasksCreated": "{count, plural, one {# subtask created} other {# subtasks created}}",
+        "noOnboarding": "No onboarding workflow started",
+        "exportSoon": "Export integration coming soon",
+        "driveLinked": "Candidate documents folder linked"
+      },
+      "onboarding": {
+        "title": "Onboarding Form",
+        "description": "Fields are prefilled from the candidate card and vacancy. Edit any value, then download the JSON file.",
+        "form": {
+          "stepTypeTitle": "Onboarding type",
+          "stepTypeDescription": "Choose the onboarding type first, then fill in the onboarding details.",
+          "typeOptions": {
+            "office": "Office onboarding with the full onboarding package.",
+            "onTime": "Fast-track onboarding without the extended package."
+          },
+          "back": "Back",
+          "emailHint": "Corporate e-mail: {email}",
+          "sections": {
+            "candidate": "Candidate",
+            "vacancy": "Vacancy",
+            "onboarding": "Onboarding details"
+          },
+          "fields": {
+            "fullName": "1. Full name",
+            "phone": "2. Phone number",
+            "email": "3. E-mail",
+            "registrationDate": "4. Registration date",
+            "registrationTime": "5. Registration time",
+            "location": "6. Location",
+            "department": "7. Department",
+            "team": "8. Team",
+            "position": "9. Position",
+            "manager": "10. Manager",
+            "vt": "11. VT",
+            "accessPass": "12. Access pass",
+            "recruiter": "13. Recruiter",
+            "employmentType": "14. Employment type",
+            "booking": "15. Booking",
+            "leaveWithoutPay": "16. Leave without pay",
+            "securityJiraLink": "17. Security"
+          },
+          "options": {
+            "employmentType": {
+              "office": "Office",
+              "onTime": "On time"
+            },
+            "booking": {
+              "none": "None",
+              "standard": "Standard",
+              "withViolation": "With violation"
+            },
+            "leaveWithoutPay": {
+              "yes": "Yes",
+              "no": "No"
+            }
+          },
+          "placeholders": {
+            "registrationDate": "Select a date"
+          },
+          "validation": {
+            "required": "This field is required",
+            "dateRequired": "Select a registration date",
+            "timeInvalid": "Enter a valid time",
+            "emailInvalid": "Enter a valid email or leave it blank"
+          },
+          "toast": {
+            "downloaded": "Onboarding file downloaded",
+            "error": "Unable to download onboarding file"
+          },
+          "submit": "Download file"
+        },
+        "checklist": "Onboarding Checklist",
+        "checklistItems": {
+          "equipment": "Equipment",
+          "corporateAccounts": "Corporate Accounts",
+          "documents": "Documents",
+          "nda": "NDA",
+          "training": "Training"
+        },
+        "toast": {
+          "created": "Onboarding {jiraKey} created · added to Activity Timeline",
+          "error": "Onboarding could not be created"
+        }
+      },
+      "securityCheck": {
+        "title": "Send to Security Check",
+        "description": "Review candidate details before creating the Jira task via Make automation.",
+        "candidateName": "Candidate Name",
+        "securityBoard": "Security Board",
+        "defaultDescription": "Initiate security background check for {name}. Position: {position}.",
+        "toast": {
+          "created": "Security check task {jiraKey} created · added to Activity Timeline",
+          "error": "Security check task could not be created"
+        }
+      }
+    },
+    "createForm": {
+      "comment": "Comment",
+      "vacancy": "Vacancy",
+      "vacancyRequired": "Select a vacancy",
+      "vacancyBaseUnavailable": "The selected vacancy is not available in an accessible candidate base."
+    },
+    "loadError": {
+      "title": "Unable to load candidates",
+      "description": "Something went wrong while fetching candidates from the database.",
+      "retry": "Retry"
+    },
+    "questionnaire": {
+      "title": "Questionnaire",
+      "description": "Additional answers imported from Google Forms / Sheets"
+    },
+    "assignment": {
+      "title": "Assignment",
+      "description": "Candidate pool ownership and recruiter assignment",
+      "assignedTitle": "Responsible Recruiter",
+      "assignedDescription": "Recruiter currently responsible for this candidate",
+      "assignedOn": "Assigned",
+      "poolLabel": "Available in candidate pool",
+      "poolHint": "This candidate is not assigned to any recruiter yet.",
+      "takeIntoWork": "Take into Work",
+      "takeSuccess": "Candidate assigned to you",
+      "takeFailed": "Could not assign candidate"
+    },
+    "cvReader": {
+      "action": "Create from Resume",
+      "title": "Create Candidate from Resume",
+      "description": "Upload a resume — we parse it locally and you confirm the details before creation.",
+      "select": "Choose a resume",
+      "hint": "PDF, DOCX or TXT up to 5 MB. OCR can be used for scanned PDFs.",
+      "parsing": "Parsing resume…",
+      "ocr": "Recognizing scanned text…",
+      "reviewTitle": "Review candidate details",
+      "reviewDescription": "Check extracted fields and fill in anything missing before creating.",
+      "attachedFile": "Original file",
+      "confirm": "Create Candidate",
+      "parseFailed": "Could not parse the resume. Fill in the details manually.",
+      "unsupportedType": "Only PDF, DOCX and TXT files are supported.",
+      "tooLarge": "The file is larger than 5 MB.",
+      "extracted": "Extracted fields",
+      "unmatched": "Needs review",
+      "confirmRequired": "Confirm candidate creation after reviewing the details.",
+      "duplicateHint": "If the candidate already exists, we will warn you before saving."
+    }
+  },
+  "candidateForm": {
+    "fields": {
+      "selectPlaceholder": "Select an option",
+      "base": {
+        "placeholder": "Select a candidate base",
+        "label": "Candidate base"
+      },
+      "city": {
+        "placeholder": "Select a city",
+        "label": "City"
+      },
+      "district": {
+        "placeholder": "Select a district",
+        "label": "District"
+      },
+      "position": {
+        "placeholder": "Select a position",
+        "label": "Position"
+      },
+      "recruiter": {
+        "placeholder": "Select a recruiter",
+        "label": "Recruiter"
+      },
+      "stage": {
+        "placeholder": "Select a stage",
+        "label": "Stage"
+      },
+      "sourceId": {
+        "label": "Source"
+      },
+      "sourceLabel": {
+        "label": "Source details"
+      },
+      "rejectionReasonId": {
+        "label": "Rejection reason"
+      },
+      "seniority": {
+        "label": "Seniority"
+      },
+      "departmentId": {
+        "label": "Department"
+      },
+      "vacancyId": {
+        "label": "Vacancy ID"
+      },
+      "firstContactAt": {
+        "label": "First contact date"
+      },
+      "offerAcceptedAt": {
+        "label": "Offer accepted date"
+      },
+      "isRecommended": {
+        "label": "Recommendation",
+        "description": "The candidate was recommended by an employee"
+      },
+      "recommenderFullName": {
+        "label": "Recommender full name",
+        "placeholder": "Enter recommender full name"
+      },
+      "firstName": {
+        "label": "First name"
+      },
+      "lastName": {
+        "label": "Last name"
+      },
+      "patronymic": {
+        "label": "Patronymic"
+      },
+      "fullName": {
+        "label": "Full name (Ukrainian)",
+        "placeholder": "Olena Kovalenko",
+        "description": "Name in Ukrainian or English"
+      },
+      "fullNameEn": {
+        "label": "Full name (English)",
+        "placeholder": "Kovalenko Olena"
+      },
+      "fullNameEnSource": {
+        "label": "English name source"
+      },
+      "age": {
+        "label": "Age"
+      },
+      "phone": {
+        "label": "Phone",
+        "placeholder": "+380 67 123 4567"
+      },
+      "email": {
+        "label": "Email",
+        "placeholder": "olena.kovalenko@email.ua"
+      },
+      "experience": {
+        "label": "Experience",
+        "placeholder": "Describe relevant experience..."
+      },
+      "keywords": {
+        "label": "Keywords",
+        "placeholder": "Add keyword and press Enter"
+      },
+      "skills": {
+        "label": "Skills",
+        "placeholder": "Select skills"
+      },
+      "relativesInRF": {
+        "label": "Relatives in RF",
+        "description": "Candidate has relatives in the Russian Federation"
+      },
+      "workedInTOT": {
+        "label": "Worked in TOT",
+        "description": "Candidate previously worked in temporarily occupied territories"
+      },
+      "reserveMissing": {
+        "label": "Reserve+ missing",
+        "description": "Reserve+ document is missing or incomplete"
+      },
+      "taxNumber": {
+        "label": "Tax Number",
+        "placeholder": "10 digits"
+      },
+      "militaryCategory": {
+        "label": "Military Accounting Category"
+      },
+      "risk": {
+        "label": "Risk level"
+      },
+      "salaryExpectation": {
+        "label": "Salary expectation",
+        "placeholder": "50000"
+      },
+      "notes": {
+        "label": "Notes",
+        "placeholder": "Additional notes about the candidate..."
+      }
+    },
+    "errors": {
+      "required": "This field is required",
+      "email": "Enter a valid email address",
+      "phone": "Enter a valid phone number",
+      "number": "Enter a number",
+      "url": "Enter a valid URL",
+      "invalid": "Invalid value"
+    }
+  },
+  "applications": {
+    "clear": {
+      "title": "Clear applications",
+      "confirmTitle": "Clear applications?",
+      "confirm": "All applications will be deleted. Candidates and vacancies will not be changed.",
+      "confirmAction": "Clear",
+      "cancel": "Cancel",
+      "success": "Applications cleared",
+      "failed": "Failed to clear applications"
+    },
+    "title": "Applications",
+    "subtitle": "AI-assisted workspace for reviewing incoming candidate applications.",
+    "loading": "Loading applications…",
+    "backToList": "Back to applications",
+    "openApplication": "Open",
+    "submitted": "Submitted",
+    "email": "Email",
+    "phone": "Phone",
+    "recruiter": "Recruiter",
+    "status": {
+      "new": "New",
+      "assigned": "Assigned",
+      "under_review": "Under Review",
+      "approved": "Approved",
+      "rejected": "Rejected",
+      "needs_info": "Needs Info",
+      "archived": "Archived",
+      "duplicate": "Duplicate"
+    },
+    "table": {
+      "candidate": "Candidate",
+      "position": "Position",
+      "status": "Status",
+      "owner": "Owner",
+      "submitted": "Submitted",
+      "actions": "Actions"
+    },
+    "empty": {
+      "title": "No applications yet",
+      "description": "Imported applications will appear here for review."
+    },
+    "filters": {
+      "searchPlaceholder": "Search by candidate, position, or recruiter…",
+      "status": "Status",
+      "source": "Source",
+      "owner": "Owner",
+      "allStatuses": "All statuses",
+      "allSources": "All sources",
+      "allOwners": "All owners",
+      "unassigned": "Unassigned",
+      "clear": "Clear filters",
+      "sources": {
+        "google_forms": "Google Forms",
+        "work_ua": "Work.ua",
+        "robota_ua": "Robota.ua",
+        "linkedin": "LinkedIn",
+        "referral": "Referral",
+        "manual": "Manual"
+      }
+    },
+    "ownership": {
+      "title": "Assignment",
+      "description": "Track ownership and processing status for this shared application.",
+      "unassignedDescription": "This application is waiting for a recruiter to take ownership.",
+      "responsibleRecruiter": "Responsible Recruiter",
+      "responsibleRecruiterDescription": "Recruiter currently responsible for this application",
+      "assignedOn": "Assigned",
+      "owner": "Owner",
+      "assignedDate": "Assigned Date",
+      "currentStatus": "Current Status",
+      "none": "None",
+      "notAssigned": "Not assigned",
+      "newBadge": "New",
+      "takeIntoWork": "Take into Work",
+      "takeSuccess": "Application assigned to you",
+      "takeFailed": "Unable to take this application",
+      "processingInfo": "This application is currently being processed by {name}.",
+      "ownedByYou": "You are processing this application",
+      "reassignPlaceholder": "Reassign to…",
+      "reassignSuccess": "Application reassigned to {name}"
+    },
+    "activity": {
+      "title": "Activity Timeline",
+      "description": "Ownership and import events for this application.",
+      "empty": "No activity recorded yet.",
+      "events": {
+        "applicationImported": "Application imported",
+        "assignedToRecruiter": "Application assigned to {name}",
+        "reassignedToRecruiter": "Application reassigned to {name}"
+      }
+    },
+    "source": {
+      "google_forms": "Google Form",
+      "google_sheets": "Google Sheets",
+      "csv": "CSV Import",
+      "excel": "Excel Import",
+      "manual": "Manual Entry",
+      "work_ua": "Work.ua",
+      "robota_ua": "Robota.ua",
+      "linkedin": "LinkedIn",
+      "referral": "Referral"
+    },
+    "questionnaire": {
+      "title": "Questionnaire Answers",
+      "description": "Responses submitted with this application.",
+      "empty": "No additional questionnaire answers were submitted.",
+      "questions": {
+        "yearsExperience": "Years of experience",
+        "smdExperience": "SMD soldering experience",
+        "schematics": "Schematic reading",
+        "tools": "Tools & equipment",
+        "availability": "Availability",
+        "location": "Location preference",
+        "military": "Military status documents",
+        "resumeUrl": "Resume link"
+      }
+    },
+    "aiIntelligence": {
+      "title": "AI Candidate Intelligence",
+      "description": "Automated analysis to help recruiters decide whether to proceed with this candidate.",
+      "overallRecommendation": "Overall Recommendation",
+      "technicalMatch": "Technical Match",
+      "skillsAnalysis": "Skills Analysis",
+      "experienceSummary": "Experience Summary",
+      "availability": "Availability",
+      "riskAssessment": "Risk Assessment",
+      "aiNotes": "AI Notes",
+      "aiTimeline": "AI Timeline",
+      "confidenceScore": "Confidence Score",
+      "recruiterDecision": "Recruiter Decision",
+      "recruiterDecisionHint": "Record your decision for this application.",
+      "recommendation": {
+        "highly_recommended": "Highly Recommended",
+        "recommended": "Recommended",
+        "needs_manual_review": "Needs Manual Review",
+        "not_recommended": "Not Recommended"
+      },
+      "matchLevel": {
+        "excellent": "Excellent Match",
+        "strong": "Strong Match",
+        "average": "Average Match",
+        "weak": "Weak Match"
+      },
+      "skills": {
+        "electronics": "Electronics",
+        "soldering": "Soldering",
+        "schematics": "Schematics",
+        "diagnostics": "Diagnostics",
+        "testing": "Testing",
+        "automation": "Automation",
+        "documentation": "Documentation"
+      },
+      "experience": {
+        "yearsRepairing": "4 years repairing electronics",
+        "smdSoldering": "Experience with SMD soldering",
+        "readsSchematics": "Reads electrical schematics",
+        "oscilloscopeExperience": "Experience using oscilloscopes",
+        "qaExperience": "2 years in manual and automated testing",
+        "apiTesting": "API testing with Postman"
+      },
+      "availabilityOptions": {
+        "ready_immediately": "Ready Immediately",
+        "two_weeks": "2 Weeks",
+        "one_month": "1 Month",
+        "negotiable": "Negotiable"
+      },
+      "risk": {
+        "relatives_rf": "Relatives in RF",
+        "relatives_tot": "Relatives in TOT",
+        "military_status": "Military Status",
+        "missing_documents": "Missing Documents",
+        "incomplete_questionnaire": "Incomplete Questionnaire"
+      },
+      "riskLevel": {
+        "green": "Clear",
+        "yellow": "Review",
+        "red": "Risk"
+      },
+      "notes": {
+        "app001Notes": "Candidate demonstrates strong technical background. Likely suitable for Electronics Engineer vacancy. Recommend inviting for interview.",
+        "app002Notes": "Solid QA fundamentals but questionnaire is incomplete. Manual review recommended before scheduling interview.",
+        "defaultNotes": "Limited data available for automated analysis. Manual recruiter review required."
+      },
+      "timeline": {
+        "applicationReceived": "Application received",
+        "questionnaireAnalyzed": "Questionnaire analyzed",
+        "duplicateCheckCompleted": "Duplicate check completed",
+        "riskEvaluated": "Risk evaluated",
+        "readyForReview": "Ready for recruiter review"
+      },
+      "confidence": {
+        "completeQuestionnaire": "High confidence because questionnaire is complete.",
+        "partialQuestionnaire": "Moderate confidence — some questionnaire fields are missing.",
+        "limitedData": "Low confidence due to limited application data."
+      },
+      "decisions": {
+        "approve": "Approve",
+        "reject": "Reject",
+        "needMoreInfo": "Need More Information",
+        "assignRecruiter": "Assign Recruiter"
+      },
+      "decisionToast": {
+        "approve": "Application approved",
+        "reject": "Application rejected",
+        "need_more_info": "Marked as needing more information",
+        "assign_recruiter": "Recruiter assignment recorded"
+      }
+    }
+  },
+  "referrals": {
+    "title": "Recommendations",
+    "subtitle": "Manage employee referrals and convert them into candidates.",
+    "createButton": "+ New Recommendation",
+    "empty": "No recommendations match your filters.",
+    "tabs": {
+      "candidates": "Candidates",
+      "recommendations": "Recommendations",
+      "archived": "Archived",
+      "ariaLabel": "Candidates section navigation"
+    },
+    "status": {
+      "new": "New",
+      "contacted": "Contacted",
+      "waiting": "Waiting",
+      "converted": "Converted",
+      "duplicate": "Duplicate",
+      "rejected": "Rejected"
+    },
+    "table": {
+      "candidate": "Candidate",
+      "phone": "Phone",
+      "recommendedBy": "Recommended By",
+      "suggestedPosition": "Suggested Position",
+      "status": "Status",
+      "created": "Created",
+      "actions": "Actions"
+    },
+    "filters": {
+      "searchPlaceholder": "Search by name, phone, employee, or position…",
+      "status": "Status",
+      "allStatuses": "All Statuses",
+      "duplicatesOnly": "Duplicates Only"
+    },
+    "actions": {
+      "convert": "Convert",
+      "archive": "Archive",
+      "openCandidate": "Open Candidate",
+      "copyName": "Copy Name",
+      "copyPhone": "Copy Phone",
+      "open": "Open",
+      "edit": "Edit",
+      "restore": "Restore",
+      "deletePermanently": "Delete Permanently"
+    },
+    "badges": {
+      "duplicate": "Duplicate",
+      "converted": "Converted",
+      "archived": "Archived",
+      "new": "New",
+      "rejected": "Rejected"
+    },
+    "detail": {
+      "description": "Recommendation details and next steps.",
+      "phone": "Phone",
+      "recommendedBy": "Recommended By",
+      "suggestedPosition": "Suggested Position",
+      "comment": "Comment",
+      "status": "Status",
+      "created": "Created",
+      "openCandidate": "Open Candidate",
+      "convert": "Convert to Candidate"
+    },
+    "edit": {
+      "title": "Edit Recommendation",
+      "description": "Update referral details and status.",
+      "submit": "Save Changes",
+      "fields": {
+        "status": "Status"
+      },
+      "errors": {
+        "failed": "Unable to update recommendation. Try again."
+      }
+    },
+    "linkedBanner": {
+      "title": "Linked Recommendation",
+      "recommendedBy": "Recommended by: {name}",
+      "openRecommendation": "Open Recommendation"
+    },
+    "duplicateSave": {
+      "alreadyCreated": "Candidate already created",
+      "title": "Duplicate Candidate Detected",
+      "candidateLabel": "Candidate",
+      "recruiterLabel": "Recruiter",
+      "stageLabel": "Current Stage",
+      "cancel": "Cancel",
+      "openExisting": "Open Existing",
+      "createAnyway": "Create Anyway",
+      "restrictedNotice": "This candidate is managed by another recruiter. Only limited profile information is available."
+    },
+    "create": {
+      "title": "New Recommendation",
+      "description": "Submit an employee referral for recruiter review.",
+      "submit": "Create Recommendation",
+      "fields": {
+        "candidateName": "Recommended Candidate Name",
+        "phone": "Phone",
+        "recommendedBy": "Recommended By",
+        "department": "Department",
+        "suggestedPosition": "Suggested Position",
+        "comment": "Comment"
+      },
+      "placeholders": {
+        "recommendedBy": "Enter employee name",
+        "department": "Select department"
+      },
+      "errors": {
+        "required": "Name, phone, and recommended by are required.",
+        "failed": "Unable to create recommendation. Try again."
+      }
+    },
+    "convert": {
+      "title": "Convert to Candidate",
+      "description": "Create a candidate profile from {name}.",
+      "submit": "Save Candidate",
+      "positionRequiredHint": "Position is required — select a vacancy before saving."
+    },
+    "duplicate": {
+      "badge": "Duplicate",
+      "openCandidate": "Open Candidate",
+      "tooltip": {
+        "existsTitle": "Candidate already exists",
+        "title": "Existing Candidate",
+        "unknownCandidate": "Unknown candidate",
+        "recruiter": "Recruiter: {name}",
+        "createdDate": "Created: {date}"
+      }
+    },
+    "duplicateCreate": {
+      "alreadyCreated": "Candidate already created",
+      "inlineTitle": "⚠ Candidate already exists",
+      "title": "Candidate already exists",
+      "description": "Phone number matches {name}.",
+      "recruiter": "Recruiter: {name}",
+      "openExisting": "Open Existing",
+      "continueAnyway": "Continue anyway"
+    },
+    "profile": {
+      "recommendedBy": "Recommended By",
+      "department": "Department",
+      "suggestedPosition": "Suggested Position",
+      "referralDate": "Referral Date",
+      "comment": "Comment",
+      "empty": "No linked recommendation for this candidate."
+    },
+    "profileSection": {
+      "title": "Referral Information",
+      "description": "Details from the original employee recommendation"
+    },
+    "archived": {
+      "title": "Archived Recommendations",
+      "subtitle": "Previously archived referral submissions.",
+      "empty": "No archived recommendations.",
+      "cannotConvert": "Archived recommendations cannot be converted.",
+      "deleteConfirm": {
+        "title": "Delete Recommendation Permanently?",
+        "description": "This will permanently remove the recommendation for {name}. This action cannot be undone.",
+        "confirm": "Delete Permanently"
+      },
+      "toast": {
+        "restored": "Recommendation restored",
+        "deleted": "Recommendation deleted permanently"
+      }
+    },
+    "toast": {
+      "created": "Recommendation created",
+      "updated": "Recommendation updated",
+      "duplicateDetected": "Duplicate detected — candidate already exists",
+      "converted": "Recommendation converted to candidate",
+      "archived": "Recommendation archived"
+    }
+  },
+  "pipeline": {
+    "title": "Pipeline",
+    "subtitle": "Visual recruitment workflow.",
+    "views": {
+      "board": "Board View",
+      "list": "List View"
+    },
+    "stats": {
+      "total": "Candidates",
+      "inProgress": "In Progress",
+      "offers": "Offers",
+      "hired": "Hired"
+    },
+    "toast": {
+      "moved": "Candidate moved to {stage}",
+      "moveFailed": "Could not move candidate",
+      "securityRequired": "Send the candidate to a security check first"
+    },
+    "preview": {
+      "title": "Candidate preview",
+      "openProfile": "Open Profile",
+      "copyName": "Copy Name",
+      "copyPhone": "Copy Phone",
+      "noDocuments": "No documents uploaded.",
+      "ariaLabel": "Pipeline candidate preview"
+    },
+    "card": {
+      "openProfile": "Open Profile",
+      "copy": "Copy",
+      "cv": "CV",
+      "docCount": "{count, plural, one {# doc} other {# docs}}"
+    },
+    "listView": {
+      "emptyTitle": "No candidates match your filters",
+      "emptyDescription": "Try adjusting or clearing filters"
+    },
+    "base": "Base",
+    "stageManager": {
+      "manage": "Manage stages",
+      "title": "Pipeline stages",
+      "description": "Stage names and order are stored separately for each base.",
+      "add": "Add stage",
+      "namePlaceholder": "Stage name",
+      "nameRequired": "Enter a stage name",
+      "save": "Save",
+      "cancel": "Cancel",
+      "rename": "Rename",
+      "activate": "Activate",
+      "deactivate": "Deactivate",
+      "active": "Active",
+      "inactive": "Inactive",
+      "reorderHint": "Drag stages to change their order. Candidate history is preserved.",
+      "toastSaved": "Pipeline stages saved",
+      "toastFailed": "Could not save pipeline stages",
+      "archiveConfirm": "Deactivate this stage? Candidates on it will remain, but new moves will be blocked."
+    }
+  },
+  "tasks": {
+    "title": "Tasks",
+    "subtitle": "Recruitment task management",
+    "newTask": "New Task",
+    "tabs": {
+      "all": "All",
+      "active": "Active",
+      "completed": "Completed",
+      "overdue": "Overdue",
+      "team": "Team Tasks"
+    },
+    "empty": {
+      "title": "No tasks found",
+      "createHint": "Create a task to get started",
+      "filterHint": "No tasks match this filter",
+      "teamTitle": "No team tasks found",
+      "teamDescription": "Tasks assigned to recruiters will appear here."
+    },
+    "assignedTo": "Showing tasks assigned to {name}",
+    "preview": {
+      "title": "Task preview"
+    },
+    "drawer": {
+      "title": "New Task",
+      "description": "Create a task and assign it to a team member.",
+      "titlePlaceholder": "e.g. Schedule technical interview",
+      "descriptionPlaceholder": "Describe the action required...",
+      "assignee": "Assignee",
+      "addRelatedObject": "+ Add related object",
+      "relatedObjects": "Related objects",
+      "removeRelated": "Remove",
+      "selectCandidateOptional": "Select candidate (optional)",
+      "selectVacancyOptional": "Select vacancy (optional)",
+      "selectDepartmentOptional": "Select department (optional)"
+    },
+    "fields": {
+      "title": "Title"
+    },
+    "aria": {
+      "complete": "Complete \"{title}\"",
+      "preview": "Task preview"
+    },
+    "team": {
+      "taskCount": "{count, plural, one {# task} other {# tasks}}"
+    },
+    "status": {
+      "todo": "To Do",
+      "in_progress": "In Progress",
+      "done": "Done",
+      "cancelled": "Cancelled"
+    },
+    "priority": {
+      "critical": "Critical",
+      "high": "High",
+      "medium": "Medium",
+      "low": "Low"
+    },
+    "toast": {
+      "created": "Task created successfully",
+      "completed": "Task completed",
+      "completedNamed": "\"{title}\" completed",
+      "statusUpdated": "Status updated to {status}"
+    },
+    "validation": {
+      "titleRequired": "Title is required",
+      "descriptionRequired": "Description is required",
+      "candidateRequired": "Candidate is required",
+      "positionRequired": "Position is required",
+      "recruiterRequired": "Recruiter is required",
+      "deadlineRequired": "Deadline is required"
+    }
+  },
+  "statistics": {
+    "title": "Statistics",
+    "subtitle": "Live recruitment metrics synced across the workspace",
+    "metrics": {
+      "candidates": "Candidates",
+      "activePipeline": "{count} active in pipeline",
+      "newThisWeek": "+{count} this week",
+      "vacancies": "Active Vacancies",
+      "closedVacancies": "{count} closed",
+      "hiringGoal": "{count} total hiring goal",
+      "tasks": "Open Tasks",
+      "completedTasks": "{count} completed",
+      "dueToday": "{count} due today",
+      "hires": "Total Hires",
+      "hiresThisMonth": "{count} this month",
+      "securityQueue": "{count} in security queue",
+      "candidatesAdded": "Candidates Added",
+      "interviews": "Interviews",
+      "securityPassed": "Security Passed",
+      "offers": "Offers",
+      "hired": "Hired",
+      "rejected": "Rejected",
+      "timeToHire": "Time To Hire",
+      "pipelineConversion": "Pipeline Conversion",
+      "filteredScope": "Filtered view",
+      "inInterviewStage": "Currently in interview stage",
+      "securityCleared": "Security checks cleared",
+      "offerStage": "Candidates at offer stage",
+      "successfulHires": "Successful hires in range",
+      "closedOut": "Rejected in selected range",
+      "noHireData": "No hire data in range",
+      "avgDaysToHire": "Average days to hire",
+      "hiredVsAdded": "Hired vs candidates added"
+    },
+    "funnel": {
+      "title": "Recruitment Funnel",
+      "description": "Pipeline distribution by stage"
+    },
+    "filters": {
+      "title": "Filters",
+      "description": "Refine metrics by team, role, and time period",
+      "recruiter": "Recruiter",
+      "department": "Department",
+      "position": "Position",
+      "dateRange": "Date Range",
+      "customFrom": "From",
+      "customTo": "To",
+      "all": "All",
+      "reset": "Reset filters",
+      "presets": {
+        "today": "Today",
+        "week": "Week",
+        "month": "Month",
+        "quarter": "Quarter",
+        "year": "Year",
+        "custom": "Custom Range"
+      }
+    },
+    "export": {
+      "csv": "Export CSV",
+      "excel": "Export Excel"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Customize appearance, notifications, and dashboard layout for your workspace.",
+    "sections": {
+      "appearance": {
+        "title": "Appearance",
+        "description": "Choose how December One looks on your device."
+      },
+      "language": {
+        "title": "Language",
+        "description": "Select your preferred interface language."
+      },
+      "timezone": {
+        "title": "Timezone",
+        "description": "Used for deadlines, interviews, and reminders."
+      },
+      "dateFormat": {
+        "title": "Date Format",
+        "description": "Controls how dates appear across the app."
+      },
+      "notifications": {
+        "title": "Notifications",
+        "description": "Manage how you receive workspace updates."
+      },
+      "dashboard": {
+        "title": "Dashboard Preferences",
+        "description": "Show or hide widgets on your dashboard home screen."
+      },
+      "candidateFields": {
+        "title": "Candidate Fields",
+        "description": "Configure dynamic candidate profile and form fields.",
+        "linkTitle": "Manage Candidate Fields",
+        "linkDescription": "Create, edit, reorder, and configure validation rules for candidate data."
+      },
+      "pipelineStages": {
+        "title": "Hiring Stages",
+        "description": "Configure pipeline stage names, order, and availability for each candidate base.",
+        "hint": "Select a candidate base to edit its hiring stages.",
+        "empty": "No candidate bases available."
+      },
+      "integrations": {
+        "title": "Integrations",
+        "description": "Connect external services such as Google Sheets, Drive, and Jira.",
+        "linkTitle": "Manage Integrations",
+        "linkDescription": "Configure connections, test access, and preview imported data."
+      },
+      "bridgeKeys": {
+        "title": "Browser extension",
+        "description": "Connect the DEC ONE Bridge browser extension once with a personal API key.",
+        "linkTitle": "Manage Bridge API keys",
+        "linkDescription": "Create and revoke keys used by the browser extension."
+      },
+      "calendarConnections": {
+        "title": "Calendar connections",
+        "description": "Connect a Google Calendar for event sync and availability checks.",
+        "linkTitle": "Manage Google Calendar",
+        "linkDescription": "Connect or disconnect your Google Calendar and review workspace connections."
+      },
+      "presentationDemo": {
+        "title": "Presentation Demo",
+        "description": "Developer tools for the offline presentation dataset.",
+        "resetTitle": "Reset demo data",
+        "resetDescription": "Clear all locally persisted recruitment data and restore the default demo dataset.",
+        "resetAction": "Reset Demo Data"
+      }
+    },
+    "notifications": {
+      "taskReminders": {
+        "label": "Task reminders",
+        "description": "Remind me about upcoming and overdue recruitment tasks."
+      },
+      "email": {
+        "label": "Email notifications",
+        "description": "Receive important updates by email."
+      },
+      "browser": {
+        "label": "Browser notifications",
+        "description": "Show in-browser alerts for time-sensitive events."
+      },
+      "candidateUpdates": {
+        "label": "Candidate updates",
+        "description": "Notify me when candidate profiles or pipeline stages change."
+      }
+    },
+    "widgets": {
+      "todaysTasks": {
+        "label": "Today's Tasks",
+        "description": "Priority actions assigned to you or your team."
+      },
+      "stats": {
+        "label": "Key Metrics",
+        "description": "Candidates, positions, tasks, and interview counts."
+      },
+      "needAttention": {
+        "label": "Need Attention",
+        "description": "Items that require immediate recruiter action."
+      },
+      "upcomingInterviews": {
+        "label": "Upcoming Interviews",
+        "description": "Interviews scheduled for today."
+      },
+      "recruitmentFunnel": {
+        "label": "Recruitment Funnel",
+        "description": "Pipeline conversion by stage."
+      },
+      "recentCandidates": {
+        "label": "Recent Candidates",
+        "description": "Latest candidate activity across the pipeline."
+      },
+      "recentActivity": {
+        "label": "Recent Activity",
+        "description": "Workspace updates and team actions."
+      }
+    },
+    "toast": {
+      "saved": "Settings saved"
+    },
+    "bridgeKeys": {
+      "back": "Back to settings",
+      "title": "DEC ONE Bridge",
+      "subtitle": "Create your personal API key once and save it in the browser extension.",
+      "createTitle": "New API key",
+      "createDescription": "Creates a key with read access to departments and vacancies, and permission to create candidates.",
+      "create": "Create API key",
+      "defaultName": "DEC ONE Bridge",
+      "hint": "Copy the key into the extension once: Options → Bridge API key → Save & connect. You will not need to do this again unless the key is revoked or the extension is reset. The key is shown only once.",
+      "listTitle": "Issued keys",
+      "loading": "Loading keys…",
+      "empty": "No API keys yet.",
+      "loadError": "Could not load API keys.",
+      "lastUsed": "Last used: {value}",
+      "never": "Never",
+      "revoke": "Revoke",
+      "revokeTitle": "Revoke this API key?",
+      "revokeDescription": "The extension will stop working immediately. This cannot be undone.",
+      "createdTitle": "API key created",
+      "createdDescription": "Copy it now — the full key will not be shown again.",
+      "keyLabel": "API key",
+      "copy": "Copy",
+      "copied": "API key copied.",
+      "copyFailed": "Could not access the clipboard. Select and copy the key manually.",
+      "status": {
+        "active": "Active",
+        "revoked": "Revoked"
+      },
+      "toast": {
+        "created": "API key created.",
+        "revoked": "API key revoked."
+      }
+    }
+  },
+  "candidateFields": {
+    "sections": {
+      "personal": "Personal",
+      "contact": "Contact",
+      "experience": "Experience",
+      "skills": "Skills",
+      "security": "Security",
+      "documents": "Documents",
+      "military": "Military",
+      "salary": "Salary",
+      "custom": "Custom"
+    },
+    "types": {
+      "text": "Text",
+      "textarea": "Textarea",
+      "number": "Number",
+      "email": "Email",
+      "phone": "Phone",
+      "url": "URL",
+      "date": "Date",
+      "checkbox": "Checkbox",
+      "select": "Select",
+      "multi_select": "Multi Select"
+    },
+    "settings": {
+      "title": "Candidate Fields",
+      "subtitle": "Define custom candidate fields, visibility, and automated risk rules.",
+      "backToSettings": "Back to Settings",
+      "access": {
+        "title": "Admin access required",
+        "description": "Only administrators can manage candidate field definitions."
+      },
+      "fieldsSection": {
+        "title": "Field Definitions",
+        "description": "Configure which fields appear on candidate create, edit, and profile views."
+      },
+      "rulesSection": {
+        "title": "Automation Rules",
+        "description": "Rules run automatically after saving a candidate and can adjust risk or add warnings."
+      },
+      "table": {
+        "name": "Name",
+        "key": "Key",
+        "type": "Type",
+        "section": "Section",
+        "enabled": "Enabled",
+        "visible": "Visible",
+        "actions": "Actions"
+      },
+      "badges": {
+        "system": "System",
+        "disabled": "Disabled"
+      },
+      "actions": {
+        "addField": "Add Field",
+        "resetFields": "Reset Fields",
+        "resetRules": "Reset Rules",
+        "moveUp": "Move up",
+        "moveDown": "Move down"
+      },
+      "delete": {
+        "title": "Delete field?",
+        "description": "Remove \"{name}\" from candidate forms. This cannot be undone."
+      },
+      "toast": {
+        "created": "Field \"{name}\" created",
+        "updated": "Field \"{name}\" updated",
+        "deleted": "Field \"{name}\" deleted"
+      },
+      "editor": {
+        "createTitle": "Create Field",
+        "createDescription": "Add a new custom field to candidate forms and profiles.",
+        "editTitle": "Edit Field",
+        "editDescription": "Update field configuration and visibility.",
+        "fields": {
+          "name": "Field Name",
+          "key": "Field Key",
+          "type": "Type",
+          "section": "Section",
+          "placeholder": "Placeholder",
+          "description": "Description",
+          "options": "Options",
+          "optionsPlaceholder": "One option per line",
+          "flags": "Field Options",
+          "required": "Required",
+          "visible": "Visible",
+          "searchable": "Searchable",
+          "filterable": "Filterable",
+          "roleVisibility": "Role Visibility"
+        },
+        "validation": {
+          "nameRequired": "Field name is required",
+          "keyRequired": "Field key is required",
+          "optionsRequired": "At least one option is required",
+          "saveFailed": "Failed to save field"
+        }
+      }
+    }
+  },
+  "profile": {
+    "title": "My Profile",
+    "subtitle": "Manage your personal information, security, and workspace preferences.",
+    "tabs": {
+      "general": "General Information",
+      "security": "Security",
+      "preferences": "Preferences",
+      "notifications": "Notifications"
+    },
+    "general": {
+      "title": "General Information",
+      "description": "Update how you appear across the workspace.",
+      "avatarHint": "Upload a profile photo. Changes appear immediately in the top bar and sidebar."
+    },
+    "security": {
+      "title": "Security",
+      "description": "Update your password. This is a mock action in the current environment.",
+      "currentPassword": "Current Password",
+      "newPassword": "New Password",
+      "confirmPassword": "Confirm Password"
+    },
+    "preferences": {
+      "title": "Preferences",
+      "description": "Customize language, theme, and timezone for your workspace."
+    },
+    "notifications": {
+      "title": "Notifications",
+      "description": "Choose how you want to be notified about workspace activity.",
+      "email": {
+        "label": "Email notifications",
+        "description": "Receive important updates by email."
+      },
+      "browser": {
+        "label": "Browser notifications",
+        "description": "Show in-browser alerts for time-sensitive events."
+      },
+      "taskReminders": {
+        "label": "Task reminders",
+        "description": "Remind me about upcoming and overdue recruitment tasks."
+      }
+    },
+    "fields": {
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "department": "Department",
+      "role": "Role",
+      "selectDepartment": "Select department"
+    },
+    "toast": {
+      "updated": "Profile updated successfully",
+      "requiredFields": "First name, last name, and email are required",
+      "currentPasswordRequired": "Enter your current password to change it",
+      "passwordMinLength": "New password must be at least 8 characters",
+      "passwordMismatch": "New password and confirmation do not match"
+    }
+  },
+  "users": {
+    "title": "Users",
+    "subtitle": "Manage team members, roles, and workspace access across your organization.",
+    "createUser": "Create User",
+    "createDescription": "Add a new team member to your December One workspace.",
+    "editUser": "Edit User",
+    "editDescription": "Update team member details and role assignment.",
+    "placeholders": {
+      "phone": "+1 (555) 000-0000",
+      "selectDepartment": "Select department",
+      "selectTeamLead": "Select team lead"
+    },
+    "detail": {
+      "profile": {
+        "title": "Profile Information",
+        "description": "Manage personal details and role assignment for this user.",
+        "editProfile": "Edit Profile",
+        "toast": {
+          "requiredFields": "Please fill in all required profile fields",
+          "departmentRequired": "Department is required for this role",
+          "teamLeadRequired": "Team lead is required for recruiters",
+          "updated": "Profile updated successfully"
+        },
+        "protectedHint": "This Super Administrator profile is protected and cannot be edited or deactivated."
+      },
+      "permissions": {
+        "title": "Permissions",
+        "description": "Override role defaults with granular access controls for this user.",
+        "granted": "Permission granted",
+        "revoked": "Permission revoked",
+        "updated": "Permission override updated",
+        "scopeUpdated": "Data scope updated",
+        "effectiveCount": "{count} permissions effective for this user.",
+        "scopesTitle": "Data visibility",
+        "scopesDescription": "Choose which records this user can load in each module. Inherit uses the role default.",
+        "roleDefault": "Role default",
+        "personalOverride": "Personal override",
+        "selectUsers": "Select users",
+        "selectDepartments": "Select departments",
+        "hint": "System restrictions are applied before personal overrides. Deny always wins over allow.",
+        "protectedHint": "This Super Administrator has automatic full access. Personal overrides and data scopes are disabled."
+      },
+      "security": {
+        "resetPassword": {
+          "title": "Reset Password",
+          "description": "Send a password reset link to the user's email address.",
+          "label": "Send Reset Link"
+        },
+        "deactivate": {
+          "title": "Deactivate User",
+          "description": "Revoke workspace access while preserving account history.",
+          "label": "Deactivate User"
+        },
+        "forceLogout": {
+          "title": "Force Logout",
+          "description": "Immediately terminate all active sessions for this user.",
+          "label": "Force Logout"
+        }
+      },
+      "tabs": {
+        "profile": "Profile",
+        "permissions": "Permissions",
+        "security": "Security",
+        "activity": "Activity"
+      },
+      "header": {
+        "backToUsers": "Back to Users",
+        "teamLead": "Team Lead: {name}"
+      }
+    },
+    "empty": {
+      "title": "No users found",
+      "description": "Try adjusting your filters or create a new team member."
+    },
+    "filters": {
+      "department": "Department",
+      "role": "Role",
+      "status": "Status",
+      "teamLead": "Team Lead",
+      "searchPlaceholder": "Search by name, email, or department..."
+    },
+    "dialogs": {
+      "deactivate": {
+        "title": "Deactivate user?",
+        "description": "{name} will lose access to the workspace. You can reactivate them later from this page.",
+        "confirm": "Deactivate",
+        "descriptionImmediate": "{name} will lose access to the workspace immediately."
+      },
+      "resetPassword": {
+        "title": "Reset password?",
+        "description": "A password reset link will be sent to {email}. This is a mock action in the current environment.",
+        "confirm": "Send Reset Link",
+        "descriptionShort": "A password reset link will be sent to {email}. This is a mock action."
+      },
+      "forceLogout": {
+        "title": "Force logout?",
+        "description": "All active sessions for {name} will be terminated.",
+        "confirm": "Force Logout"
+      }
+    },
+    "toast": {
+      "invited": "{name} invited to the workspace",
+      "updated": "{name} updated successfully",
+      "deactivated": "{name} has been deactivated",
+      "passwordResetSent": "Password reset email sent to {email}",
+      "forceLogout": "{name} was signed out from all active sessions",
+      "passwordPersistenceFailed": "Failed to save the password. Please try again."
+    },
+    "access": {
+      "restricted": "Users access restricted",
+      "adminOnly": "Only administrators and tech admins can access user management.",
+      "permissionDenied": "You do not have permission to manage users in this workspace."
+    },
+    "never": "Never",
+    "validation": {
+      "firstNameRequired": "First name is required",
+      "lastNameRequired": "Last name is required",
+      "emailRequired": "Email is required",
+      "emailInvalid": "Enter a valid email address",
+      "phoneRequired": "Phone is required",
+      "teamLeadRequired": "Team lead is required",
+      "departmentRequired": "Department is required",
+      "roleRequired": "Role is required",
+      "passwordMinLength": "Password must be at least 8 characters",
+      "confirmPasswordRequired": "Confirm password is required",
+      "passwordMismatch": "Passwords do not match"
+    },
+    "activity": {
+      "loginHistory": {
+        "title": "Login History",
+        "description": "Recent sign-in attempts and session locations."
+      },
+      "recentActions": {
+        "title": "Recent Actions",
+        "description": "Latest workspace activity performed by this user."
+      },
+      "columns": {
+        "dateTime": "Date & Time",
+        "device": "Device",
+        "location": "Location",
+        "ipAddress": "IP Address",
+        "status": "Status"
+      },
+      "status": {
+        "success": "Success",
+        "failed": "Failed"
+      }
+    },
+    "row": {
+      "actionsAria": "Actions for {name}"
+    },
+    "actions": {
+      "viewDetails": "View Details"
+    }
+  },
+  "filters": {
+    "allPositions": "All Positions",
+    "allStages": "All Stages",
+    "allRiskLevels": "All Risk Levels",
+    "allRecruiters": "All Recruiters",
+    "allSources": "All Sources",
+    "allDepartments": "All Departments",
+    "allRoles": "All Roles",
+    "allStatuses": "All Statuses",
+    "allTeamLeads": "All Team Leads",
+    "anyDate": "Any Date",
+    "today": "Today",
+    "thisWeek": "This Week",
+    "thisMonth": "This Month",
+    "date": "Date",
+    "dateFrom": "Date from",
+    "dateTo": "Date to",
+    "datePresets": {
+      "lastWeek": "Last week (Mon–Sun)",
+      "lastMonth": "Last month (1st–31st)",
+      "lastDay": "Last day",
+      "previousDay": "Previous day"
+    },
+    "duplicatesOnly": "Duplicates Only",
+    "risk": {
+      "not_risky": "Not Risky",
+      "moderate": "Moderate Risk",
+      "high": "High Risk"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive",
+      "pending": "Pending"
+    },
+    "placeholders": {
+      "candidates": "Search by Ukrainian or English name, phone or position...",
+      "pipeline": "UA/EN name, phone, position...",
+      "users": "Search by name, email, or department...",
+      "keywords": "Keywords separated by spaces"
+    },
+    "allBases": "All bases"
+  },
+  "duplicates": {
+    "indicator": {
+      "ariaLabel": "Duplicate candidate",
+      "title": "Duplicate detected",
+      "openLinked": "Open linked candidate",
+      "unknown": "Linked candidate unavailable"
+    },
+    "banner": {
+      "title": "Duplicate detected",
+      "recruiter": "Recruiter: {name}",
+      "openLinked": "Open Linked Candidate",
+      "unknown": "Linked candidate record unavailable"
+    }
+  },
+  "stages": {
+    "created": "Found",
+    "applied": "Shortlisted",
+    "interview": "Interview",
+    "hm_interview": "HM Interview",
+    "security_check": "Security Check",
+    "offer": "Job Offer",
+    "onboarding": "Onboarding",
+    "hired": "Hired",
+    "rejected": "Rejected"
+  },
+  "enums": {
+    "theme": {
+      "dark": "Dark",
+      "light": "Light",
+      "system": "System"
+    },
+    "language": {
+      "en": "English",
+      "uk": "Ukrainian"
+    },
+    "dateFormat": {
+      "mdy": "MM/DD/YYYY",
+      "dmy": "DD/MM/YYYY",
+      "ymd": "YYYY-MM-DD"
+    },
+    "timezone": {
+      "America/Los_Angeles": "Pacific Time (PT)",
+      "America/New_York": "Eastern Time (ET)",
+      "Europe/London": "Greenwich Mean Time (GMT)",
+      "Europe/Berlin": "Central European Time (CET)",
+      "Europe/Kyiv": "Eastern European Time (EET)"
+    }
+  },
+  "dialogs": {
+    "search": {
+      "title": "Global search",
+      "description": "Search candidates, positions, tasks, recruiters, and departments",
+      "navigate": "navigate",
+      "select": "select",
+      "close": "close"
+    },
+    "confirm": {
+      "title": "Confirm",
+      "cancel": "Cancel",
+      "confirm": "Confirm"
+    }
+  },
+  "placeholders": {
+    "integrations": "Integrations",
+    "statistics": "Statistics",
+    "notifications": "Notifications",
+    "positions": "Positions",
+    "pageComingSoon": "This page is coming soon."
+  },
+  "positions": {
+    "title": "Positions",
+    "subtitle": "Manage internal hiring positions.",
+    "newPosition": "New Position",
+    "notFound": {
+      "title": "Position not found",
+      "back": "Back to Positions"
+    },
+    "back": "Back to Positions",
+    "deadline": "Deadline: {date}",
+    "tabs": {
+      "details": "Details",
+      "recommendations": "Recommendations"
+    },
+    "sections": {
+      "positionInfo": "Position Information",
+      "statusPriority": "Status & Priority",
+      "description": "Description",
+      "requirements": "Requirements",
+      "notes": "Notes",
+      "hiringProgress": "Hiring Progress",
+      "candidates": "Candidates",
+      "candidatesDescription": "{count} candidates assigned to this position",
+      "recommendations": "Recommendations",
+      "keywords": "Vacancy keywords"
+    },
+    "keywordsPlaceholder": "Add a keyword",
+    "recommendations": {
+      "description": "Candidates whose keywords match the vacancy keywords.",
+      "empty": "No matches. Add keywords to the vacancy and candidates.",
+      "matched": "Matches: {tags}",
+      "addKeyword": "Add",
+      "removeKeyword": "Remove {tag}"
+    },
+    "notesPlaceholder": "Internal notes...",
+    "noNotes": "No notes added.",
+    "drawer": {
+      "title": "New Position",
+      "description": "Create a new internal hiring position.",
+      "namePlaceholder": "e.g. Senior Frontend Developer",
+      "validation": {
+        "nameRequired": "Position name is required",
+        "deadlineRequired": "Deadline is required"
+      }
+    },
+    "status": {
+      "draft": "Draft",
+      "active": "Active",
+      "paused": "Paused",
+      "closed": "Closed"
+    },
+    "priority": {
+      "critical": "Critical",
+      "high": "High",
+      "medium": "Medium",
+      "low": "Low"
+    },
+    "toast": {
+      "created": "{name} created",
+      "saved": "Position saved",
+      "entityCreated": "Successfully created"
+    },
+    "createDepartment": {
+      "title": "Create Department",
+      "description": "Add a new department to the organization.",
+      "nameLabel": "Department Name",
+      "namePlaceholder": "e.g. Інженерія",
+      "descriptionPlaceholder": "Brief description of this department..."
+    },
+    "createRecruiter": {
+      "title": "Create Recruiter",
+      "description": "Add a new recruiter to the team.",
+      "namePlaceholder": "e.g. Олена Кравченко",
+      "emailPlaceholder": "name@december-one.ua",
+      "phonePlaceholder": "+380 67 123 4567",
+      "noDepartments": "No departments yet.",
+      "createDepartment": "Create Department",
+      "createDepartmentLabel": "Create department"
+    },
+    "createHiringManager": {
+      "title": "Create Hiring Manager",
+      "description": "Add a new hiring manager to the team.",
+      "namePlaceholder": "e.g. Дмитро Коваленко",
+      "emailPlaceholder": "name@december-one.ua",
+      "noDepartments": "No departments yet.",
+      "createDepartment": "Create Department",
+      "createDepartmentLabel": "Create department",
+      "emptyDepartments": "No departments found"
+    },
+    "entitySelect": {
+      "createNew": "Create new",
+      "createDepartment": "Create department",
+      "createHiringManager": "Create hiring manager",
+      "createRecruiter": "Create recruiter",
+      "noDepartments": "No departments found",
+      "noHiringManagers": "No hiring managers found",
+      "noRecruiters": "No recruiters found",
+      "department": "Department",
+      "hiringManager": "Hiring Manager",
+      "recruiter": "Recruiter",
+      "roleDescription": "{role} · {department}",
+      "selectPlaceholder": "Select...",
+      "searchPlaceholder": "Search...",
+      "searchDepartments": "Search departments...",
+      "searchHiringManagers": "Search hiring managers...",
+      "searchRecruiters": "Search recruiters..."
+    },
+    "hiringProgress": {
+      "progress": "Progress",
+      "hired": "Hired",
+      "remaining": "Remaining",
+      "goal": "Goal"
+    },
+    "datePicker": {
+      "pickDeadline": "Pick a deadline",
+      "previousMonth": "Previous month",
+      "nextMonth": "Next month",
+      "weekdays": {
+        "mo": "Mo",
+        "tu": "Tu",
+        "we": "We",
+        "th": "Th",
+        "fr": "Fr",
+        "sa": "Sa",
+        "su": "Su"
+      }
+    },
+    "baseAccess": {
+      "title": "Bases & access",
+      "description": "Choose which bases this vacancy belongs to and which recruiters may work on it.",
+      "bases": "Candidate bases",
+      "recruiters": "Allowed recruiters",
+      "allBases": "All candidate bases",
+      "changeBases": "Change bases",
+      "saved": "Vacancy bases updated",
+      "failed": "Failed to update vacancy bases"
+    }
+  },
+  "globalSearch": {
+    "departmentFallback": "Department",
+    "recruiterFallback": "Recruiter Profile"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "subtitle": "Stay updated on candidates, tasks, and system events",
+    "unreadCount": "{count, plural, one {# unread notification} other {# unread notifications}}",
+    "unreadBadge": "{count} unread",
+    "markAllRead": "Mark all as read",
+    "viewAll": "View all notifications",
+    "empty": {
+      "title": "No notifications",
+      "caughtUp": "You're all caught up.",
+      "filterEmpty": "Nothing to show for this filter."
+    },
+    "filters": {
+      "all": "All",
+      "unread": "Unread",
+      "tasks": "Tasks",
+      "candidates": "Candidates",
+      "system": "System"
+    },
+    "types": {
+      "new_candidate": "New Candidate",
+      "task_assigned": "Task Assigned",
+      "task_completed": "Task Completed",
+      "interview_scheduled": "Interview Scheduled",
+      "candidate_stage_changed": "Candidate Stage Changed",
+      "security_check_requested": "Security Check Requested",
+      "security_check_completed": "Security Check Completed",
+      "onboarding_created": "Onboarding Created",
+      "position_created": "Vacancy Created",
+      "position_closed": "Vacancy Closed",
+      "user_created": "User Created",
+      "system_update": "System Update"
+    }
+  },
+  "commandCenter": {
+    "search": {
+      "categories": {
+        "candidates": "Candidates",
+        "positions": "Vacancies",
+        "tasks": "Tasks",
+        "users": "Users",
+        "departments": "Departments",
+        "applications": "Applications"
+      }
+    },
+    "notifications": {
+      "clearAll": "Clear all"
+    },
+    "activityFeed": {
+      "title": "Activity Feed",
+      "subtitle": "Chronological system events across your recruitment workspace.",
+      "empty": {
+        "title": "No activity found",
+        "description": "Try adjusting filters to see more workspace events."
+      },
+      "filters": {
+        "user": "User",
+        "allUsers": "All users",
+        "eventType": "Event type",
+        "date": "Date",
+        "types": {
+          "all": "All events",
+          "candidate_created": "Candidate created",
+          "candidate_status_changed": "Candidate status changed",
+          "candidate_hired": "Candidate hired",
+          "task_completed": "Task completed",
+          "vacancy_created": "Vacancy created",
+          "vacancy_closed": "Vacancy closed",
+          "security_check_started": "Security check started",
+          "security_check_approved": "Security check approved",
+          "onboarding_created": "Onboarding created",
+          "user_updated": "User updated",
+          "pipeline_updated": "Pipeline updated",
+          "candidate_document_uploaded": "Document uploaded",
+          "candidate_document_deleted": "Document deleted",
+          "candidate_document_replaced": "Document replaced",
+          "recommendation_created": "Recommendation created",
+          "recommendation_duplicate_detected": "Duplicate detected",
+          "recommendation_converted": "Recommendation converted"
+        },
+        "dates": {
+          "all": "All time",
+          "today": "Today",
+          "week": "This week",
+          "month": "This month"
+        }
+      }
+    }
+  },
+  "toast": {
+    "copied": "Copied!",
+    "copyFailed": "Failed to copy",
+    "changesSaved": "Changes saved"
+  },
+  "metadata": {
+    "appTitle": "December One — Recruitment CRM",
+    "appDescription": "Applicant Tracking System for professional recruiting teams",
+    "dashboard": {
+      "title": "Dashboard | December One",
+      "description": "Recruitment overview and pipeline metrics"
+    },
+    "candidates": {
+      "title": "Candidates | December One",
+      "description": "Manage and track every recruitment candidate"
+    },
+    "candidateDetail": {
+      "title": "{name} | Candidates | December One",
+      "fallback": "Candidate | December One"
+    },
+    "pipeline": {
+      "title": "Pipeline | December One",
+      "description": "Visual recruitment workflow kanban board"
+    },
+    "tasks": {
+      "title": "Tasks | December One",
+      "description": "Recruitment task management"
+    },
+    "users": {
+      "title": "Users | December One",
+      "description": "Manage team members, roles, and workspace access"
+    },
+    "userDetail": {
+      "title": "User Details | December One",
+      "description": "View and manage user profile, permissions, and security settings"
+    },
+    "settings": {
+      "title": "Settings | December One",
+      "description": "Customize appearance, notifications, and dashboard layout"
+    },
+    "candidateFields": {
+      "title": "Candidate Fields | December One",
+      "description": "Configure dynamic candidate fields and automation rules"
+    },
+    "profile": {
+      "title": "My Profile | December One",
+      "description": "Manage your personal information, security, and preferences"
+    },
+    "login": {
+      "title": "Sign in | December One",
+      "description": "Sign in to your December One Recruitment CRM workspace"
+    },
+    "integrations": {
+      "title": "Integrations | December One",
+      "description": "Connect third-party services to your workspace"
+    },
+    "statistics": {
+      "title": "Statistics | December One",
+      "description": "Recruitment analytics and team performance metrics"
+    },
+    "notifications": {
+      "title": "Notifications | December One",
+      "description": "Recruitment activity notifications"
+    },
+    "activityFeed": {
+      "title": "Activity Feed | December One",
+      "description": "Chronological system events across your workspace"
+    },
+    "positions": {
+      "title": "Positions | December One",
+      "description": "Manage internal hiring positions"
+    },
+    "positionDetail": {
+      "title": "{name} | Positions | December One",
+      "fallback": "Position | December One"
+    },
+    "department": {
+      "title": "Department | December One",
+      "description": "Department overview placeholder"
+    },
+    "recruiter": {
+      "title": "Recruiter | December One",
+      "description": "Recruiter profile placeholder"
+    },
+    "bridgeKeys": {
+      "title": "Bridge API Keys | December One",
+      "description": "Manage API keys for the DEC ONE Bridge browser extension"
+    },
+    "xray": {
+      "title": "X-Ray Search | December One",
+      "description": "Search candidates across public sources with X-Ray queries"
+    },
+    "calendarSettings": {
+      "title": "Calendar Connections | December One",
+      "description": "Manage Google Calendar connections for recruiting meetings"
+    },
+    "dataCenter": {
+      "title": "Data Center | December One",
+      "description": "Import, export, and synchronize recruitment data"
+    },
+    "applications": {
+      "title": "Applications | December One",
+      "description": "AI-assisted application review workspace"
+    },
+    "applicationDetail": {
+      "title": "{name} | Applications | December One",
+      "fallback": "Application | December One"
+    },
+    "integrationDetail": {
+      "title": "{name} | Integrations | December One",
+      "fallback": "Integration | December One"
+    },
+    "analytics": {
+      "title": "Analytics | December One",
+      "description": "Recruitment analytics, report builder, and performance breakdowns"
+    },
+    "calendar": {
+      "title": "Calendar | December One",
+      "description": "Recruiting interviews and meetings with candidates"
+    },
+    "system": {
+      "title": "System | December One",
+      "description": "Technical ATS overview and system health"
+    },
+    "systemRoles": {
+      "title": "Roles | December One",
+      "description": "Role permissions and module access"
+    },
+    "systemAudit": {
+      "title": "Audit Log | December One",
+      "description": "Access-control and administrative change history"
+    }
+  },
+  "analytics": {
+    "groups": {
+      "recruiters": "Recruiters",
+      "departments": "Departments",
+      "speed": "Speed",
+      "seniority": "Seniority",
+      "sources": "Sources",
+      "rejections": "Rejections"
+    },
+    "seniority": {
+      "junior": "Junior",
+      "middle": "Middle",
+      "senior": "Senior"
+    },
+    "sources": {
+      "workUa": "Work.ua",
+      "linkedin": "LinkedIn",
+      "djinni": "Djinni",
+      "referral": "Referral",
+      "telegram": "Telegram",
+      "website": "Website",
+      "other": "Other"
+    },
+    "rejectionReasons": {
+      "compensation": "Compensation",
+      "experienceMismatch": "Experience mismatch",
+      "noInterest": "No interest",
+      "positionClosed": "Position closed",
+      "other": "Other",
+      "notSuitable": "Not a fit",
+      "declined": "Declined",
+      "noResponse": "No response",
+      "securityFailed": "Failed security check",
+      "counterOffer": "Counter offer"
+    },
+    "departments": {
+      "bu": "BU",
+      "rnd": "RnD",
+      "eng": "Eng",
+      "mass": "Mass"
+    },
+    "metrics": {
+      "hiredCandidates": "Hired candidates",
+      "processedCandidates": "Processed candidates",
+      "stageConversions": "Stage conversions",
+      "hiresByDepartment": "Hires by department",
+      "candidatesByDepartment": "Candidates by department",
+      "timeToHire": "Time to Hire",
+      "timeToFill": "Time to Fill",
+      "seniorityDistribution": "Seniority distribution",
+      "seniorityHires": "Hires by seniority",
+      "sourceCandidates": "Candidates by source",
+      "sourceHires": "Hires by source",
+      "sourceConversion": "Source conversion",
+      "rejections": "Rejections"
+    }
+  },
+  "candidateBases": {
+    "title": "Candidate bases",
+    "all": "All",
+    "names": {
+      "dec_1": "Dec 1",
+      "mass": "Mass"
+    },
+    "descriptions": {
+      "dec_1": "BU, RnD and Eng hiring",
+      "mass": "Mass hiring"
+    },
+    "permissionsDescription": "Choose which candidate bases this user can access.",
+    "allBases": "When no base is selected, the user can access all current and future bases."
+  },
+  "calendar": {
+    "title": "Calendar",
+    "subtitle": "Recruiting meetings across candidates and vacancies",
+    "views": {
+      "day": "Day",
+      "week": "Week",
+      "month": "Month"
+    },
+    "today": "Today",
+    "previous": "Previous period",
+    "next": "Next period",
+    "allDay": "All day",
+    "weekdays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "time": "Time",
+    "meeting": "Meeting",
+    "filters": {
+      "title": "Filters",
+      "recruiter": "Recruiter",
+      "employee": "Team member",
+      "allRecruiters": "All recruiters",
+      "allEmployees": "All team members",
+      "meetingType": "Meeting type",
+      "allTypes": "All types",
+      "status": "Status",
+      "allStatuses": "All statuses",
+      "candidate": "Candidate",
+      "vacancy": "Vacancy",
+      "clear": "Clear filters"
+    },
+    "meetingTypes": {
+      "initial": "Initial screening",
+      "technical": "Technical interview",
+      "final": "Final interview",
+      "other": "Other meeting"
+    },
+    "meetingStatuses": {
+      "planned": "Planned",
+      "confirmed": "Confirmed",
+      "completed": "Completed",
+      "cancelled": "Cancelled"
+    },
+    "participantRoles": {
+      "organizer": "Organizer",
+      "recruiter": "Recruiter",
+      "interviewer": "Interviewer",
+      "observer": "Observer",
+      "external": "External participant"
+    },
+    "availability": {
+      "unverified": "Availability not verified",
+      "available": "Available",
+      "busy": "Busy",
+      "accessDenied": "Calendar access denied"
+    },
+    "details": {
+      "candidate": "Candidate",
+      "vacancy": "Vacancy",
+      "organizer": "Organizer",
+      "participants": "Participants",
+      "duration": "Duration",
+      "minutes": "{count} min",
+      "openCandidate": "Open candidate profile",
+      "noParticipants": "No participants",
+      "googleMeet": "Google Meet",
+      "notSynced": "Not synced to Google Calendar",
+      "timezone": "Time zone"
+    },
+    "empty": {
+      "title": "No meetings in this period",
+      "description": "Schedule a meeting from a candidate profile to see it here."
+    },
+    "errors": {
+      "loadFailed": "Could not load the calendar.",
+      "accessDenied": "You do not have access to this calendar."
+    },
+    "candidate": {
+      "title": "Meetings",
+      "description": "Interviews, their participants and current status",
+      "schedule": "Schedule meeting",
+      "upcoming": "Upcoming",
+      "history": "History",
+      "emptyUpcoming": "No upcoming meetings for this candidate.",
+      "emptyHistory": "No past meetings for this candidate.",
+      "edit": "Reschedule",
+      "cancel": "Cancel",
+      "cancelTitle": "Cancel meeting?",
+      "cancelDescription": "The meeting will be marked as cancelled. Its history is preserved.",
+      "confirmCancel": "Cancel meeting",
+      "saved": "Meeting saved.",
+      "saveFailed": "Could not save the meeting.",
+      "cancelled": "Meeting cancelled.",
+      "cancelFailed": "Could not cancel the meeting.",
+      "loadFailed": "Could not load candidate meetings.",
+      "autoBind": "This candidate and vacancy are bound to the meeting automatically.",
+      "noCandidateEmail": "No candidate email on file",
+      "participants": "Participants",
+      "availabilityUnverified": "Availability not verified",
+      "unknownUser": "Unknown user"
+    },
+    "form": {
+      "createTitle": "Schedule a meeting",
+      "editTitle": "Reschedule meeting",
+      "meetingType": "Meeting type",
+      "organizer": "Organizer",
+      "date": "Date",
+      "startTime": "Start time",
+      "duration": "Duration",
+      "minutes": "{count} min",
+      "internalParticipants": "Internal participants",
+      "addInternal": "Add team member",
+      "externalParticipants": "External emails",
+      "externalPlaceholder": "person@example.com",
+      "add": "Add",
+      "description": "Description",
+      "cancel": "Cancel",
+      "schedule": "Schedule",
+      "save": "Save changes",
+      "required": "This field is required.",
+      "invalidTime": "Enter a valid date and time."
+    },
+    "connections": {
+      "title": "Google Calendar connections",
+      "description": "Connect Google Calendar for ATS to Google event sync. Tokens are encrypted at rest and never sent to the browser.",
+      "connect": "Connect Google Calendar",
+      "disconnect": "Disconnect",
+      "disconnectTitle": "Disconnect Google Calendar?",
+      "disconnectDescription": "Existing ATS meetings stay untouched. Future changes will no longer sync to Google Calendar.",
+      "loadFailed": "Could not load calendar connections.",
+      "connectedAt": "Connected {date}",
+      "own": {
+        "title": "Your calendar",
+        "description": "Used as the organizer calendar for meetings you schedule.",
+        "empty": "Your Google Calendar is not connected. Meetings remain in the ATS, but no Google event or Meet link will be created."
+      },
+      "all": {
+        "title": "All connections",
+        "description": "Google account labels and connection states for the workspace.",
+        "empty": "No Google Calendar connections yet.",
+        "internal": "Internal",
+        "external": "External"
+      },
+      "external": {
+        "title": "External participants",
+        "description": "Authorize free/busy access only. External participants do not receive an ATS account or access to meeting details.",
+        "empty": "No external participants have been added to meetings yet.",
+        "connect": "Connect free/busy",
+        "connected": "Free/busy connected"
+      },
+      "callback": {
+        "connected": "Google Calendar connected.",
+        "denied": "Google Calendar authorization was declined.",
+        "error": "Google Calendar could not be connected. Please try again."
+      },
+      "privacy": {
+        "title": "Privacy and sync direction",
+        "description": "External participants authorize free/busy access only. They never receive ATS access, and private Google event details are not imported.",
+        "oneWay": "Sync is one-way: December One → Google Calendar."
+      },
+      "status": {
+        "active": "Active",
+        "expired": "Expired",
+        "revoked": "Revoked",
+        "disconnected": "Disconnected"
+      },
+      "toast": {
+        "connectFailed": "Could not start Google Calendar authorization.",
+        "disconnected": "Google Calendar disconnected.",
+        "disconnectFailed": "Could not disconnect Google Calendar."
+      }
+    },
+    "availabilityPanel": {
+      "title": "Suggested times",
+      "check": "Check availability",
+      "checking": "Checking…",
+      "checked": "Availability checked. Unverified participants are never treated as free.",
+      "failed": "Availability could not be checked.",
+      "noSlots": "No verified common slots in this window.",
+      "slotsTitle": "Common slots",
+      "warningsTitle": "Unverified participants",
+      "unavailable": "Unavailable"
+    }
+  },
+  "accessControl": {
+    "modules": {
+      "dashboard": "Dashboard",
+      "candidates": "Candidates",
+      "applications": "Applications",
+      "positions": "Positions",
+      "tasks": "Tasks",
+      "pipeline": "Pipeline",
+      "activity": "Activity",
+      "statistics": "Statistics",
+      "analytics": "Analytics",
+      "calendar": "Calendar",
+      "xray": "X-Ray",
+      "users": "Users",
+      "system": "System",
+      "settings": "Settings",
+      "integrations": "Integrations"
+    },
+    "decisions": {
+      "inherit": "Inherit",
+      "allow": "Allow",
+      "deny": "Deny"
+    },
+    "scopes": {
+      "all": "All records",
+      "team": "Team",
+      "own": "Own",
+      "related": "Related",
+      "custom": "Custom"
+    },
+    "labels": {
+      "users": "Users",
+      "departments": "Departments"
+    }
+  },
+  "integrations": {
+    "title": "Integrations",
+    "subtitle": "Connect external services to sync candidates, documents, and workflow events across your recruitment workspace.",
+    "connectedSummary": "Connected",
+    "bridge": {
+      "title": "DEC ONE Bridge",
+      "description": "Save candidates from browser profiles into December One. Create the API key here.",
+      "action": "Manage API key"
+    },
+    "lastSync": "Last Sync",
+    "neverSynced": "Never synced",
+    "syncTypeLabel": "Sync Type",
+    "status": {
+      "connected": "Connected",
+      "notConnected": "Not Connected"
+    },
+    "syncType": {
+      "manual": "Manual",
+      "automatic": "Automatic"
+    },
+    "actions": {
+      "connect": "Connect",
+      "disconnect": "Disconnect",
+      "settings": "Settings",
+      "syncNow": "Sync Now",
+      "comingSoon": "Coming Soon",
+      "openDetails": "Open integration details"
+    },
+    "toast": {
+      "connected": "{name} connected successfully",
+      "disconnected": "{name} disconnected",
+      "synced": "{name} sync completed",
+      "actionFailed": "Integration action failed. Please try again."
+    },
+    "settingsDialog": {
+      "title": "{name} settings",
+      "description": "Configure sync behavior and connection details for this integration.",
+      "syncType": "Sync type",
+      "syncEnabled": "Enable sync",
+      "syncEnabledHint": "Allow this integration to push or pull data.",
+      "notifyOnFailure": "Notify on failure",
+      "notifyOnFailureHint": "Send a notification when a sync job fails.",
+      "accountLabel": "Connected account",
+      "accountPlaceholder": "account@company.com",
+      "spreadsheetId": "Spreadsheet ID",
+      "folderId": "Folder ID",
+      "projectKey": "Project key",
+      "webhookUrl": "Webhook URL",
+      "saved": "Integration settings saved"
+    },
+    "detail": {
+      "back": "Back to integrations",
+      "account": "Connected account",
+      "notConfigured": "Not configured",
+      "configuration": "Configuration",
+      "syncEnabled": "Sync enabled",
+      "notifyOnFailure": "Notify on failure",
+      "yes": "Yes",
+      "no": "No",
+      "spreadsheetId": "Spreadsheet ID",
+      "folderId": "Folder ID",
+      "projectKey": "Project key",
+      "webhookUrl": "Webhook URL",
+      "activityTitle": "Sync activity",
+      "noActivity": "No sync activity recorded yet."
+    },
+    "googleSheets": {
+      "name": "Google Sheets",
+      "description": "Export candidate pipeline data and hiring metrics to shared spreadsheets.",
+      "category": "Productivity",
+      "back": "Back to integrations",
+      "pageDescription": "Connect Google Sheets and preview incoming candidate rows before import.",
+      "lastSyncLabel": "Last sync",
+      "settingsTitle": "Settings",
+      "settingsDescription": "Configure spreadsheet mapping and automatic sync behavior.",
+      "connectionTitle": "Connection",
+      "connectionDescription": "Current Google Sheets connection status for this workspace.",
+      "connectionStatusLabel": "Connection status",
+      "notConfigured": "Not configured",
+      "syncLogTitle": "Sync log",
+      "syncLogDescription": "History of import runs with row-level outcomes.",
+      "syncLogEmpty": "No sync runs recorded yet.",
+      "connection": {
+        "connected": "✅ Connected",
+        "failed": "❌ Connection failed"
+      },
+      "fields": {
+        "spreadsheetId": "Spreadsheet ID",
+        "spreadsheetTitle": "Spreadsheet title",
+        "sheetName": "Sheet name",
+        "totalRows": "Total rows",
+        "worksheetName": "Worksheet Name",
+        "headerRow": "Header Row",
+        "autoSync": "Auto Sync",
+        "syncInterval": "Sync Interval",
+        "account": "Account",
+        "syncType": "Sync type"
+      },
+      "placeholders": {
+        "spreadsheetId": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms",
+        "worksheetName": "Recruitment Pipeline"
+      },
+      "hints": {
+        "autoSync": "Automatically import new rows on the selected interval."
+      },
+      "intervals": {
+        "15m": "Every 15 minutes",
+        "30m": "Every 30 minutes",
+        "1h": "Every hour",
+        "6h": "Every 6 hours",
+        "24h": "Every 24 hours"
+      },
+      "actions": {
+        "testConnection": "Test Connection",
+        "previewCandidates": "Preview Candidates",
+        "importSelected": "Import Selected",
+        "importAllNew": "Import All New",
+        "saveSettings": "Save Settings",
+        "syncNow": "Sync Now"
+      },
+      "import": {
+        "loading": "Importing candidates…",
+        "failed": "Import failed. Please try again.",
+        "toastSummary": "Imported: {imported} new, {duplicates} duplicates, {failed} failed"
+      },
+      "preview": {
+        "title": "Candidate preview",
+        "description": "Review rows from Google Sheets. Select rows to import into the candidate pool.",
+        "loading": "Loading rows from Google Sheets…",
+        "placeholder": "Click Preview Candidates to load rows from the connected spreadsheet.",
+        "empty": "No candidate rows found in the spreadsheet.",
+        "loadFailed": "Failed to load candidate preview.",
+        "newBadge": "NEW",
+        "alreadyExists": "Already Exists",
+        "imported": "Imported",
+        "failed": "Failed",
+        "viewExisting": "View existing candidate",
+        "viewImported": "View imported candidate",
+        "selectAll": "Select all importable rows",
+        "selectRow": "Select {name}",
+        "columns": {
+          "fullName": "Full name",
+          "phone": "Phone",
+          "email": "Email",
+          "appliedPosition": "Applied position",
+          "submissionDate": "Submission date",
+          "status": "Status"
+        }
+      },
+      "syncLog": {
+        "date": "Date",
+        "imported": "Imported",
+        "duplicates": "Duplicates",
+        "errors": "Errors"
+      },
+      "toast": {
+        "saved": "Google Sheets settings saved",
+        "saveFailed": "Failed to save settings",
+        "testFailed": "Connection test failed",
+        "synced": "Sync complete — {imported} imported, {duplicates} duplicates, {errors} errors",
+        "syncFailed": "Sync failed. Check connection and try again."
+      }
+    },
+    "googleDrive": {
+      "name": "Google Drive",
+      "description": "Store and sync candidate documents, resumes, and offer letters.",
+      "category": "Storage"
+    },
+    "jira": {
+      "name": "Jira",
+      "description": "Create and track security checks, onboarding tasks, and hiring tickets.",
+      "category": "Project Management"
+    },
+    "cleverstaff": {
+      "name": "CleverStaff",
+      "description": "Import candidates and vacancies from CleverStaff into your pipeline.",
+      "category": "ATS"
+    },
+    "futureApis": {
+      "name": "Future APIs",
+      "description": "Placeholder for upcoming integrations such as Make.com, webhooks, and custom APIs.",
+      "category": "Extensibility"
+    }
+  },
+  "dataCenter": {
+    "title": "Data Center",
+    "subtitle": "Central hub for importing, exporting, and synchronizing recruitment data across your workspace.",
+    "connectedSummary": "Active import sources",
+    "lastImport": "Last Import",
+    "lastExport": "Last Export",
+    "importedRecords": "Imported Records",
+    "exportedRecords": "Exported Records",
+    "errors": "Errors",
+    "neverImported": "Never imported",
+    "neverExported": "Never exported",
+    "open": "Open",
+    "openComingSoon": "{name} configuration is coming soon.",
+    "sourceLabel": "Source",
+    "status": {
+      "connected": "Connected",
+      "notConnected": "Not Connected"
+    },
+    "tabs": {
+      "imports": "Imports",
+      "exports": "Exports",
+      "synchronization": "Synchronization",
+      "logs": "Logs"
+    },
+    "imports": {
+      "googleForms": {
+        "name": "Google Forms",
+        "description": "Import candidate responses directly from linked Google Forms."
+      },
+      "googleSheets": {
+        "name": "Google Sheets",
+        "description": "Sync rows from shared spreadsheets into the candidate pipeline."
+      },
+      "csvImport": {
+        "name": "CSV Import",
+        "description": "Upload CSV files to bulk-import candidates and application data."
+      },
+      "excelImport": {
+        "name": "Excel Import",
+        "description": "Import structured Excel workbooks with mapped columns and validation."
+      }
+    },
+    "exports": {
+      "googleSheets": {
+        "name": "Google Sheets Export",
+        "description": "Push pipeline snapshots and hiring metrics to shared spreadsheets."
+      },
+      "csvExport": {
+        "name": "CSV Export",
+        "description": "Download filtered candidate lists and reports as CSV files."
+      },
+      "excelExport": {
+        "name": "Excel Export",
+        "description": "Export analytics-ready workbooks for offline review and sharing."
+      }
+    },
+    "sources": {
+      "google-forms": "Google Forms",
+      "google-sheets": "Google Sheets",
+      "csv-import": "CSV Import",
+      "excel-import": "Excel Import",
+      "csv-export": "CSV Export",
+      "excel-export": "Excel Export",
+      "synchronization": "Synchronization"
+    },
+    "sync": {
+      "recentSyncs": "Recent Syncs",
+      "recentSyncsHint": "Completed sync runs in the last 24 hours",
+      "pendingImports": "Pending Imports",
+      "pendingImportsHint": "Queued files and responses awaiting processing",
+      "duplicates": "Duplicates",
+      "duplicatesHint": "Records flagged for merge review",
+      "errors": "Errors",
+      "errorsHint": "Failed imports and sync conflicts",
+      "successRate": "Success Rate",
+      "successRateHint": "Share of successful sync runs this week",
+      "last24h": "Last 24h",
+      "awaitingReview": "Awaiting review",
+      "needsMerge": "Needs merge",
+      "failedRuns": "Failed runs",
+      "healthTitle": "Synchronization health",
+      "healthDescription": "Most pipelines are healthy. Review duplicate candidates and failed CSV rows in the Logs tab."
+    },
+    "logs": {
+      "columns": {
+        "timestamp": "Timestamp",
+        "source": "Source",
+        "action": "Action",
+        "status": "Status"
+      },
+      "status": {
+        "success": "Success",
+        "failed": "Failed",
+        "warning": "Warning",
+        "pending": "Pending"
+      },
+      "actions": {
+        "importCompleted": "Import completed successfully",
+        "newResponsesImported": "New form responses imported",
+        "duplicateReview": "Duplicate records flagged for review",
+        "importFailed": "Import failed — invalid row format",
+        "exportCompleted": "Export completed successfully",
+        "scheduledSync": "Scheduled sync completed",
+        "connectionPending": "Connection setup pending",
+        "batchReconciled": "Batch reconciliation completed"
+      },
+      "empty": {
+        "title": "No activity yet",
+        "description": "Import, export, and sync events will appear here."
+      }
+    }
+  },
+  "departments": {
+    "title": "Departments",
+    "subtitle": "Browse organizational units and open department details."
+  },
+  "xray": {
+    "eyebrow": "Talent sourcing",
+    "title": "X-Ray Search",
+    "subtitle": "Search candidates across public sources",
+    "form": {
+      "sectionTitle": "Search parameters",
+      "sectionHint": "Name + a skill or city + at least one source",
+      "name": "Who are you looking for?",
+      "namePlaceholder": "Test Technician",
+      "mandatorySkills": "Mandatory skills",
+      "skills": "Keywords",
+      "skillsPlaceholder": "Enter a keyword...",
+      "locations": "City",
+      "locationsPlaceholder": "Enter a city...",
+      "sources": "Where to search",
+      "chooseSources": "Select at least one source",
+      "exclude": "Exclude words",
+      "excludeOptional": "(optional)",
+      "excludePlaceholder": "recruiter, course, junior...",
+      "mode": "Mode",
+      "submit": "Search",
+      "searching": "Searching...",
+      "required": "Required"
+    },
+    "queries": {
+      "toggle": "Show generated X-Ray queries",
+      "copy": "Copy",
+      "copied": "Copied"
+    },
+    "state": {
+      "idleTitle": "Ready to search",
+      "idle": "Enter a role, add a skill or city, choose sources, then run the search.",
+      "loading": "Searching...",
+      "errorFallback": "The search could not be completed. Check your connection and try again.",
+      "missingApiKey": "Create .env.local from the example file, add SERPER_API_KEY, then restart npm run dev."
+    },
+    "results": {
+      "sectionTitle": "Search results",
+      "found": "Candidates found: {count}",
+      "shown": "Showing: {count}",
+      "duration": "Completed in {duration}",
+      "sourceErrors": "Some sources returned no results:",
+      "emptyTitle": "No candidates found",
+      "empty": "Try changing the role, skill, city or sources.",
+      "clearFilters": "Clear filters",
+      "loadMore": "Show more",
+      "loadingMore": "Loading...",
+      "end": "No more results for this query.",
+      "limitEnd": "Maximum results available from the search provider reached."
+    },
+    "history": {
+      "title": "Search history",
+      "empty": "Your last 10 searches will appear here.",
+      "delete": "Delete {name}",
+      "restore": "Restore search"
+    },
+    "analytics": {
+      "title": "X-Ray activity",
+      "description": "Your sourcing activity in the selected period",
+      "searches": "Searches",
+      "resultsFound": "Results found",
+      "profileOpens": "Profile previews",
+      "originalOpens": "Original pages opened",
+      "uniqueQueries": "Unique queries",
+      "avgResults": "Avg. results / search",
+      "avgDuration": "Avg. search time",
+      "bySource": "Activity by source",
+      "noData": "No X-Ray activity in this period yet.",
+      "lastActivity": "Last activity: {date}",
+      "error": "Could not load X-Ray statistics.",
+      "open": "Open X-Ray"
+    },
+    "status": {
+      "live": "Live",
+      "generated": "Generated",
+      "unavailable": "Unavailable",
+      "unknown": "Unknown"
+    },
+    "preview": {
+      "candidate": "Candidate preview",
+      "snapshot": "Generated snapshot",
+      "snapshotWarning": "The original page is unavailable",
+      "live": "The original page is available.",
+      "generated": "Information comes from the search result; the original page is unavailable.",
+      "unavailable": "The original page is currently unavailable.",
+      "unknown": "Original page status is not confirmed yet.",
+      "location": "Location",
+      "skills": "Key skills",
+      "info": "Information from the profile",
+      "noInfo": "The search returned only a title. No other data is available.",
+      "openOriginal": "Open original",
+      "close": "Close"
+    },
+    "chip": {
+      "remove": "Remove {value}"
+    },
+    "sources": {
+      "all": "All sources",
+      "choose": "Choose sources",
+      "remove": "Remove {label}"
+    }
+  },
+  "superAdmin": {
+    "eyebrow": "Super Administrator",
+    "subtitle": "Monitor users, integrations, and system health without recruiting operations.",
+    "stats": {
+      "totalUsers": "Total users",
+      "activeUsers": "Active users",
+      "pendingUsers": "Pending users",
+      "integrations": "Connected integrations"
+    },
+    "roleDistribution": {
+      "title": "Users by role",
+      "description": "Current account mix in the workspace."
+    },
+    "integrations": {
+      "title": "Integrations",
+      "description": "Connection status of core ATS services.",
+      "open": "Open",
+      "status": {
+        "connected": "Connected",
+        "disconnected": "Disconnected"
+      }
+    },
+    "errors": {
+      "title": "System errors",
+      "description": "Recent technical failures that need attention.",
+      "empty": "No recent system errors."
+    },
+    "events": {
+      "title": "Technical events",
+      "description": "Latest configuration and integration activity.",
+      "severity": {
+        "info": "Info",
+        "warning": "Warning",
+        "error": "Error"
+      }
+    },
+    "rolesPage": {
+      "title": "Roles and permissions",
+      "description": "Create roles, configure module actions, and define data visibility without code changes.",
+      "resetDefaults": "Reset defaults",
+      "newRole": "New role",
+      "systemRole": "System",
+      "protectedRole": "Protected",
+      "protectedHint": "This system role always grants full access and cannot be edited, disabled, duplicated, or deleted.",
+      "customRole": "Custom",
+      "active": "Active",
+      "inactive": "Inactive",
+      "assignedUsers": "{count} assigned users",
+      "permissionsCount": "{count} permissions",
+      "edit": "Edit",
+      "duplicate": "Duplicate",
+      "activate": "Activate",
+      "deactivate": "Deactivate",
+      "delete": "Delete",
+      "cancel": "Cancel",
+      "deleteConfirm": {
+        "title": "Delete role",
+        "description": "Delete “{name}”? Users assigned to this role will lose its access."
+      },
+      "resetConfirm": {
+        "title": "Reset role catalog",
+        "description": "Restore system roles and remove custom roles? Audit history is preserved."
+      },
+      "toast": {
+        "created": "Role created",
+        "updated": "Role updated",
+        "duplicated": "Role duplicated",
+        "activated": "Role activated",
+        "deactivated": "Role deactivated",
+        "deleted": "Role deleted",
+        "reset": "Default roles restored"
+      },
+      "editor": {
+        "createTitle": "New role",
+        "createDescription": "Define a role name, actions, and data visibility.",
+        "editTitle": "Edit role",
+        "editDescription": "Update actions and data visibility for this role.",
+        "name": "Role name",
+        "namePlaceholder": "e.g. Interviewer",
+        "description": "Description",
+        "descriptionPlaceholder": "What this role is responsible for",
+        "permissionsTitle": "Module actions",
+        "permissionsDescription": "Select the actions this role can perform.",
+        "selectModule": "Select all",
+        "clearModule": "Clear",
+        "scopesTitle": "Data visibility",
+        "scopesDescription": "Choose the default data scope for each module.",
+        "validation": {
+          "nameRequired": "Role name is required"
+        },
+        "created": "Role created",
+        "updated": "Role updated"
+      }
+    },
+    "auditPage": {
+      "title": "Access audit log",
+      "description": "Administrative and access-control changes recorded in this workspace.",
+      "empty": {
+        "title": "No audit events",
+        "description": "Role and permission changes will appear here."
+      },
+      "columns": {
+        "when": "When",
+        "action": "Action",
+        "actor": "Actor",
+        "target": "Target",
+        "details": "Details"
+      },
+      "targetTypes": {
+        "role": "Role",
+        "user": "User"
+      },
+      "showDetails": "Show details",
+      "hideDetails": "Hide details",
+      "actions": {
+        "role_created": "Role created",
+        "role_updated": "Role updated",
+        "role_duplicated": "Role duplicated",
+        "role_activated": "Role activated",
+        "role_deactivated": "Role deactivated",
+        "role_deleted": "Role deleted",
+        "user_role_assigned": "User role assigned",
+        "user_overrides_updated": "User overrides updated",
+        "user_scope_updated": "User data scope updated",
+        "impersonation_started": "Impersonation started",
+        "impersonation_exited": "Impersonation exited",
+        "impersonation_expired": "Impersonation expired",
+        "impersonation_denied": "Impersonation denied"
+      }
+    }
+  },
+  "impersonation": {
+    "action": {
+      "menu": "View as user",
+      "title": "Open temporary session",
+      "description": "A secure, audited session opens in a new tab. Your session stays active here.",
+      "reasonLabel": "Reason (optional)",
+      "reasonPlaceholder": "Why is this access needed?",
+      "start": "Open in new tab",
+      "starting": "Opening…",
+      "success": "Impersonation session opened in a new tab.",
+      "error": "Unable to start the impersonation session.",
+      "popupBlocked": "Allow popups to open the impersonation session."
+    },
+    "banner": {
+      "title": "Impersonation active",
+      "description": "Viewing as {name} until {time}. All actions are attributed to the impersonation session.",
+      "exit": "Exit impersonation",
+      "exiting": "Exiting…",
+      "expired": "Impersonation session expired.",
+      "preparing": "Preparing secure session…",
+      "exitError": "Unable to end the session. Try again."
+    },
+    "enter": {
+      "title": "Preparing secure session",
+      "description": "Verifying your one-time impersonation link…",
+      "errorTitle": "Session could not be started",
+      "back": "Back to dashboard"
+    }
+  },
+  "analyticsPage": {
+    "title": "Analytics",
+    "subtitle": "Explore recruitment performance across metrics, dimensions, and periods",
+    "view": {
+      "visual": "Visual",
+      "table": "Table"
+    },
+    "filters": {
+      "title": "Filters",
+      "period": "Period",
+      "recruiter": "Recruiter",
+      "department": "Department",
+      "vacancy": "Vacancy",
+      "source": "Source",
+      "seniority": "Seniority",
+      "all": "All",
+      "reset": "Reset filters"
+    },
+    "presets": {
+      "day": "Day",
+      "range": "Range",
+      "month": "Month",
+      "months": "Months",
+      "quarter": "Quarter",
+      "year": "Year",
+      "custom": "Custom"
+    },
+    "period": {
+      "from": "From",
+      "to": "To",
+      "months": "Months"
+    },
+    "metrics": {
+      "title": "Metrics"
+    },
+    "breakdown": {
+      "title": "Breakdown",
+      "dimension": "Dimension"
+    },
+    "empty": "No analytics data matches the selected filters.",
+    "loading": "Loading analytics…",
+    "error": "Could not load analytics data.",
+    "retry": "Retry",
+    "export": {
+      "csv": "CSV",
+      "excel": "Excel",
+      "pdf": "PDF"
+    },
+    "report": {
+      "title": "Report builder",
+      "name": "Report name",
+      "metrics": "Metrics",
+      "grouping": "Grouping",
+      "chartType": "Chart type",
+      "save": "Save report",
+      "update": "Update report",
+      "saved": "Report saved.",
+      "updated": "Report updated.",
+      "deleted": "Report deleted.",
+      "new": "New report",
+      "delete": "Delete report",
+      "empty": "No saved reports yet.",
+      "personal": "Personal",
+      "shared": "Shared",
+      "selectTemplate": "Select a report template"
+    },
+    "chart": {
+      "bar": "Bar chart",
+      "pie": "Pie chart",
+      "line": "Line chart"
+    },
+    "table": {
+      "metric": "Metric",
+      "category": "Category",
+      "value": "Value"
+    },
+    "drilldown": {
+      "title": "Details",
+      "empty": "No details available for this selection."
+    }
+  }
+}

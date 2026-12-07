@@ -1,0 +1,3698 @@
+{
+  "common": {
+    "actions": {
+      "save": "Зберегти зміни",
+      "saveShort": "Зберегти",
+      "cancel": "Скасувати",
+      "confirm": "Підтвердити",
+      "clearFilters": "Скинути фільтри",
+      "viewAll": "Переглянути всі",
+      "refresh": "Оновити",
+      "logOut": "Вийти",
+      "create": "Створити",
+      "add": "Додати",
+      "edit": "Редагувати",
+      "close": "Закрити",
+      "view": "Переглянути",
+      "creating": "Створення…",
+      "signingIn": "Вхід…",
+      "createTask": "Створити задачу",
+      "createPosition": "Створити вакансію",
+      "editing": "Редагування"
+    },
+    "search": {
+      "label": "Пошук",
+      "clear": "Очистити пошук",
+      "placeholder": "Шукати кандидатів, вакансії, рекрутерів, задачі..."
+    },
+    "empty": {
+      "noResults": "Нічого не знайдено",
+      "page": "Сторінка",
+      "noDocuments": "Документи не завантажено.",
+      "emDash": "—"
+    },
+    "never": "Ніколи",
+    "password": {
+      "show": "Показати пароль",
+      "hide": "Приховати пароль"
+    },
+    "pagination": {
+      "displaying": "Показано {start}–{end} з {total} користувачів",
+      "candidatesDisplaying": "Показано {start}–{end} з {total} кандидатів",
+      "previous": "Попередня",
+      "next": "Наступна",
+      "previousPage": "Попередня сторінка",
+      "nextPage": "Наступна сторінка"
+    },
+    "copy": {
+      "name": "Ім'я",
+      "phone": "Телефон",
+      "nameCopied": "{label} скопійовано",
+      "copyName": "Копіювати ім'я",
+      "copyPhone": "Копіювати телефон",
+      "copy": "Копіювати",
+      "openProfile": "Відкрити профіль",
+      "clipboard": "Скопійовано в буфер обміну",
+      "failed": "Не вдалося скопіювати"
+    },
+    "aria": {
+      "openNavigation": "Відкрити меню навігації",
+      "userMenu": "Меню користувача",
+      "mainNavigation": "Головна навігація",
+      "navigation": "Навігація",
+      "closePreview": "Закрити перегляд",
+      "markComplete": "Позначити «{title}» виконаним",
+      "uploadAvatar": "Завантажити аватар",
+      "globalSearch": "Відкрити глобальний пошук",
+      "downloadDocument": "Завантажити {label}",
+      "candidateQuickPreview": "Швидкий перегляд кандидата",
+      "pipelineCandidatePreview": "Перегляд кандидата у воронці",
+      "togglePermission": "Перемкнути {permission}",
+      "notifications": "Сповіщення",
+      "unread": "Непрочитані"
+    },
+    "labels": {
+      "candidate": "Кандидат",
+      "recruiter": "Рекрутер",
+      "position": "Вакансія",
+      "status": "Статус",
+      "priority": "Пріоритет",
+      "deadline": "Дедлайн",
+      "description": "Опис",
+      "email": "Електронна пошта",
+      "phone": "Телефон",
+      "role": "Роль",
+      "department": "Відділ",
+      "name": "Ім'я",
+      "actions": "Дії",
+      "timeline": "Хронологія",
+      "language": "Мова",
+      "timezone": "Часовий пояс",
+      "theme": "Тема",
+      "teamLead": "Керівник команди",
+      "lastLogin": "Останній вхід",
+      "stage": "Етап",
+      "riskLevel": "Рівень ризику",
+      "createdDate": "Дата створення",
+      "new": "Новий",
+      "fullName": "Повне ім'я",
+      "age": "Вік",
+      "city": "Місто",
+      "district": "Район",
+      "availableFrom": "Доступний з",
+      "currentStage": "Поточний етап",
+      "risk": "Ризик",
+      "documents": "Документи",
+      "hiringManager": "Керівник найму",
+      "startDate": "Дата початку",
+      "requirements": "Вимоги",
+      "notes": "Нотатки",
+      "currency": "Валюта",
+      "salaryFrom": "Зарплата від",
+      "salaryTo": "Зарплата до",
+      "hiringGoal": "Ціль найму",
+      "currentHired": "Вже найнято",
+      "positionName": "Назва вакансії",
+      "unread": "Непрочитані",
+      "keywords": "Ключові слова"
+    }
+  },
+  "navigation": {
+    "dashboard": "Панель",
+    "candidates": "Кандидати",
+    "pipeline": "Воронка",
+    "positions": "Вакансії",
+    "tasks": "Задачі",
+    "activity": "Стрічка активності",
+    "statistics": "Статистика",
+    "integrations": "Інтеграції",
+    "users": "Користувачі",
+    "settings": "Налаштування",
+    "notifications": "Сповіщення",
+    "myProfile": "Мій профіль",
+    "profile": "Профіль",
+    "analytics": "Аналітика",
+    "calendar": "Календар",
+    "xray": "X-Ray",
+    "dataCenter": "Центр даних",
+    "applications": "Заявки",
+    "departments": "Відділи",
+    "system": "Система",
+    "roles": "Ролі",
+    "audit": "Журнал аудиту"
+  },
+  "layout": {
+    "workspaceName": "Робочий простір December One",
+    "productTagline": "CRM для рекрутингу",
+    "themeToggleSoon": "Перемикач теми (незабаром)",
+    "homeAria": "{name} — головна",
+    "switchToDarkTheme": "Перейти до темної теми",
+    "switchToLightTheme": "Перейти до світлої теми",
+    "activeBase": "Активна база",
+    "activeBaseAria": "Оберіть активну базу кандидатів"
+  },
+  "auth": {
+    "login": {
+      "title": "З поверненням",
+      "subtitle": "Увійдіть до робочого простору December One",
+      "email": "Електронна пошта",
+      "password": "Пароль",
+      "rememberMe": "Запам'ятати мене",
+      "forgotPassword": "Забули пароль?",
+      "submit": "Увійти",
+      "secureAccess": "Безпечний доступ",
+      "demoAccounts": "Демо-облікові записи",
+      "passwordHint": "Пароль для всіх облікових записів:",
+      "invalidCredentials": "Невірна електронна пошта або пароль",
+      "invalidCredentialsHint": "Використайте демо-обліковий запис нижче для входу.",
+      "emailPlaceholder": "you@company.com",
+      "passwordPlaceholder": "Введіть пароль",
+      "mainAria": "Вхід"
+    },
+    "brand": {
+      "headline": "Наймайте розумніше.",
+      "headlineAccent": "Рухайтесь швидше.",
+      "description": "Система відстеження кандидатів для сучасних рекрутингових команд.",
+      "securityNote": "Корпоративна безпека та доступ на основі ролей",
+      "ariaLabel": "Брендинг компанії"
+    },
+    "guard": {
+      "checkingSession": "Перевірка сесії…"
+    },
+    "accessDenied": {
+      "badge": "Обмежена зона",
+      "title": "Доступ заборонено",
+      "description": "У вас немає дозволу переглядати цю сторінку. Зверніться до адміністратора, якщо вважаєте це помилкою.",
+      "requiredAccess": "Необхідний доступ:",
+      "backToDashboard": "Повернутися на панель",
+      "accountSettings": "Налаштування облікового запису",
+      "routeRestricted": "Доступ до {label} обмежено",
+      "roleRestricted": "Ця сторінка доступна лише певним ролям у вашій організації.",
+      "permissionRestricted": "У вас немає дозволів для відкриття {label}."
+    },
+    "roles": {
+      "admin": "Адміністратор",
+      "team_lead": "Керівник команди",
+      "recruiter": "Рекрутер",
+      "super_admin": "Супер адміністратор",
+      "hiring_manager": "Менеджер з найму"
+    },
+    "permissions": {
+      "view_candidates": "Перегляд кандидатів",
+      "edit_candidates": "Редагування кандидатів",
+      "delete_candidates": "Видалення кандидатів",
+      "create_positions": "Створення вакансій",
+      "manage_users": "Керування користувачами",
+      "view_statistics": "Перегляд статистики",
+      "assign_tasks": "Призначення задач",
+      "manage_integrations": "Керування інтеграціями",
+      "edit_positions": "Редагування вакансій",
+      "use_bridge": "Використовувати DEC ONE Bridge",
+      "use_xray": "Використовувати X-Ray пошук",
+      "view_positions": "Перегляд вакансій",
+      "manage_roles": "Керування ролями",
+      "impersonate_users": "Імперсонація користувачів",
+      "view_system_status": "Перегляд стану системи",
+      "view_system_logs": "Перегляд системних журналів",
+      "manage_system_settings": "Керування системними параметрами",
+      "view_candidate_pii": "Перегляд персональних даних кандидатів",
+      "access_dashboard": "Доступ до панелі",
+      "create_candidates": "Створення кандидатів",
+      "change_candidate_stage": "Зміна етапу кандидата",
+      "assign_candidate_owner": "Призначення власника кандидата",
+      "export_candidates": "Експорт кандидатів",
+      "access_pipeline": "Доступ до воронки",
+      "access_applications": "Доступ до заявок",
+      "access_tasks": "Доступ до задач",
+      "access_activity": "Доступ до активності",
+      "access_settings": "Доступ до налаштувань",
+      "view_audit_log": "Перегляд журналу аудиту",
+      "view_calendar": "Перегляд календаря",
+      "view_team_calendars": "Перегляд календарів команди",
+      "create_meetings": "Планування зустрічей",
+      "edit_meetings": "Редагування зустрічей",
+      "cancel_meetings": "Скасування зустрічей",
+      "manage_calendar_connections": "Керування підключеннями календаря",
+      "manage_external_people": "Керування зовнішніми учасниками",
+      "view_analytics": "Перегляд аналітики",
+      "view_recruiter_analytics": "Перегляд аналітики рекрутерів",
+      "view_department_analytics": "Перегляд аналітики підрозділів",
+      "create_report_templates": "Створення шаблонів звітів",
+      "edit_report_templates": "Редагування шаблонів звітів",
+      "delete_report_templates": "Видалення шаблонів звітів",
+      "create_reports": "Створення звітів",
+      "edit_reports": "Редагування звітів",
+      "export_reports": "Експорт звітів"
+    },
+    "permissionDescriptions": {
+      "view_candidates": "Перегляд і відкриття профілів кандидатів у воронці.",
+      "edit_candidates": "Оновлення записів кандидатів, нотаток і рекрутингових даних.",
+      "delete_candidates": "Видалення кандидатів з бази рекрутингу.",
+      "create_positions": "Створення та керування відкритими вакансіями.",
+      "manage_users": "Запрошення користувачів, призначення ролей і керування доступом команди.",
+      "view_statistics": "Доступ до аналітики рекрутингу та звітів про ефективність.",
+      "assign_tasks": "Створення та призначення рекрутингових задач членам команди.",
+      "manage_integrations": "Налаштування Google, Jira, Make.com та інших інтеграцій.",
+      "edit_positions": "Оновлення деталей і статусу вакансій.",
+      "use_bridge": "Створюйте та керуйте особистим API-ключем для розширення браузера DEC ONE Bridge.",
+      "use_xray": "Виконуйте X-Ray пошук і керуйте власною історією пошуків.",
+      "view_positions": "Перегляд вакансій, пов’язаних із наймом.",
+      "manage_roles": "Перегляд ролей і налаштування доступу модулів.",
+      "impersonate_users": "Відкриття тимчасового перегляду від імені іншого користувача з аудитом.",
+      "view_system_status": "Перегляд стану ATS, доступності та технічних налаштувань.",
+      "view_system_logs": "Перегляд технічних подій і системних помилок.",
+      "manage_system_settings": "Керування системними параметрами та доступністю модулів.",
+      "view_candidate_pii": "Доступ до персональних даних кандидатів для технічної діагностики.",
+      "access_dashboard": "Відкриття головної панелі.",
+      "create_candidates": "Додавання нових профілів кандидатів.",
+      "change_candidate_stage": "Переміщення кандидатів між етапами воронки.",
+      "assign_candidate_owner": "Зміна власника кандидата.",
+      "export_candidates": "Експорт списків і звітів кандидатів.",
+      "access_pipeline": "Відкриття візуальної рекрутингової воронки.",
+      "access_applications": "Перегляд вхідних заявок.",
+      "access_tasks": "Відкриття та керування рекрутинговими задачами.",
+      "access_activity": "Перегляд стрічки активності робочого простору.",
+      "access_settings": "Відкриття налаштувань робочого простору.",
+      "view_audit_log": "Перегляд змін контролю доступу та адміністративних дій.",
+      "view_calendar": "Відкриття календаря зустрічей та власних зустрічей.",
+      "view_team_calendars": "Перегляд зустрічей інших рекрутерів і працівників команди.",
+      "create_meetings": "Створення зустрічей для кандидатів і вакансій.",
+      "edit_meetings": "Перенесення та оновлення зустрічей, які доступні для керування.",
+      "cancel_meetings": "Скасування зустрічей, які доступні для керування.",
+      "manage_calendar_connections": "Підключення та відключення облікових записів Google Calendar для планування.",
+      "manage_external_people": "Ведення зовнішніх учасників без акаунта в ATS.",
+      "view_analytics": "Відкриття робочого простору аналітики та панелей рекрутингу.",
+      "view_recruiter_analytics": "Перегляд показників ефективності рекрутингу за рекрутерами.",
+      "view_department_analytics": "Перегляд показників ефективності рекрутингу за підрозділами.",
+      "create_report_templates": "Створення багаторазових шаблонів для аналітичних звітів.",
+      "edit_report_templates": "Оновлення наявних шаблонів аналітичних звітів.",
+      "delete_report_templates": "Видалення шаблонів аналітичних звітів.",
+      "create_reports": "Генерування звітів на основі аналітики рекрутингу.",
+      "edit_reports": "Оновлення та повторний запуск створених звітів.",
+      "export_reports": "Експорт аналітичних звітів у CSV, Excel або PDF."
+    },
+    "validation": {
+      "emailRequired": "Електронна пошта обов'язкова",
+      "emailInvalid": "Введіть коректну адресу електронної пошти",
+      "passwordRequired": "Пароль обов'язковий"
+    }
+  },
+  "dashboard": {
+    "title": "Панель",
+    "subtitle": "Центр керування рекрутингом",
+    "greeting": {
+      "fallbackName": "Рекрутер",
+      "welcome": "Раді бачити вас, {name}",
+      "roleBadge": "Режим {role}",
+      "subtitle": {
+        "default": "Ваш персоналізований огляд рекрутингу.",
+        "recruiter": "Ваша воронка, задачі та інтерв'ю на сьогодні.",
+        "team_lead": "Ефективність команди та воронка найму.",
+        "admin": "Системний огляд користувачів, вакансій та активності.",
+        "super_admin": "Технічний стан, користувачі та інтеграції.",
+        "hiring_manager": "Ваші вакансії, кандидати та інтерв’ю."
+      }
+    },
+    "quickActions": {
+      "newCandidate": "Новий кандидат",
+      "createTask": "Створити задачу",
+      "scheduleInterview": "Запланувати інтерв'ю",
+      "createVacancy": "Створити вакансію"
+    },
+    "customize": {
+      "hint": "Налаштуйте порядок і видимість віджетів на панелі.",
+      "editingHint": "Змінюйте порядок або приховуйте віджети. Зміни зберігаються автоматично.",
+      "customize": "Налаштувати",
+      "done": "Готово",
+      "reset": "Скинути макет",
+      "widgetList": "Віджети",
+      "moveUp": "Вгору",
+      "moveDown": "Вниз",
+      "hideWidget": "Приховати віджет",
+      "showWidget": "Показати віджет",
+      "hiddenHint": "Приховані віджети зберігаються в налаштуваннях і їх можна знову показати.",
+      "widgets": {
+        "quickActions": "Quick Actions",
+        "todaysTasks": "Today's Tasks",
+        "todaysInterviews": "Today's Interviews",
+        "myPipeline": "My Pipeline",
+        "hiringProgress": "Hiring Progress",
+        "newCandidates": "New Candidates",
+        "hotCandidates": "Hot Candidates",
+        "securityCheckQueue": "Security Check Queue",
+        "recentActivity": "Recent Activity",
+        "teamPerformance": "Team Performance",
+        "recruiterWorkload": "Recruiter Workload",
+        "hiringFunnel": "Hiring Funnel",
+        "openVacancies": "Open Vacancies",
+        "tasksAttention": "Tasks Requiring Attention",
+        "teamActivity": "Latest Team Activity",
+        "systemOverview": "System Overview",
+        "usersOverview": "Users",
+        "departmentsOverview": "Departments",
+        "vacanciesOverview": "Vacancies",
+        "candidatesOverview": "Candidates",
+        "tasksOverview": "Tasks",
+        "integrationsOverview": "Integrations",
+        "latestActivity": "Latest Activity"
+      }
+    },
+    "sections": {
+      "quickActions": {
+        "title": "Швидкі дії",
+        "description": "Швидкий перехід до типових робочих процесів"
+      },
+      "todaysTasks": {
+        "title": "Задачі на сьогодні",
+        "description": "Пріоритетні дії на сьогодні"
+      },
+      "todaysInterviews": {
+        "title": "Інтерв'ю на сьогодні",
+        "description": "Заплановані інтерв'ю на сьогодні"
+      },
+      "myPipeline": {
+        "title": "Моя воронка",
+        "description": "Ваші кандидати за етапами"
+      },
+      "hiringProgress": {
+        "title": "Прогрес найму",
+        "description": "Активні вакансії та залишок найму"
+      },
+      "newCandidates": {
+        "title": "Нові кандидати",
+        "description": "Нещодавно додані до вашої воронки"
+      },
+      "hotCandidates": {
+        "title": "Гарячі кандидати",
+        "description": "Пріоритетні кандидати, що потребують дії"
+      },
+      "securityCheckQueue": {
+        "title": "Черга перевірки безпеки",
+        "description": "Кандидати, що очікують перевірку"
+      },
+      "recentActivity": {
+        "title": "Остання активність",
+        "description": "Останні оновлення у робочому просторі"
+      },
+      "teamPerformance": {
+        "title": "Ефективність команди",
+        "description": "Ключові показники найму команди"
+      },
+      "recruiterWorkload": {
+        "title": "Навантаження рекрутерів",
+        "description": "Активне навантаження по рекрутерах",
+        "candidates": "кандидатів",
+        "tasks": "задач",
+        "applications": "заявок",
+        "interviews": "інтерв'ю"
+      },
+      "hiringFunnel": {
+        "title": "Воронка найму",
+        "description": "Конверсія воронки за етапами"
+      },
+      "openVacancies": {
+        "title": "Відкриті вакансії",
+        "description": "Активні потреби в наймі по відділах"
+      },
+      "tasksAttention": {
+        "title": "Задачі, що потребують уваги",
+        "description": "{count} елементів потребують дії"
+      },
+      "teamActivity": {
+        "title": "Остання активність команди",
+        "description": "Останні дії вашої команди"
+      },
+      "systemOverview": {
+        "title": "Огляд системи",
+        "description": "Загальний знімок рекрутингу організації"
+      },
+      "usersOverview": {
+        "title": "Користувачі",
+        "description": "Члени команди та розподіл ролей"
+      },
+      "departmentsOverview": {
+        "title": "Відділи",
+        "description": "Огляд організаційної структури"
+      },
+      "vacanciesOverview": {
+        "title": "Вакансії",
+        "description": "Відкриті позиції та терміновість найму"
+      },
+      "candidatesOverview": {
+        "title": "Кандидати",
+        "description": "Обсяг воронки та активні етапи"
+      },
+      "tasksOverview": {
+        "title": "Задачі",
+        "description": "Відкриті рекрутингові задачі та дедлайни"
+      },
+      "integrationsOverview": {
+        "title": "Інтеграції",
+        "description": "Підключені сервіси та статус синхронізації"
+      },
+      "latestActivity": {
+        "title": "Остання активність",
+        "description": "Останні події у робочому просторі"
+      },
+      "referralsOverview": {
+        "title": "Рекомендації",
+        "description": "Огляд реферальної воронки"
+      },
+      "referrals": {
+        "new": {
+          "title": "Нові рекомендації",
+          "description": "Awaiting recruiter review"
+        },
+        "converted": {
+          "title": "Конвертовано сьогодні",
+          "description": "Recommendations added to pipeline today"
+        },
+        "duplicates": {
+          "title": "Дублікати",
+          "description": "Matches with existing candidates"
+        }
+      },
+      "needAttention": {
+        "title": "Need Attention",
+        "description": "{count} items need action"
+      },
+      "upcomingInterviews": {
+        "title": "Upcoming Interviews",
+        "description": "Scheduled for today"
+      },
+      "recruitmentFunnel": {
+        "title": "Recruitment Funnel",
+        "description": "Pipeline conversion by stage"
+      },
+      "recentCandidates": {
+        "title": "Recent Candidates",
+        "description": "Latest activity across your pipeline"
+      },
+      "empty": {
+        "noTasks": "Наразі немає активних задач."
+      }
+    },
+    "empty": {
+      "noTasks": "Наразі немає активних задач."
+    },
+    "interviewStatus": {
+      "scheduled": "Заплановано",
+      "in_progress": "В процесі",
+      "completed": "Завершено",
+      "cancelled": "Скасовано"
+    },
+    "securityStatus": {
+      "pending": "Очікує",
+      "in_review": "На перевірці",
+      "escalated": "Ескальовано"
+    },
+    "integrationStatus": {
+      "connected": "Підключено",
+      "warning": "Потребує уваги",
+      "disconnected": "Відключено",
+      "lastSync": "Остання синхронізація {time}"
+    },
+    "needAttentionCard": {
+      "title": "Потребують уваги",
+      "description": "Перегляньте та вирішіть негайно"
+    },
+    "stats": {
+      "candidates": "Кандидати",
+      "openPositions": "Відкриті вакансії",
+      "tasks": "Задачі",
+      "todaysInterviews": "Інтерв'ю на сьогодні"
+    },
+    "taskStatus": {
+      "pending": "Очікує",
+      "in_progress": "В процесі",
+      "scheduled": "Заплановано",
+      "completed": "Завершено"
+    }
+  },
+  "candidates": {
+    "title": "Кандидати",
+    "subtitle": "Керуйте та відстежуйте всіх кандидатів.",
+    "addCandidate": "Додати кандидата",
+    "createCandidate": "Створити кандидата",
+    "drawer": {
+      "title": "Додати кандидата",
+      "description": "Створіть нового кандидата та додайте його до воронки.",
+      "placeholders": {
+        "fullName": "Олена Коваленко",
+        "phone": "+380 67 123 4567",
+        "email": "olena.kovalenko@email.ua",
+        "selectPosition": "Оберіть вакансію",
+        "selectRecruiter": "Оберіть рекрутера",
+        "notes": "Додаткові нотатки про кандидата..."
+      },
+      "resume": {
+        "title": "Резюме (необов'язково)",
+        "select": "Прикріпити PDF, DOC або DOCX",
+        "hint": "PDF, DOC або DOCX до 5 МБ.",
+        "remove": "Видалити резюме",
+        "invalidType": "Підтримуються лише PDF, DOC та DOCX.",
+        "tooLarge": "Файл перевищує 5 МБ.",
+        "readFailed": "Не вдалося прочитати файл."
+      }
+    },
+    "validation": {
+      "fullNameRequired": "Повне ім'я обов'язкове",
+      "minAge": "Мінімальний вік — 18",
+      "maxAge": "Максимальний вік — 70",
+      "phoneRequired": "Номер телефону обов'язковий",
+      "emailRequired": "Потрібна дійсна електронна пошта",
+      "positionRequired": "Вакансія обов'язкова",
+      "recruiterRequired": "Рекрутер обов'язковий",
+      "cityRequired": "Місто обов'язкове",
+      "districtRequired": "Район обов'язковий",
+      "availableFromRequired": "Дата доступності обов'язкова"
+    },
+    "timeline": {
+      "title": "Хронологія активності",
+      "description": "Повна історія подій рекрутингу для цього кандидата",
+      "searchPlaceholder": "Шукати в хронології...",
+      "searchAria": "Пошук у хронології",
+      "showMore": "Показати більше",
+      "showLess": "Показати менше",
+      "empty": {
+        "title": "Подій не знайдено.",
+        "description": "Спробуйте змінити фільтри або пошуковий запит."
+      },
+      "filters": {
+        "all": "Усі",
+        "recruitment": "Рекрутинг",
+        "security": "Безпека",
+        "documents": "Документи",
+        "automation": "Автоматизація"
+      }
+    },
+    "table": {
+      "fullName": "Повне ім'я",
+      "age": "Вік",
+      "phone": "Телефон",
+      "position": "Вакансія",
+      "recruiter": "Рекрутер",
+      "currentStage": "Поточний етап",
+      "risk": "Ризик",
+      "created": "Створено",
+      "actions": "Дії",
+      "fullNameEn": "Повне ім'я (англ.)",
+      "columns": "Стовпці",
+      "customize": "Налаштувати стовпці",
+      "visibility": "Видимі стовпці",
+      "order": "Порядок стовпців",
+      "reorderHint": "Перетягніть, щоб змінити порядок. Приховані стовпці зберігаються.",
+      "reset": "Скинути стовпці",
+      "dragHandle": "Перетягнути {column}",
+      "minOne": "Має залишитися принаймні один стовпець",
+      "editColumns": "Редагувати",
+      "doneEditing": "Готово",
+      "restoreColumn": "Додати стовпець",
+      "hiddenColumns": "Приховані стовпці",
+      "hideColumn": "Приховати {column}",
+      "dragColumn": "Перетягнути {column}",
+      "new": "Новий"
+    },
+    "empty": {
+      "title": "Жоден кандидат не відповідає пошуку",
+      "description": "Спробуйте змінити фільтри або пошуковий запит. Також можна додати нового кандидата."
+    },
+    "preview": {
+      "title": "Перегляд кандидата",
+      "openProfile": "Відкрити профіль",
+      "copyName": "Копіювати ім'я",
+      "copyPhone": "Копіювати телефон",
+      "ariaLabel": "Швидкий перегляд кандидата",
+      "openSourceProfile": "Відкрити вихідний профіль",
+      "sourceProfile": "Вихідний профіль"
+    },
+    "toast": {
+      "added": "{name} додано до кандидатів",
+      "duplicateBlocked": "Виявлено дублікат — {name} уже існує",
+      "createFailed": "Не вдалося створити кандидата"
+    },
+    "profile": {
+      "notFound": {
+        "title": "Кандидата не знайдено",
+        "description": "Цей профіль могли видалити або посилання недійсне.",
+        "back": "Назад до кандидатів"
+      },
+      "toast": {
+        "pipelineUpdated": "Воронку оновлено · додано до хронології активності",
+        "statusUpdated": "Статус оновлено · додано до хронології активності",
+        "referralUpdated": "Реферальну інформацію оновлено · додано до хронології активності",
+        "changesSaved": "Зміни збережено",
+        "rejected": "Кандидата відхилено · додано до хронології активності",
+        "securityCheckRequired": "Спочатку надішліть кандидата на перевірку безпеки",
+        "deleted": "Кандидата видалено"
+      },
+      "sections": {
+        "recruitmentProgress": {
+          "title": "Прогрес рекрутингу",
+          "description": "Поточний етап у процесі найму"
+        },
+        "personalInfo": "Особиста інформація",
+        "recruitmentInfo": "Рекрутингова інформація",
+        "referral": {
+          "title": "Реферальна інформація",
+          "description": "Відстежуйте, як кандидат потрапив у воронку"
+        },
+        "riskAssessment": "Оцінка ризику",
+        "riskLevel": "Рівень ризику",
+        "riskReasons": "Причини ризику",
+        "documents": {
+          "title": "Документи",
+          "description": "Завантажені документи кандидата"
+        },
+        "cvExperience": "Резюме / Досвід",
+        "recruiterNotes": "Нотатки рекрутера",
+        "candidateSummary": {
+          "title": "Профіль кандидата",
+          "description": "Ключові дані та поточний статус рекрутингу",
+          "name": "Ім'я",
+          "nameEn": "Ім'я (англ.)",
+          "nameEnAuto": "Транслітеровано автоматично",
+          "nameEnManual": "Змінено вручну",
+          "phone": "Телефон",
+          "age": "Вік",
+          "position": "Позиція",
+          "recruiter": "Рекрутер",
+          "sourceProfile": "Вихідний профіль",
+          "risk": "Ризик",
+          "currentStatus": "Поточний статус"
+        }
+      },
+      "notesPlaceholder": "Додайте нотатки рекрутера...",
+      "noNotes": "Нотаток ще немає.",
+      "backToCandidates": "Назад до кандидатів",
+      "currentStage": "Поточний етап",
+      "stageHistory": "Історія етапів",
+      "stageHistoryHidden": "Приховано ({count})",
+      "stageHistoryShowLess": "Згорнути",
+      "stageMoveHint": "Натисніть на етап, щоб перемістити кандидата",
+      "rejection": {
+        "button": "Відмова",
+        "title": "Причина відмови",
+        "description": "Оберіть причину, щоб перевести кандидата у статус «Відмова».",
+        "reasons": {
+          "notSuitable": "Не підходить",
+          "declined": "Відмовився",
+          "noResponse": "Не відповідає",
+          "securityFailed": "Не пройшов СБ",
+          "counterOffer": "Контр-офер"
+        }
+      },
+      "editing": "Редагування",
+      "interactions": {
+        "types": {
+          "profile_updated": "Профіль оновлено",
+          "candidate_created": "Кандидата створено",
+          "stage_changed": "Етап змінено",
+          "base_changed": "Базу змінено",
+          "comment_added": "Коментар додано",
+          "comment_updated": "Коментар оновлено",
+          "comment_deleted": "Коментар видалено",
+          "resume_uploaded": "Резюме завантажено",
+          "keyword_added": "Ключове слово додано",
+          "keyword_updated": "Ключове слово оновлено",
+          "keyword_removed": "Ключове слово видалено"
+        },
+        "title": "Історія взаємодій",
+        "description": "База, коментарі та повна історія дій із кандидатом.",
+        "base": "База кандидатів",
+        "stageAtCreation": "Етап створення",
+        "keywords": "Ключові слова",
+        "keywordPlaceholder": "Додайте ключове слово",
+        "addKeyword": "Додати",
+        "removeKeyword": "Видалити {keyword}",
+        "addComment": "Новий коментар",
+        "commentPlaceholder": "Введіть коментар…",
+        "saveComment": "Зберегти коментар",
+        "history": "Історія взаємодій",
+        "stageHistory": "Історія етапів",
+        "empty": "Історій поки немає.",
+        "stage": "Етап",
+        "toast": {
+          "baseChanged": "Базу кандидата змінено",
+          "commentAdded": "Коментар додано"
+        },
+        "errors": {
+          "saveFailed": "Не вдалося зберегти зміни."
+        }
+      },
+      "addedFrom": "Додано з",
+      "origins": {
+        "manual": "Вручну",
+        "cv": "Завантаження CV",
+        "utility": "Утиліта",
+        "googleForms": "Google Forms",
+        "googleSheets": "Google Sheets",
+        "application": "Заявка",
+        "linkedin": "LinkedIn",
+        "workUa": "Work.ua",
+        "djinni": "Djinni",
+        "referral": "Рекомендація",
+        "telegram": "Telegram",
+        "website": "Сайт",
+        "other": "Інше",
+        "custom": "Інше джерело",
+        "unknown": "Невідомо"
+      },
+      "restricted": {
+        "title": "Обмежений профіль кандидата",
+        "description": "Цього кандидата веде інший рекрутер. Доступні лише ім'я кандидата та рекрутер."
+      },
+      "recommend": {
+        "sectionTitle": "Рекомендувати",
+        "sectionDescription": "Передайте кандидата на іншу вакансію або команді.",
+        "sectionHint": "Створіть рекомендацію з профілю кандидата — дані заповняться автоматично.",
+        "button": "Рекомендувати",
+        "title": "Рекомендувати кандидата",
+        "description": "Кандидат з'явиться у списку рекомендацій і буде доступний для перегляду команді.",
+        "candidate": "Кандидат",
+        "phone": "Телефон",
+        "phoneRequired": "Додайте телефон кандидата перед рекомендацією.",
+        "recommendedBy": "Хто рекомендує",
+        "position": "Вакансія",
+        "positionPlaceholder": "Виберіть вакансію",
+        "comment": "Коментар",
+        "commentPlaceholder": "Чому ви рекомендуєте цього кандидата?",
+        "submit": "Створити рекомендацію",
+        "success": "Рекомендацію створено",
+        "error": "Не вдалося створити рекомендацію"
+      },
+      "delete": {
+        "button": "Видалити",
+        "title": "Видалити кандидата?",
+        "description": "Видалити {name} з воронки. Цю дію не можна скасувати.",
+        "confirm": "Видалити кандидата"
+      },
+      "rejected": "Відхилено",
+      "current": "Поточний етап",
+      "completed": "Завершено"
+    },
+    "referral": {
+      "badge": {
+        "label": "Реферал: {name}"
+      },
+      "fields": {
+        "source": "Джерело кандидата",
+        "employeeName": "Ім'я співробітника-реферала",
+        "department": "Відділ реферала",
+        "notes": "Нотатки реферала"
+      },
+      "placeholders": {
+        "source": "Оберіть джерело",
+        "employeeName": "Введіть ім'я співробітника",
+        "department": "Оберіть відділ",
+        "notes": "Необов'язкові нотатки про реферал…"
+      },
+      "filters": {
+        "source": "Джерело"
+      },
+      "sources": {
+        "work_ua": "Work.ua",
+        "linkedin": "LinkedIn",
+        "djinni": "Djinni",
+        "referral": "Реферал",
+        "telegram": "Telegram",
+        "website": "Вебсайт",
+        "other": "Інше"
+      }
+    },
+    "documents": {
+      "downloaded": "{label} завантажено",
+      "empty": {
+        "title": "Документи не завантажено",
+        "description": "Завантажте резюме, паспорт та інші обов'язкові файли для профілю кандидата."
+      },
+      "required": {
+        "title": "Обов'язкові документи",
+        "description": "Відстежуйте обов'язкові файли для цього кандидата."
+      },
+      "status": {
+        "uploaded": "Завантажено",
+        "missing": "Відсутній",
+        "pending": "Очікує"
+      },
+      "types": {
+        "cv": "Резюме",
+        "passport": "Паспорт",
+        "tax_number": "ІПН (фото)",
+        "reserve_plus": "Резерв+",
+        "military_id": "Військовий квиток",
+        "certificate": "Сертифікат",
+        "other": "Інше"
+      },
+      "actions": {
+        "replace": "Замінити",
+        "deleteAria": "Видалити {label}"
+      },
+      "upload": {
+        "title": "Завантажити документ",
+        "replaceTitle": "Замінити документ",
+        "description": "Додайте новий файл до профілю кандидата.",
+        "replaceDescription": "Замініть існуючий файл, зберігаючи тип документа.",
+        "chooseType": "Що завантажуємо?",
+        "chooseTypeDescription": "Оберіть тип документа, щоб продовжити.",
+        "changeType": "Змінити тип",
+        "documentType": "Тип документа",
+        "file": "Файл",
+        "filePlaceholder": "Оберіть PDF або зображення",
+        "filePlaceholderPassport": "Оберіть одне або кілька фото",
+        "filePlaceholderTaxNumber": "Оберіть фото ІПН",
+        "filePlaceholderReservePlus": "Оберіть PDF Резерв+",
+        "fileHint": "PDF, JPG, PNG, WEBP · макс. 5 МБ",
+        "fileHintPassport": "JPG, PNG, WEBP · можна вибрати кілька фото, вони стискаються автоматично",
+        "fileHintTaxNumber": "Одне фото: JPG, PNG, WEBP · макс. 5 МБ",
+        "fileHintReservePlus": "Один PDF-файл Резерв+ · файли eVOD_ розпізнаються автоматично",
+        "notes": "Нотатки",
+        "notesPlaceholder": "Необов'язкові нотатки про документ…",
+        "uploadedByHint": "Буде записано як завантажено {name}.",
+        "submit": "Завантажити",
+        "selectedFiles": "Вибрано файлів: {count}",
+        "errors": {
+          "invalidType": "Підтримуються лише PDF та файли зображень.",
+          "invalidPassportType": "Для паспорта підтримуються лише фото JPG, PNG, WEBP або GIF.",
+          "invalidTaxNumberType": "Для ІПН потрібне одне фото JPG, PNG, WEBP або GIF.",
+          "invalidReservePlusType": "Для Резерв+ потрібен один PDF-файл.",
+          "tooLarge": "Розмір файлу має бути не більше 5 МБ.",
+          "photoTooLarge": "Кожне фото має бути не більше 30 МБ.",
+          "tooManyPhotos": "Можна вибрати не більше {count} фото.",
+          "compressionFailed": "Не вдалося стиснути фото до 5 МБ. Спробуйте менші файли.",
+          "fileRequired": "Оберіть файл для завантаження.",
+          "uploadFailed": "Не вдалося завантажити документ. Спробуйте ще раз.",
+          "invalidCvType": "Для CV підтримуються лише PDF, DOCX та TXT."
+        },
+        "fileHintCv": "CV: PDF, DOCX або TXT до 5 МБ. Відскановані PDF розпізнаються локально."
+      },
+      "preview": {
+        "uploadedOn": "Завантажено {date}",
+        "uploadedBy": "Завантажив(ла) {name}",
+        "notes": "Нотатки: {text}",
+        "download": "Завантажити",
+        "legacyPlaceholder": "Попередній перегляд недоступний для старих тестових документів. Завантажте файл-заглушку.",
+        "unsupportedPreview": "Попередній перегляд для цього типу файлу недоступний. Скористайтеся завантаженням."
+      },
+      "delete": {
+        "title": "Видалити документ?",
+        "description": "Видалити «{label}» з профілю кандидата. Цю дію не можна скасувати.",
+        "confirm": "Видалити"
+      },
+      "toast": {
+        "uploaded": "{label} завантажено",
+        "replaced": "{label} замінено",
+        "deleted": "{label} видалено",
+        "deleteFailed": "Не вдалося видалити документ",
+        "cvEnriched": "Дані CV додано до профілю кандидата",
+        "cvNoChanges": "Немає нових даних CV для додавання",
+        "cvParseFailed": "Не вдалося прочитати CV. Файл збережено, але дані не видобуто.",
+        "cvNoText": "У CV не знайдено тексту, який можна прочитати. Файл збережено, але дані не видобуто.",
+        "reserveEnriched": "Дані Резерв+ додано до профілю кандидата",
+        "reserveNoChanges": "Немає нових даних Резерв+ для додавання",
+        "reserveParseFailed": "Не вдалося прочитати Резерв+. Файл збережено, але дані не видобуто.",
+        "reserveNoText": "У Резерв+ не знайдено тексту, який можна прочитати. Файл збережено, але дані не видобуто."
+      }
+    },
+    "automation": {
+      "actions": {
+        "title": "Рекрутингові дії",
+        "description": "Запуск робочих процесів рекрутингу для автоматизації Make",
+        "securityCheck": {
+          "label": "Надіслати на перевірку безпеки",
+          "description": "Створити задачу в Jira через автоматизацію Make",
+          "completed": "Перевірку безпеки створено",
+          "approved": "Перевірку безпеки схвалено",
+          "approve": "Схвалити перевірку безпеки",
+          "approveSuccess": "Перевірку безпеки схвалено",
+          "approveError": "Не вдалося схвалити перевірку безпеки",
+          "reject": "Перевірку не пройдено",
+          "rejectSuccess": "Кандидата переведено у статус «Відмова»",
+          "rejectError": "Не вдалося зафіксувати негативний результат",
+          "failedReason": "Не пройшов СБ"
+        },
+        "onboarding": {
+          "label": "Онбординг-форма",
+          "description": "Заповнити дані онбордингу та завантажити файл",
+          "completed": "Онбординг створено"
+        },
+        "cleverStaff": {
+          "label": "Експорт у CleverStaff",
+          "description": "Синхронізувати профіль кандидата з CleverStaff"
+        },
+        "interview": {
+          "label": "Запланувати інтерв'ю",
+          "description": "Забронювати слот інтерв'ю з синхронізацією календаря"
+        }
+      },
+      "status": {
+        "title": "Статус автоматизації",
+        "description": "Стан інтеграцій для рекрутингових процесів",
+        "created": "Створено",
+        "pending": "Очікує",
+        "exported": "Експортовано",
+        "notExported": "Не експортовано",
+        "connected": "Підключено",
+        "disconnected": "Відключено",
+        "securityCheck": "Перевірка безпеки",
+        "onboarding": "Онбординг",
+        "cleverStaff": "CleverStaff",
+        "googleDrive": "Google Drive",
+        "noJiraTask": "Задачу Jira ще не створено",
+        "board": "Дошка: {board}",
+        "subtasksCreated": "{count, plural, one {# підзадачу створено} few {# підзадачі створено} many {# підзадач створено} other {# підзадач створено}}",
+        "noOnboarding": "Процес онбордингу не розпочато",
+        "exportSoon": "Інтеграція експорту незабаром",
+        "driveLinked": "Папку документів кандидата підключено"
+      },
+      "onboarding": {
+        "title": "Онбординг-форма",
+        "description": "Поля заповнено з картки кандидата та вакансії. Змініть будь-яке значення та завантажте JSON-файл.",
+        "form": {
+          "stepTypeTitle": "Тип оформлення",
+          "stepTypeDescription": "Спочатку виберіть тип оформлення, після чого відкриються дані онбордингу.",
+          "typeOptions": {
+            "office": "Оформлення в офісі з повним пакетом онбордингу.",
+            "onTime": "Швидке оформлення без розширеного пакета."
+          },
+          "back": "Назад",
+          "emailHint": "Корпоративна пошта: {email}",
+          "sections": {
+            "candidate": "Кандидат",
+            "vacancy": "Вакансія",
+            "onboarding": "Дані оформлення"
+          },
+          "fields": {
+            "fullName": "1. Повне ПІБ",
+            "phone": "2. Номер телефону",
+            "email": "3. E-mail",
+            "registrationDate": "4. Дата оформлення",
+            "registrationTime": "5. Час оформлення",
+            "location": "6. Локація",
+            "department": "7. Департамент",
+            "team": "8. Команда",
+            "position": "9. Позиція",
+            "manager": "10. Керівник",
+            "vt": "11. ВТ",
+            "accessPass": "12. Access pass",
+            "recruiter": "13. Рекрутер",
+            "employmentType": "14. Оформлення",
+            "booking": "15. Бронювання",
+            "leaveWithoutPay": "16. Відпустка без збереження",
+            "securityJiraLink": "17. Security"
+          },
+          "options": {
+            "employmentType": {
+              "office": "Офіс",
+              "onTime": "Вчасно"
+            },
+            "booking": {
+              "none": "Без",
+              "standard": "Стандартне",
+              "withViolation": "з Порушенням"
+            },
+            "leaveWithoutPay": {
+              "yes": "Так",
+              "no": "Ні"
+            }
+          },
+          "placeholders": {
+            "registrationDate": "Виберіть дату"
+          },
+          "validation": {
+            "required": "Це поле обов'язкове",
+            "dateRequired": "Виберіть дату оформлення",
+            "timeInvalid": "Введіть коректний час",
+            "emailInvalid": "Введіть коректний e-mail або залиште порожнім"
+          },
+          "toast": {
+            "downloaded": "Файл онбордингу завантажено",
+            "error": "Не вдалося завантажити файл онбордингу"
+          },
+          "submit": "Завантажити файл"
+        },
+        "checklist": "Чеклист онбордингу",
+        "checklistItems": {
+          "equipment": "Обладнання",
+          "corporateAccounts": "Корпоративні облікові записи",
+          "documents": "Документи",
+          "nda": "NDA",
+          "training": "Навчання"
+        },
+        "toast": {
+          "created": "Онбординг {jiraKey} створено · додано до хронології активності",
+          "error": "Не вдалося створити онбординг"
+        }
+      },
+      "securityCheck": {
+        "title": "Надіслати на перевірку безпеки",
+        "description": "Перегляньте дані кандидата перед створенням задачі в Jira через автоматизацію Make.",
+        "candidateName": "Ім'я кандидата",
+        "securityBoard": "Дошка безпеки",
+        "defaultDescription": "Розпочати перевірку безпеки для {name}. Вакансія: {position}.",
+        "toast": {
+          "created": "Задачу перевірки безпеки {jiraKey} створено · додано до хронології активності",
+          "error": "Не вдалося створити задачу перевірки безпеки"
+        }
+      }
+    },
+    "createForm": {
+      "comment": "Коментар",
+      "vacancy": "Вакансія",
+      "vacancyRequired": "Виберіть вакансію",
+      "vacancyBaseUnavailable": "Обрана вакансія недоступна в жодній доступній базі кандидатів."
+    },
+    "loadError": {
+      "title": "Не вдалося завантажити кандидатів",
+      "description": "Під час отримання кандидатів з бази даних сталася помилка.",
+      "retry": "Повторити"
+    },
+    "questionnaire": {
+      "title": "Анкета",
+      "description": "Додаткові відповіді, імпортовані з Google Forms / Sheets"
+    },
+    "assignment": {
+      "title": "Призначення",
+      "description": "Власник у пулі кандидатів і призначений рекрутер",
+      "assignedTitle": "Відповідальний рекрутер",
+      "assignedDescription": "Рекрутер, який зараз відповідає за цього кандидата",
+      "assignedOn": "Призначено",
+      "poolLabel": "Доступний у пулі кандидатів",
+      "poolHint": "Цей кандидат ще не призначений жодному рекрутеру.",
+      "takeIntoWork": "Взяти в роботу",
+      "takeSuccess": "Кандидата призначено вам",
+      "takeFailed": "Не вдалося призначити кандидата"
+    },
+    "cvReader": {
+      "action": "Створити з резюме",
+      "title": "Створити кандидата з резюме",
+      "description": "Завантажте резюме — ми розпізнаємо дані локально, а ви підтвердите їх перед створенням.",
+      "select": "Оберіть резюме",
+      "hint": "PDF, DOCX або TXT до 5 МБ. Для scanned PDF можна використати OCR.",
+      "parsing": "Обробляємо резюме…",
+      "ocr": "Розпізнаємо текст зі скану…",
+      "reviewTitle": "Перевірте дані кандидата",
+      "reviewDescription": "Перевірте розпізнані поля та заповніть відсутні перед створенням.",
+      "attachedFile": "Оригінальний файл",
+      "confirm": "Створити кандидата",
+      "parseFailed": "Не вдалося розпізнати резюме. Заповніть дані вручну.",
+      "unsupportedType": "Підтримуються лише PDF, DOCX та TXT.",
+      "tooLarge": "Файл перевищує 5 МБ.",
+      "extracted": "Розпізнані поля",
+      "unmatched": "Потрібно перевірити",
+      "confirmRequired": "Підтвердьте створення кандидата після перевірки даних.",
+      "duplicateHint": "Якщо кандидат уже існує, ми попередимо перед збереженням."
+    }
+  },
+  "candidateForm": {
+    "fields": {
+      "selectPlaceholder": "Виберіть значення",
+      "base": {
+        "placeholder": "Виберіть базу кандидатів",
+        "label": "База кандидатів"
+      },
+      "city": {
+        "placeholder": "Виберіть місто",
+        "label": "Місто"
+      },
+      "district": {
+        "placeholder": "Виберіть район",
+        "label": "Район"
+      },
+      "position": {
+        "placeholder": "Виберіть позицію",
+        "label": "Позиція"
+      },
+      "recruiter": {
+        "placeholder": "Виберіть рекрутера",
+        "label": "Рекрутер"
+      },
+      "stage": {
+        "placeholder": "Виберіть етап",
+        "label": "Етап"
+      },
+      "sourceId": {
+        "label": "Джерело"
+      },
+      "sourceLabel": {
+        "label": "Уточнення джерела"
+      },
+      "rejectionReasonId": {
+        "label": "Причина відмови"
+      },
+      "seniority": {
+        "label": "Seniority"
+      },
+      "departmentId": {
+        "label": "Відділ"
+      },
+      "vacancyId": {
+        "label": "Вакансія"
+      },
+      "firstContactAt": {
+        "label": "Дата першого контакту"
+      },
+      "offerAcceptedAt": {
+        "label": "Дата прийняття оферу"
+      },
+      "isRecommended": {
+        "label": "Рекомендація",
+        "description": "Кандидата рекомендовано співробітником"
+      },
+      "recommenderFullName": {
+        "label": "ПІБ рекомендодавця",
+        "placeholder": "Введіть ПІБ рекомендодавця"
+      },
+      "firstName": {
+        "label": "Ім'я"
+      },
+      "lastName": {
+        "label": "Прізвище"
+      },
+      "patronymic": {
+        "label": "По батькові"
+      },
+      "fullName": {
+        "label": "ПІБ (українською)",
+        "placeholder": "Олена Коваленко",
+        "description": "Ім'я українською або англійською"
+      },
+      "fullNameEn": {
+        "label": "ПІБ (англійською)",
+        "placeholder": "Kovalenko Olena"
+      },
+      "fullNameEnSource": {
+        "label": "Джерело англійського ПІБ"
+      },
+      "age": {
+        "label": "Вік"
+      },
+      "phone": {
+        "label": "Телефон",
+        "placeholder": "+380 67 123 4567"
+      },
+      "email": {
+        "label": "Електронна пошта",
+        "placeholder": "olena.kovalenko@email.ua"
+      },
+      "experience": {
+        "label": "Досвід",
+        "placeholder": "Опишіть відповідний досвід..."
+      },
+      "keywords": {
+        "label": "Ключові слова",
+        "placeholder": "Додайте ключове слово та натисніть Enter"
+      },
+      "skills": {
+        "label": "Навички",
+        "placeholder": "Виберіть навички"
+      },
+      "relativesInRF": {
+        "label": "Родичі в РФ",
+        "description": "Кандидат має родичів у Російській Федерації"
+      },
+      "workedInTOT": {
+        "label": "Робота на ТОТ",
+        "description": "Кандидат раніше працював на тимчасово окупованих територіях"
+      },
+      "reserveMissing": {
+        "label": "Відсутній Reserve+",
+        "description": "Документ Reserve+ відсутній або неповний"
+      },
+      "taxNumber": {
+        "label": "РНОКПП",
+        "placeholder": "10 цифр"
+      },
+      "militaryCategory": {
+        "label": "Категорія обліку"
+      },
+      "risk": {
+        "label": "Рівень ризику"
+      },
+      "salaryExpectation": {
+        "label": "Очікувана зарплата",
+        "placeholder": "50000"
+      },
+      "notes": {
+        "label": "Нотатки",
+        "placeholder": "Додаткові нотатки про кандидата..."
+      }
+    },
+    "errors": {
+      "required": "Це поле обов'язкове",
+      "email": "Введіть коректну електронну пошту",
+      "phone": "Введіть коректний номер телефону",
+      "number": "Введіть число",
+      "url": "Введіть коректне посилання",
+      "invalid": "Некоректне значення"
+    }
+  },
+  "applications": {
+    "clear": {
+      "title": "Очистити заявки",
+      "confirmTitle": "Очистити заявки?",
+      "confirm": "Усі заявки буде видалено. Кандидати та вакансії не зміняться.",
+      "confirmAction": "Очистити",
+      "cancel": "Скасувати",
+      "success": "Заявки очищено",
+      "failed": "Не вдалося очистити заявки"
+    },
+    "title": "Заявки",
+    "subtitle": "AI-робочий простір для перегляду вхідних заявок кандидатів.",
+    "loading": "Завантаження заявок…",
+    "backToList": "Назад до заявок",
+    "openApplication": "Відкрити",
+    "submitted": "Подано",
+    "email": "Email",
+    "phone": "Телефон",
+    "recruiter": "Рекрутер",
+    "status": {
+      "new": "Нова",
+      "assigned": "Призначено",
+      "under_review": "На розгляді",
+      "approved": "Схвалено",
+      "rejected": "Відхилено",
+      "needs_info": "Потрібна інформація",
+      "archived": "Архів",
+      "duplicate": "Дублікат"
+    },
+    "table": {
+      "candidate": "Кандидат",
+      "position": "Вакансія",
+      "status": "Статус",
+      "owner": "Відповідальний",
+      "submitted": "Подано",
+      "actions": "Дії"
+    },
+    "empty": {
+      "title": "Заявок ще немає",
+      "description": "Імпортовані заявки з’являться тут для перегляду."
+    },
+    "filters": {
+      "searchPlaceholder": "Пошук за кандидатом, вакансією або рекрутером…",
+      "status": "Статус",
+      "source": "Джерело",
+      "owner": "Відповідальний",
+      "allStatuses": "Усі статуси",
+      "allSources": "Усі джерела",
+      "allOwners": "Усі відповідальні",
+      "unassigned": "Без відповідального",
+      "clear": "Скинути фільтри",
+      "sources": {
+        "google_forms": "Google Forms",
+        "work_ua": "Work.ua",
+        "robota_ua": "Robota.ua",
+        "linkedin": "LinkedIn",
+        "referral": "Рекомендація",
+        "manual": "Вручну"
+      }
+    },
+    "ownership": {
+      "title": "Призначення",
+      "description": "Відстежуйте відповідального та статус обробки спільної заявки.",
+      "unassignedDescription": "Ця заявка очікує, поки рекрутер візме її в роботу.",
+      "responsibleRecruiter": "Відповідальний рекрутер",
+      "responsibleRecruiterDescription": "Рекрутер, який зараз відповідає за цю заявку",
+      "assignedOn": "Призначено",
+      "owner": "Відповідальний",
+      "assignedDate": "Дата призначення",
+      "currentStatus": "Поточний статус",
+      "none": "Немає",
+      "notAssigned": "Не призначено",
+      "newBadge": "Нова",
+      "takeIntoWork": "Взяти в роботу",
+      "takeSuccess": "Заявку призначено вам",
+      "takeFailed": "Не вдалося взяти заявку в роботу",
+      "processingInfo": "Цю заявку зараз обробляє {name}.",
+      "ownedByYou": "Ви обробляєте цю заявку",
+      "reassignPlaceholder": "Перепризначити…",
+      "reassignSuccess": "Заявку перепризначено на {name}"
+    },
+    "activity": {
+      "title": "Хронологія активності",
+      "description": "Події імпорту та призначення для цієї заявки.",
+      "empty": "Активності ще немає.",
+      "events": {
+        "applicationImported": "Заявку імпортовано",
+        "assignedToRecruiter": "Заявку призначено {name}",
+        "reassignedToRecruiter": "Заявку перепризначено {name}"
+      }
+    },
+    "source": {
+      "google_forms": "Google Form",
+      "google_sheets": "Google Sheets",
+      "csv": "Імпорт CSV",
+      "excel": "Імпорт Excel",
+      "manual": "Ручне введення",
+      "work_ua": "Work.ua",
+      "robota_ua": "Robota.ua",
+      "linkedin": "LinkedIn",
+      "referral": "Реферал"
+    },
+    "questionnaire": {
+      "title": "Відповіді анкети",
+      "description": "Відповіді, надані разом із цією заявкою.",
+      "empty": "Додаткових відповідей анкети не надано.",
+      "questions": {
+        "yearsExperience": "Роки досвіду",
+        "smdExperience": "Досвід SMD-пайки",
+        "schematics": "Читання схем",
+        "tools": "Інструменти та обладнання",
+        "availability": "Доступність",
+        "location": "Локація",
+        "military": "Документи військового обліку",
+        "resumeUrl": "Посилання на резюме"
+      }
+    },
+    "aiIntelligence": {
+      "title": "AI Candidate Intelligence",
+      "description": "Автоматичний аналіз, який допомагає рекрутерам швидко прийняти рішення щодо кандидата.",
+      "overallRecommendation": "Загальна рекомендація",
+      "technicalMatch": "Технічна відповідність",
+      "skillsAnalysis": "Аналіз навичок",
+      "experienceSummary": "Підсумок досвіду",
+      "availability": "Доступність",
+      "riskAssessment": "Оцінка ризиків",
+      "aiNotes": "AI-нотатки",
+      "aiTimeline": "AI-хронологія",
+      "confidenceScore": "Рівень впевненості",
+      "recruiterDecision": "Рішення рекрутера",
+      "recruiterDecisionHint": "Зафіксуйте рішення щодо цієї заявки.",
+      "recommendation": {
+        "highly_recommended": "Настійно рекомендовано",
+        "recommended": "Рекомендовано",
+        "needs_manual_review": "Потрібен ручний перегляд",
+        "not_recommended": "Не рекомендовано"
+      },
+      "matchLevel": {
+        "excellent": "Відмінна відповідність",
+        "strong": "Сильна відповідність",
+        "average": "Середня відповідність",
+        "weak": "Слабка відповідність"
+      },
+      "skills": {
+        "electronics": "Електроніка",
+        "soldering": "Пайка",
+        "schematics": "Схеми",
+        "diagnostics": "Діагностика",
+        "testing": "Тестування",
+        "automation": "Автоматизація",
+        "documentation": "Документація"
+      },
+      "experience": {
+        "yearsRepairing": "4 роки ремонту електроніки",
+        "smdSoldering": "Досвід SMD-пайки",
+        "readsSchematics": "Читає електричні схеми",
+        "oscilloscopeExperience": "Досвід роботи з осцилографами",
+        "qaExperience": "2 роки ручного та автоматизованого тестування",
+        "apiTesting": "API-тестування з Postman"
+      },
+      "availabilityOptions": {
+        "ready_immediately": "Готовий негайно",
+        "two_weeks": "2 тижні",
+        "one_month": "1 місяць",
+        "negotiable": "За домовленістю"
+      },
+      "risk": {
+        "relatives_rf": "Родичі в РФ",
+        "relatives_tot": "Родичі в ТОТ",
+        "military_status": "Військовий облік",
+        "missing_documents": "Відсутні документи",
+        "incomplete_questionnaire": "Неповна анкета"
+      },
+      "riskLevel": {
+        "green": "Без ризику",
+        "yellow": "Перевірити",
+        "red": "Ризик"
+      },
+      "notes": {
+        "app001Notes": "Кандидат демонструє сильну технічну базу. Ймовірно підходить на вакансію Electronics Engineer. Рекомендуємо запросити на інтерв’ю.",
+        "app002Notes": "Гарна QA-база, але анкета неповна. Рекомендується ручний перегляд перед інтерв’ю.",
+        "defaultNotes": "Недостатньо даних для автоматичного аналізу. Потрібен ручний перегляд рекрутером."
+      },
+      "timeline": {
+        "applicationReceived": "Заявку отримано",
+        "questionnaireAnalyzed": "Анкету проаналізовано",
+        "duplicateCheckCompleted": "Перевірку дублікатів завершено",
+        "riskEvaluated": "Ризики оцінено",
+        "readyForReview": "Готово до перегляду рекрутером"
+      },
+      "confidence": {
+        "completeQuestionnaire": "Висока впевненість, оскільки анкета заповнена повністю.",
+        "partialQuestionnaire": "Помірна впевненість — деякі поля анкети відсутні.",
+        "limitedData": "Низька впевненість через обмежені дані заявки."
+      },
+      "decisions": {
+        "approve": "Схвалити",
+        "reject": "Відхилити",
+        "needMoreInfo": "Потрібна додаткова інформація",
+        "assignRecruiter": "Призначити рекрутера"
+      },
+      "decisionToast": {
+        "approve": "Заявку схвалено",
+        "reject": "Заявку відхилено",
+        "need_more_info": "Позначено як потребує додаткової інформації",
+        "assign_recruiter": "Призначення рекрутера зафіксовано"
+      }
+    }
+  },
+  "referrals": {
+    "title": "Рекомендації",
+    "subtitle": "Керуйте рефералами співробітників і конвертуйте їх у кандидатів.",
+    "createButton": "+ Нова рекомендація",
+    "empty": "No recommendations match your filters.",
+    "tabs": {
+      "candidates": "Кандидати",
+      "recommendations": "Рекомендації",
+      "archived": "Архів",
+      "ariaLabel": "Candidates section navigation"
+    },
+    "status": {
+      "new": "New",
+      "contacted": "Contacted",
+      "waiting": "Waiting",
+      "converted": "Converted",
+      "duplicate": "Duplicate",
+      "rejected": "Rejected"
+    },
+    "table": {
+      "candidate": "Candidate",
+      "phone": "Phone",
+      "recommendedBy": "Recommended By",
+      "suggestedPosition": "Suggested Position",
+      "status": "Status",
+      "created": "Created",
+      "actions": "Actions"
+    },
+    "filters": {
+      "searchPlaceholder": "Search by name, phone, employee, or position…",
+      "status": "Status",
+      "allStatuses": "All Statuses",
+      "duplicatesOnly": "Лише дублікати"
+    },
+    "actions": {
+      "convert": "Convert",
+      "archive": "Archive",
+      "openCandidate": "Open Candidate",
+      "copyName": "Копіювати ім'я",
+      "copyPhone": "Копіювати телефон",
+      "open": "Відкрити",
+      "edit": "Редагувати",
+      "restore": "Відновити",
+      "deletePermanently": "Видалити назавжди"
+    },
+    "badges": {
+      "duplicate": "Дублікат",
+      "converted": "Конвертовано",
+      "archived": "В архіві",
+      "new": "Новий",
+      "rejected": "Відхилено"
+    },
+    "detail": {
+      "description": "Recommendation details and next steps.",
+      "phone": "Phone",
+      "recommendedBy": "Recommended By",
+      "suggestedPosition": "Suggested Position",
+      "comment": "Comment",
+      "status": "Status",
+      "created": "Created",
+      "openCandidate": "Open Candidate",
+      "convert": "Convert to Candidate"
+    },
+    "edit": {
+      "title": "Редагувати рекомендацію",
+      "description": "Update referral details and status.",
+      "submit": "Зберегти зміни",
+      "fields": {
+        "status": "Status"
+      },
+      "errors": {
+        "failed": "Unable to update recommendation. Try again."
+      }
+    },
+    "linkedBanner": {
+      "title": "Пов'язана рекомендація",
+      "recommendedBy": "Рекомендовано: {name}",
+      "openRecommendation": "Відкрити рекомендацію"
+    },
+    "duplicateSave": {
+      "alreadyCreated": "Кандидат уже створений",
+      "title": "Виявлено дублікат кандидата",
+      "candidateLabel": "Кандидат",
+      "recruiterLabel": "Рекрутер",
+      "stageLabel": "Поточний етап",
+      "cancel": "Скасувати",
+      "openExisting": "Відкрити існуючого",
+      "createAnyway": "Створити все одно",
+      "restrictedNotice": "Цього кандидата веде інший рекрутер. Доступна лише обмежена інформація про профіль."
+    },
+    "create": {
+      "title": "New Recommendation",
+      "description": "Submit an employee referral for recruiter review.",
+      "submit": "Create Recommendation",
+      "fields": {
+        "candidateName": "Recommended Candidate Name",
+        "phone": "Phone",
+        "recommendedBy": "Recommended By",
+        "department": "Department",
+        "suggestedPosition": "Suggested Position",
+        "comment": "Comment"
+      },
+      "placeholders": {
+        "recommendedBy": "Enter employee name",
+        "department": "Select department"
+      },
+      "errors": {
+        "required": "Name, phone, and recommended by are required.",
+        "failed": "Unable to create recommendation. Try again."
+      }
+    },
+    "convert": {
+      "title": "Convert to Candidate",
+      "description": "Create a candidate profile from {name}.",
+      "submit": "Save Candidate",
+      "positionRequiredHint": "Position is required — select a vacancy before saving."
+    },
+    "duplicate": {
+      "badge": "Дублікат",
+      "openCandidate": "Відкрити кандидата",
+      "tooltip": {
+        "existsTitle": "Кандидат уже існує",
+        "title": "Існуючий кандидат",
+        "unknownCandidate": "Невідомий кандидат",
+        "recruiter": "Рекрутер: {name}",
+        "createdDate": "Створено: {date}"
+      }
+    },
+    "duplicateCreate": {
+      "alreadyCreated": "Кандидат уже створений",
+      "inlineTitle": "⚠ Кандидат уже існує",
+      "title": "Кандидат уже існує",
+      "description": "Номер телефону збігається з {name}.",
+      "recruiter": "Рекрутер: {name}",
+      "openExisting": "Відкрити існуючого",
+      "continueAnyway": "Продовжити все одно"
+    },
+    "profile": {
+      "recommendedBy": "Recommended By",
+      "department": "Department",
+      "suggestedPosition": "Suggested Position",
+      "referralDate": "Referral Date",
+      "comment": "Comment",
+      "empty": "No linked recommendation for this candidate."
+    },
+    "profileSection": {
+      "title": "Реферальна інформація",
+      "description": "Дані з оригінальної рекомендації співробітника"
+    },
+    "archived": {
+      "title": "Archived Recommendations",
+      "subtitle": "Previously archived referral submissions.",
+      "empty": "No archived recommendations.",
+      "cannotConvert": "Archived recommendations cannot be converted.",
+      "deleteConfirm": {
+        "title": "Видалити рекомендацію назавжди?",
+        "description": "Це назавжди видалить рекомендацію для {name}. Дію не можна скасувати.",
+        "confirm": "Видалити назавжди"
+      },
+      "toast": {
+        "restored": "Рекомендацію відновлено",
+        "deleted": "Рекомендацію видалено назавжди"
+      }
+    },
+    "toast": {
+      "created": "Recommendation created",
+      "updated": "Рекомендацію оновлено",
+      "duplicateDetected": "Duplicate detected — candidate already exists",
+      "converted": "Recommendation converted to candidate",
+      "archived": "Recommendation archived"
+    }
+  },
+  "pipeline": {
+    "title": "Воронка",
+    "subtitle": "Візуальний процес рекрутингу.",
+    "views": {
+      "board": "Дошка",
+      "list": "Список"
+    },
+    "stats": {
+      "total": "Кандидати",
+      "inProgress": "В процесі",
+      "offers": "Оффери",
+      "hired": "Найнято"
+    },
+    "toast": {
+      "moved": "Кандидата переміщено на етап {stage}",
+      "moveFailed": "Не вдалося перемістити кандидата",
+      "securityRequired": "Спочатку надішліть кандидата на перевірку безпеки"
+    },
+    "preview": {
+      "title": "Перегляд кандидата",
+      "openProfile": "Відкрити профіль",
+      "copyName": "Копіювати ім'я",
+      "copyPhone": "Копіювати телефон",
+      "noDocuments": "Документи не завантажено.",
+      "ariaLabel": "Перегляд кандидата у воронці"
+    },
+    "card": {
+      "openProfile": "Відкрити профіль",
+      "copy": "Копіювати",
+      "cv": "Резюме",
+      "docCount": "{count, plural, one {# док.} few {# док.} many {# док.} other {# док.}}"
+    },
+    "listView": {
+      "emptyTitle": "Немає кандидатів за вашими фільтрами",
+      "emptyDescription": "Спробуйте змінити або скинути фільтри"
+    },
+    "base": "База",
+    "stageManager": {
+      "manage": "Керувати етапами",
+      "title": "Етапи воронки",
+      "description": "Назви та порядок етапів зберігаються окремо для кожної бази.",
+      "add": "Додати етап",
+      "namePlaceholder": "Назва етапу",
+      "nameRequired": "Введіть назву етапу",
+      "save": "Зберегти",
+      "cancel": "Скасувати",
+      "rename": "Перейменувати",
+      "activate": "Активувати",
+      "deactivate": "Деактивувати",
+      "active": "Активний",
+      "inactive": "Неактивний",
+      "reorderHint": "Перетягніть етапи, щоб змінити порядок. Історію кандидатів збережено.",
+      "toastSaved": "Етапи воронки збережено",
+      "toastFailed": "Не вдалося зберегти етапи",
+      "archiveConfirm": "Деактивувати етап? Кандидати на ньому залишаться, але нові переходи будуть заборонені."
+    }
+  },
+  "tasks": {
+    "title": "Задачі",
+    "subtitle": "Керування рекрутинговими задачами",
+    "newTask": "Нова задача",
+    "tabs": {
+      "all": "Усі",
+      "active": "Активні",
+      "completed": "Завершені",
+      "overdue": "Прострочені",
+      "team": "Задачі команди"
+    },
+    "empty": {
+      "title": "Задач не знайдено",
+      "createHint": "Створіть задачу, щоб розпочати",
+      "filterHint": "Жодна задача не відповідає цьому фільтру",
+      "teamTitle": "Задач команди не знайдено",
+      "teamDescription": "Тут з'являться задачі, призначені рекрутерам."
+    },
+    "assignedTo": "Показано задачі, призначені {name}",
+    "preview": {
+      "title": "Перегляд задачі"
+    },
+    "drawer": {
+      "title": "Нова задача",
+      "description": "Створіть задачу та призначте її члену команди.",
+      "titlePlaceholder": "напр. Запланувати технічне інтерв'ю",
+      "descriptionPlaceholder": "Опишіть необхідну дію...",
+      "assignee": "Виконавець",
+      "addRelatedObject": "+ Додати пов'язаний об'єкт",
+      "relatedObjects": "Пов'язані об'єкти",
+      "removeRelated": "Прибрати",
+      "selectCandidateOptional": "Оберіть кандидата (необов'язково)",
+      "selectVacancyOptional": "Оберіть вакансію (необов'язково)",
+      "selectDepartmentOptional": "Оберіть відділ (необов'язково)"
+    },
+    "fields": {
+      "title": "Назва"
+    },
+    "aria": {
+      "complete": "Завершити «{title}»",
+      "preview": "Перегляд задачі"
+    },
+    "team": {
+      "taskCount": "{count, plural, one {# задача} few {# задачі} many {# задач} other {# задач}}"
+    },
+    "status": {
+      "todo": "До виконання",
+      "in_progress": "В процесі",
+      "done": "Виконано",
+      "cancelled": "Скасовано"
+    },
+    "priority": {
+      "critical": "Критичний",
+      "high": "Високий",
+      "medium": "Середній",
+      "low": "Низький"
+    },
+    "toast": {
+      "created": "Задачу успішно створено",
+      "completed": "Задачу завершено",
+      "completedNamed": "«{title}» завершено",
+      "statusUpdated": "Статус оновлено на {status}"
+    },
+    "validation": {
+      "titleRequired": "Назва обов'язкова",
+      "descriptionRequired": "Опис обов'язковий",
+      "candidateRequired": "Кандидат обов'язковий",
+      "positionRequired": "Вакансія обов'язкова",
+      "recruiterRequired": "Рекрутер обов'язковий",
+      "deadlineRequired": "Дедлайн обов'язковий"
+    }
+  },
+  "statistics": {
+    "title": "Статистика",
+    "subtitle": "Показники рекрутингу в реальному часі по всьому робочому простору",
+    "metrics": {
+      "candidates": "Кандидати",
+      "activePipeline": "{count} активних у воронці",
+      "newThisWeek": "+{count} цього тижня",
+      "vacancies": "Активні вакансії",
+      "closedVacancies": "{count} закрито",
+      "hiringGoal": "{count} ціль найму",
+      "tasks": "Відкриті задачі",
+      "completedTasks": "{count} завершено",
+      "dueToday": "{count} на сьогодні",
+      "hires": "Всього найнято",
+      "hiresThisMonth": "{count} цього місяця",
+      "securityQueue": "{count} у черзі безпеки",
+      "candidatesAdded": "Додано кандидатів",
+      "interviews": "Інтерв'ю",
+      "securityPassed": "Пройдено безпеку",
+      "offers": "Офери",
+      "hired": "Найнято",
+      "rejected": "Відхилено",
+      "timeToHire": "Час до найму",
+      "pipelineConversion": "Конверсія воронки",
+      "filteredScope": "Відфільтровано",
+      "inInterviewStage": "На етапі інтерв'ю",
+      "securityCleared": "Перевірку безпеки пройдено",
+      "offerStage": "На етапі оферу",
+      "successfulHires": "Успішні найми за період",
+      "closedOut": "Відхилені за період",
+      "noHireData": "Немає даних про найм",
+      "avgDaysToHire": "Середній час до найму",
+      "hiredVsAdded": "Найняті vs додані"
+    },
+    "funnel": {
+      "title": "Воронка рекрутингу",
+      "description": "Розподіл воронки за етапами"
+    },
+    "filters": {
+      "title": "Фільтри",
+      "description": "Уточніть метрики за командою, роллю та періодом",
+      "recruiter": "Рекрутер",
+      "department": "Відділ",
+      "position": "Позиція",
+      "dateRange": "Період",
+      "customFrom": "Від",
+      "customTo": "До",
+      "all": "Усі",
+      "reset": "Скинути фільтри",
+      "presets": {
+        "today": "Сьогодні",
+        "week": "Тиждень",
+        "month": "Місяць",
+        "quarter": "Квартал",
+        "year": "Рік",
+        "custom": "Довільний період"
+      }
+    },
+    "export": {
+      "csv": "Експорт CSV",
+      "excel": "Експорт Excel"
+    }
+  },
+  "settings": {
+    "title": "Налаштування",
+    "subtitle": "Налаштуйте зовнішній вигляд, сповіщення та макет панелі для робочого простору.",
+    "sections": {
+      "appearance": {
+        "title": "Зовнішній вигляд",
+        "description": "Оберіть, як December One виглядає на вашому пристрої."
+      },
+      "language": {
+        "title": "Мова",
+        "description": "Оберіть бажану мову інтерфейсу."
+      },
+      "timezone": {
+        "title": "Часовий пояс",
+        "description": "Використовується для дедлайнів, інтерв'ю та нагадувань."
+      },
+      "dateFormat": {
+        "title": "Формат дати",
+        "description": "Визначає відображення дат у застосунку."
+      },
+      "notifications": {
+        "title": "Сповіщення",
+        "description": "Керуйте отриманням оновлень робочого простору."
+      },
+      "dashboard": {
+        "title": "Налаштування панелі",
+        "description": "Показуйте або приховуйте віджети панелі для вашої ролі."
+      },
+      "candidateFields": {
+        "title": "Поля кандидата",
+        "description": "Налаштуйте динамічні поля профілю та форм кандидата.",
+        "linkTitle": "Керування полями кандидата",
+        "linkDescription": "Створюйте, редагуйте, впорядковуйте поля та налаштовуйте правила валідації."
+      },
+      "pipelineStages": {
+        "title": "Етапи найму",
+        "description": "Налаштовуйте назви, порядок і доступність етапів воронки окремо для кожної бази кандидатів.",
+        "hint": "Оберіть базу кандидатів, щоб змінити її етапи найму.",
+        "empty": "Немає доступних баз кандидатів."
+      },
+      "integrations": {
+        "title": "Інтеграції",
+        "description": "Підключайте зовнішні сервіси, такі як Google Sheets, Drive та Jira.",
+        "linkTitle": "Керування інтеграціями",
+        "linkDescription": "Налаштовуйте підключення, перевіряйте доступ і переглядайте дані перед імпортом."
+      },
+      "bridgeKeys": {
+        "title": "Розширення браузера",
+        "description": "Підключіть розширення DEC ONE Bridge один раз за допомогою особистого API-ключа.",
+        "linkTitle": "Керування ключами Bridge",
+        "linkDescription": "Створюйте та скасовуйте ключі для розширення браузера."
+      },
+      "calendarConnections": {
+        "title": "Підключення календаря",
+        "description": "Підключіть Google Calendar для синхронізації подій і перевірки доступності.",
+        "linkTitle": "Керування Google Calendar",
+        "linkDescription": "Підключіть або відключіть свій Google Calendar і перегляньте підключення команди."
+      },
+      "presentationDemo": {
+        "title": "Presentation Demo",
+        "description": "Інструменти розробника для офлайн-демо набору даних.",
+        "resetTitle": "Скинути демо-дані",
+        "resetDescription": "Очистити всі локально збережені рекрутингові дані та відновити стандартний демо-набір.",
+        "resetAction": "Reset Demo Data"
+      }
+    },
+    "notifications": {
+      "taskReminders": {
+        "label": "Нагадування про задачі",
+        "description": "Нагадувати про майбутні та прострочені рекрутингові задачі."
+      },
+      "email": {
+        "label": "Сповіщення електронною поштою",
+        "description": "Отримувати важливі оновлення на електронну пошту."
+      },
+      "browser": {
+        "label": "Браузерні сповіщення",
+        "description": "Показувати браузерні сповіщення для термінових подій."
+      },
+      "candidateUpdates": {
+        "label": "Оновлення кандидатів",
+        "description": "Сповіщати про зміни профілів кандидатів або етапів воронки."
+      }
+    },
+    "widgets": {
+      "todaysTasks": {
+        "label": "Задачі на сьогодні",
+        "description": "Пріоритетні дії, призначені вам або вашій команді."
+      },
+      "stats": {
+        "label": "Ключові показники",
+        "description": "Кандидати, вакансії, задачі та кількість інтерв'ю."
+      },
+      "needAttention": {
+        "label": "Потребує уваги",
+        "description": "Елементи, що потребують негайних дій рекрутера."
+      },
+      "upcomingInterviews": {
+        "label": "Майбутні інтерв'ю",
+        "description": "Інтерв'ю, заплановані на сьогодні."
+      },
+      "recruitmentFunnel": {
+        "label": "Воронка рекрутингу",
+        "description": "Конверсія воронки за етапами."
+      },
+      "recentCandidates": {
+        "label": "Останні кандидати",
+        "description": "Остання активність кандидатів у воронці."
+      },
+      "recentActivity": {
+        "label": "Остання активність",
+        "description": "Оновлення робочого простору та дії команди."
+      }
+    },
+    "toast": {
+      "saved": "Налаштування збережено"
+    },
+    "bridgeKeys": {
+      "back": "Назад до налаштувань",
+      "title": "DEC ONE Bridge",
+      "subtitle": "Створіть особистий API-ключ один раз і збережіть його у розширенні браузера.",
+      "createTitle": "Новий API-ключ",
+      "createDescription": "Ключ матиме доступ до відділів і вакансій на читання та дозвіл створювати кандидатів.",
+      "create": "Створити API-ключ",
+      "defaultName": "DEC ONE Bridge",
+      "hint": "Вставте ключ у розширення один раз: Options → Bridge API key → Save & connect. Більше не потрібно цього робити, доки ключ не скасовано або розширення не скинуто. Ключ показується лише один раз.",
+      "listTitle": "Створені ключі",
+      "loading": "Завантаження ключів…",
+      "empty": "API-ключів ще немає.",
+      "loadError": "Не вдалося завантажити API-ключі.",
+      "lastUsed": "Останнє використання: {value}",
+      "never": "Ніколи",
+      "revoke": "Скасувати",
+      "revokeTitle": "Скасувати цей API-ключ?",
+      "revokeDescription": "Розширення одразу перестане працювати. Цю дію не можна скасувати.",
+      "createdTitle": "API-ключ створено",
+      "createdDescription": "Скопіюйте його зараз — повний ключ більше не буде показано.",
+      "keyLabel": "API-ключ",
+      "copy": "Копіювати",
+      "copied": "API-ключ скопійовано.",
+      "copyFailed": "Немає доступу до буфера обміну. Виділіть і скопіюйте ключ вручну.",
+      "status": {
+        "active": "Активний",
+        "revoked": "Скасований"
+      },
+      "toast": {
+        "created": "API-ключ створено.",
+        "revoked": "API-ключ скасовано."
+      }
+    }
+  },
+  "candidateFields": {
+    "sections": {
+      "personal": "Особисті",
+      "contact": "Контакти",
+      "experience": "Досвід",
+      "skills": "Навички",
+      "security": "Безпека",
+      "documents": "Документи",
+      "military": "Військовий облік",
+      "salary": "Зарплата",
+      "custom": "Інше"
+    },
+    "types": {
+      "text": "Текст",
+      "textarea": "Багаторядковий текст",
+      "number": "Число",
+      "email": "Email",
+      "phone": "Телефон",
+      "url": "URL",
+      "date": "Дата",
+      "checkbox": "Прапорець",
+      "select": "Вибір",
+      "multi_select": "Множинний вибір"
+    },
+    "settings": {
+      "title": "Поля кандидата",
+      "subtitle": "Визначайте поля кандидата, видимість та автоматичні правила ризику.",
+      "backToSettings": "Назад до налаштувань",
+      "access": {
+        "title": "Потрібен доступ адміністратора",
+        "description": "Лише адміністратори можуть керувати визначеннями полів кандидата."
+      },
+      "fieldsSection": {
+        "title": "Визначення полів",
+        "description": "Налаштуйте поля для створення, редагування та профілю кандидата."
+      },
+      "rulesSection": {
+        "title": "Правила автоматизації",
+        "description": "Правила виконуються автоматично після збереження кандидата та можуть змінювати ризик або додавати попередження."
+      },
+      "table": {
+        "name": "Назва",
+        "key": "Ключ",
+        "type": "Тип",
+        "section": "Розділ",
+        "enabled": "Увімкнено",
+        "visible": "Видиме",
+        "actions": "Дії"
+      },
+      "badges": {
+        "system": "Системне",
+        "disabled": "Вимкнено"
+      },
+      "actions": {
+        "addField": "Додати поле",
+        "resetFields": "Скинути поля",
+        "resetRules": "Скинути правила",
+        "moveUp": "Перемістити вгору",
+        "moveDown": "Перемістити вниз"
+      },
+      "delete": {
+        "title": "Видалити поле?",
+        "description": "Видалити «{name}» з форм кандидата. Цю дію не можна скасувати."
+      },
+      "toast": {
+        "created": "Поле «{name}» створено",
+        "updated": "Поле «{name}» оновлено",
+        "deleted": "Поле «{name}» видалено"
+      },
+      "editor": {
+        "createTitle": "Створити поле",
+        "createDescription": "Додайте нове користувацьке поле до форм і профілів кандидата.",
+        "editTitle": "Редагувати поле",
+        "editDescription": "Оновіть конфігурацію поля та видимість.",
+        "fields": {
+          "name": "Назва поля",
+          "key": "Ключ поля",
+          "type": "Тип",
+          "section": "Розділ",
+          "placeholder": "Плейсхолдер",
+          "description": "Опис",
+          "options": "Опції",
+          "optionsPlaceholder": "Одна опція на рядок",
+          "flags": "Параметри поля",
+          "required": "Обов'язкове",
+          "visible": "Видиме",
+          "searchable": "Доступне для пошуку",
+          "filterable": "Доступне для фільтрації",
+          "roleVisibility": "Видимість за ролями"
+        },
+        "validation": {
+          "nameRequired": "Назва поля обов'язкова",
+          "keyRequired": "Ключ поля обов'язковий",
+          "optionsRequired": "Потрібна хоча б одна опція",
+          "saveFailed": "Не вдалося зберегти поле"
+        }
+      }
+    }
+  },
+  "profile": {
+    "title": "Мій профіль",
+    "subtitle": "Керуйте особистими даними, безпекою та налаштуваннями робочого простору.",
+    "tabs": {
+      "general": "Загальна інформація",
+      "security": "Безпека",
+      "preferences": "Налаштування",
+      "notifications": "Сповіщення"
+    },
+    "general": {
+      "title": "Загальна інформація",
+      "description": "Оновіть, як ви відображаєтесь у робочому просторі.",
+      "avatarHint": "Завантажте фото профілю. Зміни одразу з'являться у верхній панелі та боковому меню."
+    },
+    "security": {
+      "title": "Безпека",
+      "description": "Оновіть пароль. У поточному середовищі це тестова дія.",
+      "currentPassword": "Поточний пароль",
+      "newPassword": "Новий пароль",
+      "confirmPassword": "Підтвердження пароля"
+    },
+    "preferences": {
+      "title": "Налаштування",
+      "description": "Налаштуйте мову, тему та часовий пояс для робочого простору."
+    },
+    "notifications": {
+      "title": "Сповіщення",
+      "description": "Оберіть, як отримувати сповіщення про активність у робочому просторі.",
+      "email": {
+        "label": "Сповіщення електронною поштою",
+        "description": "Отримувати важливі оновлення на електронну пошту."
+      },
+      "browser": {
+        "label": "Браузерні сповіщення",
+        "description": "Показувати браузерні сповіщення для термінових подій."
+      },
+      "taskReminders": {
+        "label": "Нагадування про задачі",
+        "description": "Нагадувати про майбутні та прострочені рекрутингові задачі."
+      }
+    },
+    "fields": {
+      "firstName": "Ім'я",
+      "lastName": "Прізвище",
+      "department": "Відділ",
+      "role": "Роль",
+      "selectDepartment": "Оберіть відділ"
+    },
+    "toast": {
+      "updated": "Профіль успішно оновлено",
+      "requiredFields": "Ім'я, прізвище та електронна пошта обов'язкові",
+      "currentPasswordRequired": "Введіть поточний пароль для його зміни",
+      "passwordMinLength": "Новий пароль має містити щонайменше 8 символів",
+      "passwordMismatch": "Новий пароль і підтвердження не збігаються"
+    }
+  },
+  "users": {
+    "title": "Користувачі",
+    "subtitle": "Керуйте членами команди, ролями та доступом до робочого простору в організації.",
+    "createUser": "Створити користувача",
+    "createDescription": "Додайте нового члена команди до робочого простору December One.",
+    "editUser": "Редагувати користувача",
+    "editDescription": "Оновіть дані члена команди та призначення ролі.",
+    "placeholders": {
+      "phone": "+1 (555) 000-0000",
+      "selectDepartment": "Оберіть відділ",
+      "selectTeamLead": "Оберіть керівника команди"
+    },
+    "detail": {
+      "profile": {
+        "title": "Інформація профілю",
+        "description": "Керуйте особистими даними та призначенням ролі для цього користувача.",
+        "editProfile": "Редагувати профіль",
+        "toast": {
+          "requiredFields": "Заповніть усі обов'язкові поля профілю",
+          "departmentRequired": "Для цієї ролі обов'язковий відділ",
+          "teamLeadRequired": "Для рекрутерів обов'язковий керівник команди",
+          "updated": "Профіль успішно оновлено"
+        },
+        "protectedHint": "Профіль супер адміністратора захищено: його не можна редагувати чи деактивувати."
+      },
+      "permissions": {
+        "title": "Дозволи",
+        "description": "Перевизначте стандартні ролі детальним керуванням доступом для цього користувача.",
+        "granted": "Дозвіл надано",
+        "revoked": "Дозвіл відкликано",
+        "updated": "Перевизначення дозволу оновлено",
+        "scopeUpdated": "Область видимості даних оновлено",
+        "effectiveCount": "Для цього користувача діє дозволів: {count}.",
+        "scopesTitle": "Видимість даних",
+        "scopesDescription": "Виберіть, які записи користувач може завантажувати в кожному модулі. «Успадкувати» використовує значення ролі.",
+        "roleDefault": "Стандарт ролі",
+        "personalOverride": "Особисте перевизначення",
+        "selectUsers": "Виберіть користувачів",
+        "selectDepartments": "Виберіть відділи",
+        "hint": "Системні обмеження застосовуються перед особистими перевизначеннями. Заборона завжди перемагає дозвіл.",
+        "protectedHint": "Цей супер адміністратор має автоматичний повний доступ. Персональні перевизначення та обсяги даних вимкнено."
+      },
+      "security": {
+        "resetPassword": {
+          "title": "Скинути пароль",
+          "description": "Надіслати посилання для скидання пароля на електронну пошту користувача.",
+          "label": "Надіслати посилання"
+        },
+        "deactivate": {
+          "title": "Деактивувати користувача",
+          "description": "Забрати доступ до робочого простору, зберігши історію облікового запису.",
+          "label": "Деактивувати користувача"
+        },
+        "forceLogout": {
+          "title": "Примусовий вихід",
+          "description": "Негайно завершити усі активні сесії цього користувача.",
+          "label": "Примусовий вихід"
+        }
+      },
+      "tabs": {
+        "profile": "Профіль",
+        "permissions": "Дозволи",
+        "security": "Безпека",
+        "activity": "Активність"
+      },
+      "header": {
+        "backToUsers": "Назад до користувачів",
+        "teamLead": "Керівник команди: {name}"
+      }
+    },
+    "empty": {
+      "title": "Користувачів не знайдено",
+      "description": "Спробуйте змінити фільтри або створіть нового члена команди."
+    },
+    "filters": {
+      "department": "Відділ",
+      "role": "Роль",
+      "status": "Статус",
+      "teamLead": "Керівник команди",
+      "searchPlaceholder": "Шукати за ім'ям, електронною поштою або відділом..."
+    },
+    "dialogs": {
+      "deactivate": {
+        "title": "Деактивувати користувача?",
+        "description": "{name} втратить доступ до робочого простору. Пізніше можна активувати знову на цій сторінці.",
+        "confirm": "Деактивувати",
+        "descriptionImmediate": "{name} негайно втратить доступ до робочого простору."
+      },
+      "resetPassword": {
+        "title": "Скинути пароль?",
+        "description": "Посилання для скидання пароля буде надіслано на {email}. У поточному середовищі це тестова дія.",
+        "confirm": "Надіслати посилання",
+        "descriptionShort": "Посилання для скидання пароля буде надіслано на {email}. Це тестова дія."
+      },
+      "forceLogout": {
+        "title": "Примусовий вихід?",
+        "description": "Усі активні сесії {name} будуть завершені.",
+        "confirm": "Примусовий вихід"
+      }
+    },
+    "toast": {
+      "invited": "{name} запрошено до робочого простору",
+      "updated": "{name} успішно оновлено",
+      "deactivated": "{name} деактивовано",
+      "passwordResetSent": "Лист для скидання пароля надіслано на {email}",
+      "forceLogout": "{name} вийшов з усіх активних сесій",
+      "passwordPersistenceFailed": "Не вдалося зберегти пароль. Спробуйте ще раз."
+    },
+    "access": {
+      "restricted": "Доступ до користувачів обмежено",
+      "adminOnly": "Лише адміністратори та Супер адміністратор мають доступ до керування користувачами.",
+      "permissionDenied": "У вас немає дозволу керувати користувачами в цьому робочому просторі."
+    },
+    "never": "Ніколи",
+    "validation": {
+      "firstNameRequired": "Ім'я обов'язкове",
+      "lastNameRequired": "Прізвище обов'язкове",
+      "emailRequired": "Електронна пошта обов'язкова",
+      "emailInvalid": "Введіть дійсну адресу електронної пошти",
+      "phoneRequired": "Телефон обов'язковий",
+      "teamLeadRequired": "Керівник команди обов'язковий",
+      "departmentRequired": "Відділ обов'язковий",
+      "roleRequired": "Роль обов'язкова",
+      "passwordMinLength": "Пароль має містити щонайменше 8 символів",
+      "confirmPasswordRequired": "Підтвердження пароля обов'язкове",
+      "passwordMismatch": "Паролі не збігаються"
+    },
+    "activity": {
+      "loginHistory": {
+        "title": "Історія входів",
+        "description": "Останні спроби входу та локації сесій."
+      },
+      "recentActions": {
+        "title": "Останні дії",
+        "description": "Остання активність користувача в робочому просторі."
+      },
+      "columns": {
+        "dateTime": "Дата та час",
+        "device": "Пристрій",
+        "location": "Локація",
+        "ipAddress": "IP-адреса",
+        "status": "Статус"
+      },
+      "status": {
+        "success": "Успішно",
+        "failed": "Невдало"
+      }
+    },
+    "row": {
+      "actionsAria": "Дії для {name}"
+    },
+    "actions": {
+      "viewDetails": "Переглянути деталі"
+    }
+  },
+  "filters": {
+    "allPositions": "Усі вакансії",
+    "allStages": "Усі етапи",
+    "allRiskLevels": "Усі рівні ризику",
+    "allRecruiters": "Усі рекрутери",
+    "allSources": "Усі джерела",
+    "allDepartments": "Усі відділи",
+    "allRoles": "Усі ролі",
+    "allStatuses": "Усі статуси",
+    "allTeamLeads": "Усі керівники команд",
+    "anyDate": "Будь-яка дата",
+    "today": "Сьогодні",
+    "thisWeek": "Цього тижня",
+    "thisMonth": "Цього місяця",
+    "date": "Дата",
+    "dateFrom": "Дата від",
+    "dateTo": "Дата по",
+    "datePresets": {
+      "lastWeek": "Останній тиждень (пн–нд)",
+      "lastMonth": "Останній місяць (01–31)",
+      "lastDay": "Останній день",
+      "previousDay": "Попередній день"
+    },
+    "duplicatesOnly": "Лише дублікати",
+    "risk": {
+      "not_risky": "Без ризику",
+      "moderate": "Помірний ризик",
+      "high": "Високий ризик"
+    },
+    "status": {
+      "active": "Активний",
+      "inactive": "Неактивний",
+      "pending": "Очікує"
+    },
+    "placeholders": {
+      "candidates": "Пошук за ім'ям UA/EN, телефоном або вакансією...",
+      "pipeline": "Ім'я UA/EN, телефон, вакансія...",
+      "users": "Шукати за ім'ям, електронною поштою або відділом...",
+      "keywords": "Ключові слова через пробіл"
+    },
+    "allBases": "Усі бази"
+  },
+  "duplicates": {
+    "indicator": {
+      "ariaLabel": "Дублікат кандидата",
+      "title": "Виявлено дублікат",
+      "openLinked": "Відкрити пов'язаного кандидата",
+      "unknown": "Пов'язаного кандидата недоступно"
+    },
+    "banner": {
+      "title": "Виявлено дублікат",
+      "recruiter": "Рекрутер: {name}",
+      "openLinked": "Відкрити пов'язаного кандидата",
+      "unknown": "Запис пов'язаного кандидата недоступний"
+    }
+  },
+  "stages": {
+    "created": "Знайдені",
+    "applied": "Відібрані",
+    "interview": "Інтерв'ю",
+    "hm_interview": "Співбесіда з HM",
+    "security_check": "Перевірка безпеки",
+    "offer": "Job Offer",
+    "onboarding": "Оформлення",
+    "hired": "Найнято",
+    "rejected": "Відмова"
+  },
+  "enums": {
+    "theme": {
+      "dark": "Темна",
+      "light": "Світла",
+      "system": "Системна"
+    },
+    "language": {
+      "en": "Англійська",
+      "uk": "Українська"
+    },
+    "dateFormat": {
+      "mdy": "MM/DD/YYYY",
+      "dmy": "DD/MM/YYYY",
+      "ymd": "YYYY-MM-DD"
+    },
+    "timezone": {
+      "America/Los_Angeles": "Pacific Time (PT)",
+      "America/New_York": "Eastern Time (ET)",
+      "Europe/London": "Greenwich Mean Time (GMT)",
+      "Europe/Berlin": "Central European Time (CET)",
+      "Europe/Kyiv": "Eastern European Time (EET)"
+    }
+  },
+  "dialogs": {
+    "search": {
+      "title": "Глобальний пошук",
+      "description": "Шукати кандидатів, вакансії, задачі, рекрутерів та відділи",
+      "navigate": "навігація",
+      "select": "вибір",
+      "close": "закрити"
+    },
+    "confirm": {
+      "title": "Підтвердження",
+      "cancel": "Скасувати",
+      "confirm": "Підтвердити"
+    }
+  },
+  "placeholders": {
+    "integrations": "Інтеграції",
+    "statistics": "Статистика",
+    "notifications": "Сповіщення",
+    "positions": "Вакансії",
+    "pageComingSoon": "Ця сторінка незабаром з'явиться."
+  },
+  "positions": {
+    "title": "Вакансії",
+    "subtitle": "Керуйте внутрішніми вакансіями.",
+    "newPosition": "Нова вакансія",
+    "notFound": {
+      "title": "Вакансію не знайдено",
+      "back": "Назад до вакансій"
+    },
+    "back": "Назад до вакансій",
+    "deadline": "Дедлайн: {date}",
+    "tabs": {
+      "details": "Деталі",
+      "recommendations": "Рекомендації"
+    },
+    "sections": {
+      "positionInfo": "Інформація про вакансію",
+      "statusPriority": "Статус і пріоритет",
+      "description": "Опис",
+      "requirements": "Вимоги",
+      "notes": "Нотатки",
+      "hiringProgress": "Прогрес найму",
+      "candidates": "Кандидати",
+      "candidatesDescription": "{count} кандидатів призначено на цю вакансію",
+      "recommendations": "Рекомендації",
+      "keywords": "Ключові слова вакансії"
+    },
+    "keywordsPlaceholder": "Додайте ключове слово",
+    "recommendations": {
+      "description": "Кандидати, чиї ключові слова збігаються з ключовими словами вакансії.",
+      "empty": "Збігів немає. Додайте ключові слова до вакансії та кандидатів.",
+      "matched": "Збіги: {tags}",
+      "addKeyword": "Додати",
+      "removeKeyword": "Видалити {tag}"
+    },
+    "notesPlaceholder": "Внутрішні нотатки...",
+    "noNotes": "Нотаток немає.",
+    "drawer": {
+      "title": "Нова вакансія",
+      "description": "Створіть нову внутрішню вакансію.",
+      "namePlaceholder": "напр. Senior Frontend Developer",
+      "validation": {
+        "nameRequired": "Назва вакансії обов'язкова",
+        "deadlineRequired": "Дедлайн обов'язковий"
+      }
+    },
+    "status": {
+      "draft": "Чернетка",
+      "active": "Активна",
+      "paused": "Призупинена",
+      "closed": "Закрита"
+    },
+    "priority": {
+      "critical": "Критичний",
+      "high": "Високий",
+      "medium": "Середній",
+      "low": "Низький"
+    },
+    "toast": {
+      "created": "{name} створено",
+      "saved": "Вакансію збережено",
+      "entityCreated": "Успішно створено"
+    },
+    "createDepartment": {
+      "title": "Створити відділ",
+      "description": "Додайте новий відділ до організації.",
+      "nameLabel": "Назва відділу",
+      "namePlaceholder": "напр. Інженерія",
+      "descriptionPlaceholder": "Короткий опис цього відділу..."
+    },
+    "createRecruiter": {
+      "title": "Створити рекрутера",
+      "description": "Додайте нового рекрутера до команди.",
+      "namePlaceholder": "напр. Олена Кравченко",
+      "emailPlaceholder": "name@december-one.ua",
+      "phonePlaceholder": "+380 67 123 4567",
+      "noDepartments": "Відділів ще немає.",
+      "createDepartment": "Створити відділ",
+      "createDepartmentLabel": "Створити відділ"
+    },
+    "createHiringManager": {
+      "title": "Створити керівника найму",
+      "description": "Додайте нового керівника найму до команди.",
+      "namePlaceholder": "напр. Дмитро Коваленко",
+      "emailPlaceholder": "name@december-one.ua",
+      "noDepartments": "Відділів ще немає.",
+      "createDepartment": "Створити відділ",
+      "createDepartmentLabel": "Створити відділ",
+      "emptyDepartments": "Відділів не знайдено"
+    },
+    "entitySelect": {
+      "createNew": "Створити",
+      "createDepartment": "Створити відділ",
+      "createHiringManager": "Створити hiring manager",
+      "createRecruiter": "Створити рекрутера",
+      "noDepartments": "Відділів не знайдено",
+      "noHiringManagers": "Hiring managerів не знайдено",
+      "noRecruiters": "Рекрутерів не знайдено",
+      "department": "Відділ",
+      "hiringManager": "Менеджер з найму",
+      "recruiter": "Рекрутер",
+      "roleDescription": "{role} · {department}",
+      "selectPlaceholder": "Оберіть...",
+      "searchPlaceholder": "Пошук...",
+      "searchDepartments": "Шукати відділи...",
+      "searchHiringManagers": "Шукати hiring managerів...",
+      "searchRecruiters": "Шукати рекрутерів..."
+    },
+    "hiringProgress": {
+      "progress": "Прогрес",
+      "hired": "Найнято",
+      "remaining": "Залишилось",
+      "goal": "Ціль"
+    },
+    "datePicker": {
+      "pickDeadline": "Оберіть дедлайн",
+      "previousMonth": "Попередній місяць",
+      "nextMonth": "Наступний місяць",
+      "weekdays": {
+        "mo": "Пн",
+        "tu": "Вт",
+        "we": "Ср",
+        "th": "Чт",
+        "fr": "Пт",
+        "sa": "Сб",
+        "su": "Нд"
+      }
+    },
+    "baseAccess": {
+      "title": "Бази та доступ",
+      "description": "Визначте, у яких базах доступна вакансія та хто з рекрутерів може з нею працювати.",
+      "bases": "Бази кандидатів",
+      "recruiters": "Допущені рекрутери",
+      "allBases": "Усі бази кандидатів",
+      "changeBases": "Змінити бази",
+      "saved": "Бази вакансії оновлено",
+      "failed": "Не вдалося оновити бази вакансії"
+    }
+  },
+  "globalSearch": {
+    "departmentFallback": "Відділ",
+    "recruiterFallback": "Профіль рекрутера"
+  },
+  "notifications": {
+    "title": "Сповіщення",
+    "subtitle": "Будьте в курсі кандидатів, задач та системних подій",
+    "unreadCount": "{count, plural, one {# непрочитане сповіщення} few {# непрочитані сповіщення} many {# непрочитаних сповіщень} other {# непрочитаних сповіщень}}",
+    "unreadBadge": "{count} непрочитаних",
+    "markAllRead": "Позначити всі прочитаними",
+    "viewAll": "Переглянути всі сповіщення",
+    "empty": {
+      "title": "Немає сповіщень",
+      "caughtUp": "Ви все переглянули.",
+      "filterEmpty": "Нічого не знайдено для цього фільтра."
+    },
+    "filters": {
+      "all": "Усі",
+      "unread": "Непрочитані",
+      "tasks": "Задачі",
+      "candidates": "Кандидати",
+      "system": "Система"
+    },
+    "types": {
+      "new_candidate": "Новий кандидат",
+      "task_assigned": "Задачу призначено",
+      "task_completed": "Задачу завершено",
+      "interview_scheduled": "Інтерв'ю заплановано",
+      "candidate_stage_changed": "Етап змінено",
+      "security_check_requested": "Перевірку безпеки запрошено",
+      "security_check_completed": "Перевірка безпеки",
+      "onboarding_created": "Онбординг створено",
+      "position_created": "Вакансію створено",
+      "position_closed": "Вакансію закрито",
+      "user_created": "Користувача створено",
+      "system_update": "Системне оновлення"
+    }
+  },
+  "commandCenter": {
+    "search": {
+      "categories": {
+        "candidates": "Кандидати",
+        "positions": "Вакансії",
+        "tasks": "Задачі",
+        "users": "Користувачі",
+        "departments": "Відділи",
+        "applications": "Заявки"
+      }
+    },
+    "notifications": {
+      "clearAll": "Очистити все"
+    },
+    "activityFeed": {
+      "title": "Стрічка активності",
+      "subtitle": "Хронологічні системні події у вашому робочому просторі рекрутингу.",
+      "empty": {
+        "title": "Активність не знайдена",
+        "description": "Спробуйте змінити фільтри, щоб побачити більше подій."
+      },
+      "filters": {
+        "user": "Користувач",
+        "allUsers": "Усі користувачі",
+        "eventType": "Тип події",
+        "date": "Дата",
+        "types": {
+          "all": "Усі події",
+          "candidate_created": "Кандидата створено",
+          "candidate_status_changed": "Статус кандидата змінено",
+          "candidate_hired": "Кандидата найнято",
+          "task_completed": "Задачу завершено",
+          "vacancy_created": "Вакансію створено",
+          "vacancy_closed": "Вакансію закрито",
+          "security_check_started": "Перевірку безпеки розпочато",
+          "security_check_approved": "Перевірку безпеки схвалено",
+          "onboarding_created": "Онбординг створено",
+          "user_updated": "Користувача оновлено",
+          "pipeline_updated": "Воронку оновлено",
+          "candidate_document_uploaded": "Документ завантажено",
+          "candidate_document_deleted": "Документ видалено",
+          "candidate_document_replaced": "Документ замінено",
+          "recommendation_created": "Рекомендацію створено",
+          "recommendation_duplicate_detected": "Дублікат виявлено",
+          "recommendation_converted": "Рекомендацію конвертовано"
+        },
+        "dates": {
+          "all": "Увесь час",
+          "today": "Сьогодні",
+          "week": "Цей тиждень",
+          "month": "Цей місяць"
+        }
+      }
+    }
+  },
+  "toast": {
+    "copied": "Скопійовано!",
+    "copyFailed": "Не вдалося скопіювати",
+    "changesSaved": "Зміни збережено"
+  },
+  "metadata": {
+    "appTitle": "December One — CRM для рекрутингу",
+    "appDescription": "Система відстеження кандидатів для професійних рекрутингових команд",
+    "dashboard": {
+      "title": "Панель | December One",
+      "description": "Огляд рекрутингу та показники воронки"
+    },
+    "candidates": {
+      "title": "Кандидати | December One",
+      "description": "Керуйте та відстежуйте всіх кандидатів"
+    },
+    "candidateDetail": {
+      "title": "{name} | Кандидати | December One",
+      "fallback": "Кандидат | December One"
+    },
+    "pipeline": {
+      "title": "Воронка | December One",
+      "description": "Візуальна дошка процесу рекрутингу"
+    },
+    "tasks": {
+      "title": "Задачі | December One",
+      "description": "Керування рекрутинговими задачами"
+    },
+    "users": {
+      "title": "Користувачі | December One",
+      "description": "Керуйте членами команди, ролями та доступом до робочого простору"
+    },
+    "userDetail": {
+      "title": "Деталі користувача | December One",
+      "description": "Перегляд і керування профілем, дозволами та безпекою користувача"
+    },
+    "settings": {
+      "title": "Налаштування | December One",
+      "description": "Налаштуйте зовнішній вигляд, сповіщення та макет панелі"
+    },
+    "candidateFields": {
+      "title": "Поля кандидата | December One",
+      "description": "Налаштуйте динамічні поля кандидата та правила автоматизації"
+    },
+    "profile": {
+      "title": "Мій профіль | December One",
+      "description": "Керуйте особистими даними, безпекою та налаштуваннями"
+    },
+    "login": {
+      "title": "Вхід | December One",
+      "description": "Увійдіть до робочого простору December One CRM для рекрутингу"
+    },
+    "integrations": {
+      "title": "Інтеграції | December One",
+      "description": "Підключіть сторонні сервіси до робочого простору"
+    },
+    "statistics": {
+      "title": "Статистика | December One",
+      "description": "Аналітика рекрутингу та показники ефективності команди"
+    },
+    "notifications": {
+      "title": "Сповіщення | December One",
+      "description": "Сповіщення про активність рекрутингу"
+    },
+    "activityFeed": {
+      "title": "Стрічка активності | December One",
+      "description": "Хронологічні системні події у робочому просторі"
+    },
+    "positions": {
+      "title": "Вакансії | December One",
+      "description": "Керуйте внутрішніми вакансіями"
+    },
+    "positionDetail": {
+      "title": "{name} | Вакансії | December One",
+      "fallback": "Вакансія | December One"
+    },
+    "department": {
+      "title": "Відділ | December One",
+      "description": "Заглушка огляду відділу"
+    },
+    "recruiter": {
+      "title": "Рекрутер | December One",
+      "description": "Заглушка профілю рекрутера"
+    },
+    "bridgeKeys": {
+      "title": "Ключі Bridge | December One",
+      "description": "Керуйте API-ключами розширення DEC ONE Bridge"
+    },
+    "xray": {
+      "title": "X-Ray пошук | December One",
+      "description": "Пошук кандидатів через відкриті джерела за запитами X-Ray"
+    },
+    "calendarSettings": {
+      "title": "Підключення календаря | December One",
+      "description": "Керуйте підключеннями Google Calendar для зустрічей"
+    },
+    "dataCenter": {
+      "title": "Центр даних | December One",
+      "description": "Імпорт, експорт і синхронізація рекрутингових даних"
+    },
+    "applications": {
+      "title": "Заявки | December One",
+      "description": "AI-робочий простір для перегляду заявок"
+    },
+    "applicationDetail": {
+      "title": "{name} | Заявки | December One",
+      "fallback": "Заявка | December One"
+    },
+    "integrationDetail": {
+      "title": "{name} | Інтеграції | December One",
+      "fallback": "Інтеграція | December One"
+    },
+    "analytics": {
+      "title": "Аналітика | December One",
+      "description": "Аналітика рекрутингу, конструктор звітів і розподіл показників"
+    },
+    "calendar": {
+      "title": "Календар | December One",
+      "description": "Співбесіди та зустрічі з кандидатами"
+    },
+    "system": {
+      "title": "Система | December One",
+      "description": "Технічний огляд ATS і стан системи"
+    },
+    "systemRoles": {
+      "title": "Ролі | December One",
+      "description": "Дозволи ролей і доступ до модулів"
+    },
+    "systemAudit": {
+      "title": "Журнал аудиту | December One",
+      "description": "Історія змін контролю доступу та адміністративних дій"
+    }
+  },
+  "analytics": {
+    "groups": {
+      "recruiters": "Рекрутери",
+      "departments": "Підрозділи",
+      "speed": "Швидкість",
+      "seniority": "Seniority",
+      "sources": "Джерела",
+      "rejections": "Відмови"
+    },
+    "seniority": {
+      "junior": "Junior",
+      "middle": "Middle",
+      "senior": "Senior"
+    },
+    "sources": {
+      "workUa": "Work.ua",
+      "linkedin": "LinkedIn",
+      "djinni": "Djinni",
+      "referral": "Рекомендація",
+      "telegram": "Telegram",
+      "website": "Сайт",
+      "other": "Інше"
+    },
+    "rejectionReasons": {
+      "compensation": "Компенсація",
+      "experienceMismatch": "Невідповідність досвіду",
+      "noInterest": "Немає зацікавленості",
+      "positionClosed": "Вакансію закрито",
+      "other": "Інше",
+      "notSuitable": "Не підходить",
+      "declined": "Відмовився",
+      "noResponse": "Не відповідає",
+      "securityFailed": "Не пройшов СБ",
+      "counterOffer": "Контр-офер"
+    },
+    "departments": {
+      "bu": "BU",
+      "rnd": "RnD",
+      "eng": "Eng",
+      "mass": "Mass"
+    },
+    "metrics": {
+      "hiredCandidates": "Найняті кандидати",
+      "processedCandidates": "Оброблені кандидати",
+      "stageConversions": "Конверсії етапів",
+      "hiresByDepartment": "Наймання за підрозділами",
+      "candidatesByDepartment": "Кандидати за підрозділами",
+      "timeToHire": "Час до найму",
+      "timeToFill": "Час до закриття вакансії",
+      "seniorityDistribution": "Розподіл за Seniority",
+      "seniorityHires": "Наймання за Seniority",
+      "sourceCandidates": "Кандидати за джерелами",
+      "sourceHires": "Наймання за джерелами",
+      "sourceConversion": "Конверсія джерел",
+      "rejections": "Відмови"
+    }
+  },
+  "candidateBases": {
+    "title": "Бази кандидатів",
+    "all": "Усі",
+    "names": {
+      "dec_1": "Dec 1",
+      "mass": "Mass"
+    },
+    "descriptions": {
+      "dec_1": "BU, RnD та Eng",
+      "mass": "Масовий найм"
+    },
+    "permissionsDescription": "Визначте, які бази кандидатів доступні цьому користувачу.",
+    "allBases": "Якщо не вибрано жодної бази, користувач має доступ до всіх поточних і майбутніх баз."
+  },
+  "calendar": {
+    "title": "Календар",
+    "subtitle": "Зустрічі з кандидатами та по вакансіях",
+    "views": {
+      "day": "День",
+      "week": "Тиждень",
+      "month": "Місяць"
+    },
+    "today": "Сьогодні",
+    "previous": "Попередній період",
+    "next": "Наступний період",
+    "allDay": "Весь день",
+    "weekdays": [
+      "Пн",
+      "Вт",
+      "Ср",
+      "Чт",
+      "Пт",
+      "Сб",
+      "Нд"
+    ],
+    "time": "Час",
+    "meeting": "Зустріч",
+    "filters": {
+      "title": "Фільтри",
+      "recruiter": "Рекрутер",
+      "employee": "Працівник",
+      "allRecruiters": "Усі рекрутери",
+      "allEmployees": "Усі працівники",
+      "meetingType": "Тип зустрічі",
+      "allTypes": "Усі типи",
+      "status": "Статус",
+      "allStatuses": "Усі статуси",
+      "candidate": "Кандидат",
+      "vacancy": "Вакансія",
+      "clear": "Скинути фільтри"
+    },
+    "meetingTypes": {
+      "initial": "Первинна співбесіда",
+      "technical": "Технічна співбесіда",
+      "final": "Фінальна співбесіда",
+      "other": "Інша зустріч"
+    },
+    "meetingStatuses": {
+      "planned": "Запланована",
+      "confirmed": "Підтверджена",
+      "completed": "Завершена",
+      "cancelled": "Скасована"
+    },
+    "participantRoles": {
+      "organizer": "Організатор",
+      "recruiter": "Рекрутер",
+      "interviewer": "Інтерв'юер",
+      "observer": "Спостерігач",
+      "external": "Зовнішній учасник"
+    },
+    "availability": {
+      "unverified": "Доступність не перевірено",
+      "available": "Вільний",
+      "busy": "Зайнятий",
+      "accessDenied": "Немає доступу до календаря"
+    },
+    "details": {
+      "candidate": "Кандидат",
+      "vacancy": "Вакансія",
+      "organizer": "Організатор",
+      "participants": "Учасники",
+      "duration": "Тривалість",
+      "minutes": "{count} хв",
+      "openCandidate": "Відкрити профіль кандидата",
+      "noParticipants": "Немає учасників",
+      "googleMeet": "Google Meet",
+      "notSynced": "Не синхронізовано з Google Calendar",
+      "timezone": "Часовий пояс"
+    },
+    "empty": {
+      "title": "Немає зустрічей у цей період",
+      "description": "Заплануйте зустріч у профілі кандидата, щоб побачити її тут."
+    },
+    "errors": {
+      "loadFailed": "Не вдалося завантажити календар.",
+      "accessDenied": "У вас немає доступу до цього календаря."
+    },
+    "candidate": {
+      "title": "Зустрічі",
+      "description": "Співбесіди, учасники та поточний статус",
+      "schedule": "Запланувати зустріч",
+      "upcoming": "Майбутні",
+      "history": "Історія",
+      "emptyUpcoming": "Для цього кандидата немає майбутніх зустрічей.",
+      "emptyHistory": "Для цього кандидата немає минулих зустрічей.",
+      "edit": "Перенести",
+      "cancel": "Скасувати",
+      "cancelTitle": "Скасувати зустріч?",
+      "cancelDescription": "Зустріч буде позначена як скасована. Історію збережено.",
+      "confirmCancel": "Скасувати зустріч",
+      "saved": "Зустріч збережено.",
+      "saveFailed": "Не вдалося зберегти зустріч.",
+      "cancelled": "Зустріч скасовано.",
+      "cancelFailed": "Не вдалося скасувати зустріч.",
+      "loadFailed": "Не вдалося завантажити зустрічі кандидата.",
+      "autoBind": "Цього кандидата та вакансію прив’язано до зустрічі автоматично.",
+      "noCandidateEmail": "Email кандидата відсутній",
+      "participants": "Учасники",
+      "availabilityUnverified": "Доступність не перевірено",
+      "unknownUser": "Невідомий користувач"
+    },
+    "form": {
+      "createTitle": "Запланувати зустріч",
+      "editTitle": "Перенести зустріч",
+      "meetingType": "Тип зустрічі",
+      "organizer": "Організатор",
+      "date": "Дата",
+      "startTime": "Час початку",
+      "duration": "Тривалість",
+      "minutes": "{count} хв",
+      "internalParticipants": "Внутрішні учасники",
+      "addInternal": "Додати працівника",
+      "externalParticipants": "Зовнішні email",
+      "externalPlaceholder": "person@example.com",
+      "add": "Додати",
+      "description": "Опис",
+      "cancel": "Скасувати",
+      "schedule": "Запланувати",
+      "save": "Зберегти зміни",
+      "required": "Це поле обов’язкове.",
+      "invalidTime": "Введіть коректні дату та час."
+    },
+    "connections": {
+      "title": "Підключення Google Calendar",
+      "description": "Підключіть Google Calendar для синхронізації подій ATS → Google. Токени зберігаються в зашифрованому вигляді й ніколи не потрапляють у браузер.",
+      "connect": "Підключити Google Calendar",
+      "disconnect": "Відключити",
+      "disconnectTitle": "Відключити Google Calendar?",
+      "disconnectDescription": "Існуючі зустрічі в ATS не зміняться. Майбутні зміни більше не синхронізуватимуться з Google Calendar.",
+      "loadFailed": "Не вдалося завантажити підключення календаря.",
+      "connectedAt": "Підключено {date}",
+      "own": {
+        "title": "Ваш календар",
+        "description": "Використовується як календар організатора для зустрічей, які ви плануєте.",
+        "empty": "Ваш Google Calendar не підключено. Зустрічі залишаються в ATS, але подію Google та посилання Meet не буде створено."
+      },
+      "all": {
+        "title": "Усі підключення",
+        "description": "Мітки акаунтів Google та стани підключень у робочому просторі.",
+        "empty": "Підключень Google Calendar ще немає.",
+        "internal": "Внутрішній",
+        "external": "Зовнішній"
+      },
+      "external": {
+        "title": "Зовнішні учасники",
+        "description": "Надайте доступ лише до free/busy. Зовнішні учасники не отримують акаунт ATS і не бачать деталі зустрічей.",
+        "empty": "Ще немає зовнішніх учасників, доданих до зустрічей.",
+        "connect": "Підключити free/busy",
+        "connected": "Free/busy підключено"
+      },
+      "callback": {
+        "connected": "Google Calendar підключено.",
+        "denied": "Авторизацію Google Calendar скасовано.",
+        "error": "Не вдалося підключити Google Calendar. Спробуйте ще раз."
+      },
+      "privacy": {
+        "title": "Конфіденційність і напрямок синхронізації",
+        "description": "Зовнішні учасники надають доступ лише до free/busy. Вони не отримують доступу до ATS, а приватні деталі подій Google не імпортуються.",
+        "oneWay": "Синхронізація одностороння: December One → Google Calendar."
+      },
+      "status": {
+        "active": "Активне",
+        "expired": "Термін дії закінчився",
+        "revoked": "Відкликано",
+        "disconnected": "Відключено"
+      },
+      "toast": {
+        "connectFailed": "Не вдалося почати авторизацію Google Calendar.",
+        "disconnected": "Google Calendar відключено.",
+        "disconnectFailed": "Не вдалося відключити Google Calendar."
+      }
+    },
+    "availabilityPanel": {
+      "title": "Зручні часи",
+      "check": "Перевірити доступність",
+      "checking": "Перевірка…",
+      "checked": "Доступність перевірено. Неперевірені учасники ніколи не вважаються вільними.",
+      "failed": "Не вдалося перевірити доступність.",
+      "noSlots": "У цьому проміжку немає підтверджених спільних слотів.",
+      "slotsTitle": "Спільні слоти",
+      "warningsTitle": "Неперевірені учасники",
+      "unavailable": "Недоступно"
+    }
+  },
+  "accessControl": {
+    "modules": {
+      "dashboard": "Панель",
+      "candidates": "Кандидати",
+      "applications": "Заявки",
+      "positions": "Вакансії",
+      "tasks": "Задачі",
+      "pipeline": "Воронка",
+      "activity": "Активність",
+      "statistics": "Статистика",
+      "analytics": "Аналітика",
+      "calendar": "Календар",
+      "xray": "X-Ray",
+      "users": "Користувачі",
+      "system": "Система",
+      "settings": "Налаштування",
+      "integrations": "Інтеграції"
+    },
+    "decisions": {
+      "inherit": "Успадкувати",
+      "allow": "Дозволити",
+      "deny": "Заборонити"
+    },
+    "scopes": {
+      "all": "Усі записи",
+      "team": "Команда",
+      "own": "Власні",
+      "related": "Пов'язані",
+      "custom": "Власне налаштування"
+    },
+    "labels": {
+      "users": "Користувачі",
+      "departments": "Відділи"
+    }
+  },
+  "integrations": {
+    "title": "Інтеграції",
+    "subtitle": "Підключайте зовнішні сервіси для синхронізації кандидатів, документів і подій робочих процесів у вашому рекрутинговому просторі.",
+    "connectedSummary": "Підключено",
+    "bridge": {
+      "title": "DEC ONE Bridge",
+      "description": "Зберігайте кандидатів із профілів у браузері напряму в December One. Створіть API-ключ тут.",
+      "action": "Керувати API-ключем"
+    },
+    "lastSync": "Остання синхронізація",
+    "neverSynced": "Ще не синхронізовано",
+    "syncTypeLabel": "Тип синхронізації",
+    "status": {
+      "connected": "Підключено",
+      "notConnected": "Не підключено"
+    },
+    "syncType": {
+      "manual": "Ручна",
+      "automatic": "Автоматична"
+    },
+    "actions": {
+      "connect": "Підключити",
+      "disconnect": "Відключити",
+      "settings": "Налаштування",
+      "syncNow": "Синхронізувати",
+      "comingSoon": "Незабаром",
+      "openDetails": "Відкрити деталі інтеграції"
+    },
+    "toast": {
+      "connected": "{name} успішно підключено",
+      "disconnected": "{name} відключено",
+      "synced": "Синхронізацію {name} завершено",
+      "actionFailed": "Не вдалося виконати дію. Спробуйте ще раз."
+    },
+    "settingsDialog": {
+      "title": "Налаштування {name}",
+      "description": "Налаштуйте поведінку синхронізації та параметри підключення для цієї інтеграції.",
+      "syncType": "Тип синхронізації",
+      "syncEnabled": "Увімкнути синхронізацію",
+      "syncEnabledHint": "Дозволити цій інтеграції надсилати або отримувати дані.",
+      "notifyOnFailure": "Сповіщати про помилки",
+      "notifyOnFailureHint": "Надсилати сповіщення, коли синхронізація не вдалася.",
+      "accountLabel": "Підключений акаунт",
+      "accountPlaceholder": "account@company.com",
+      "spreadsheetId": "ID таблиці",
+      "folderId": "ID папки",
+      "projectKey": "Ключ проєкту",
+      "webhookUrl": "URL вебхука",
+      "saved": "Налаштування інтеграції збережено"
+    },
+    "detail": {
+      "back": "Назад до інтеграцій",
+      "account": "Підключений акаунт",
+      "notConfigured": "Не налаштовано",
+      "configuration": "Конфігурація",
+      "syncEnabled": "Синхронізацію увімкнено",
+      "notifyOnFailure": "Сповіщення про помилки",
+      "yes": "Так",
+      "no": "Ні",
+      "spreadsheetId": "ID таблиці",
+      "folderId": "ID папки",
+      "projectKey": "Ключ проєкту",
+      "webhookUrl": "URL вебхука",
+      "activityTitle": "Активність синхронізації",
+      "noActivity": "Активність синхронізації ще не зафіксована."
+    },
+    "googleSheets": {
+      "name": "Google Sheets",
+      "description": "Експорт даних воронки кандидатів і метрик найму в спільні таблиці.",
+      "category": "Продуктивність",
+      "back": "Назад до інтеграцій",
+      "pageDescription": "Підключіть Google Sheets і переглядайте рядки кандидатів перед імпортом.",
+      "lastSyncLabel": "Остання синхронізація",
+      "settingsTitle": "Налаштування",
+      "settingsDescription": "Налаштуйте відображення таблиці та автоматичну синхронізацію.",
+      "connectionTitle": "Підключення",
+      "connectionDescription": "Поточний статус підключення Google Sheets для цього робочого простору.",
+      "connectionStatusLabel": "Статус підключення",
+      "notConfigured": "Не налаштовано",
+      "syncLogTitle": "Журнал синхронізації",
+      "syncLogDescription": "Історія імпортів із результатами по рядках.",
+      "syncLogEmpty": "Записів синхронізації ще немає.",
+      "connection": {
+        "connected": "✅ Підключено",
+        "failed": "❌ Помилка підключення"
+      },
+      "fields": {
+        "spreadsheetId": "ID таблиці",
+        "spreadsheetTitle": "Назва таблиці",
+        "sheetName": "Назва аркуша",
+        "totalRows": "Усього рядків",
+        "worksheetName": "Назва аркуша",
+        "headerRow": "Рядок заголовків",
+        "autoSync": "Автосинхронізація",
+        "syncInterval": "Інтервал синхронізації",
+        "account": "Акаунт",
+        "syncType": "Тип синхронізації"
+      },
+      "placeholders": {
+        "spreadsheetId": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms",
+        "worksheetName": "Recruitment Pipeline"
+      },
+      "hints": {
+        "autoSync": "Автоматично імпортувати нові рядки з обраним інтервалом."
+      },
+      "intervals": {
+        "15m": "Кожні 15 хвилин",
+        "30m": "Кожні 30 хвилин",
+        "1h": "Щогодини",
+        "6h": "Кожні 6 годин",
+        "24h": "Кожні 24 години"
+      },
+      "actions": {
+        "testConnection": "Перевірити підключення",
+        "previewCandidates": "Переглянути кандидатів",
+        "importSelected": "Імпортувати вибрані",
+        "importAllNew": "Імпортувати всі нові",
+        "saveSettings": "Зберегти налаштування",
+        "syncNow": "Синхронізувати"
+      },
+      "import": {
+        "loading": "Імпорт кандидатів…",
+        "failed": "Імпорт не вдався. Спробуйте ще раз.",
+        "toastSummary": "Імпортовано: {imported} нових, {duplicates} дублікатів, {failed} помилок"
+      },
+      "preview": {
+        "title": "Попередній перегляд кандидатів",
+        "description": "Перегляньте рядки з Google Sheets. Виберіть рядки для імпорту в пул кандидатів.",
+        "loading": "Завантаження рядків з Google Sheets…",
+        "placeholder": "Натисніть «Переглянути кандидатів», щоб завантажити рядки з підключеної таблиці.",
+        "empty": "У таблиці не знайдено рядків кандидатів.",
+        "loadFailed": "Не вдалося завантажити попередній перегляд.",
+        "newBadge": "НОВИЙ",
+        "alreadyExists": "Вже існує",
+        "imported": "Імпортовано",
+        "failed": "Помилка",
+        "viewExisting": "Відкрити існуючого кандидата",
+        "viewImported": "Відкрити імпортованого кандидата",
+        "selectAll": "Вибрати всі рядки для імпорту",
+        "selectRow": "Вибрати {name}",
+        "columns": {
+          "fullName": "Повне ім’я",
+          "phone": "Телефон",
+          "email": "Email",
+          "appliedPosition": "Позиція",
+          "submissionDate": "Дата подання",
+          "status": "Статус"
+        }
+      },
+      "syncLog": {
+        "date": "Дата",
+        "imported": "Імпортовано",
+        "duplicates": "Дублікати",
+        "errors": "Помилки"
+      },
+      "toast": {
+        "saved": "Налаштування Google Sheets збережено",
+        "saveFailed": "Не вдалося зберегти налаштування",
+        "testFailed": "Перевірка підключення не вдалася",
+        "synced": "Синхронізацію завершено — імпортовано {imported}, дублікатів {duplicates}, помилок {errors}",
+        "syncFailed": "Синхронізація не вдалася. Перевірте підключення та спробуйте знову."
+      }
+    },
+    "googleDrive": {
+      "name": "Google Drive",
+      "description": "Зберігання та синхронізація документів кандидатів, резюме та оферів.",
+      "category": "Сховище"
+    },
+    "jira": {
+      "name": "Jira",
+      "description": "Створення та відстеження перевірок безпеки, onboarding-задач і hiring-тікетів.",
+      "category": "Управління проєктами"
+    },
+    "cleverstaff": {
+      "name": "CleverStaff",
+      "description": "Імпорт кандидатів і вакансій з CleverStaff у вашу воронку.",
+      "category": "ATS"
+    },
+    "futureApis": {
+      "name": "Майбутні API",
+      "description": "Заглушка для майбутніх інтеграцій, зокрема Make.com, вебхуків і custom API.",
+      "category": "Розширюваність"
+    }
+  },
+  "dataCenter": {
+    "title": "Центр даних",
+    "subtitle": "Центральний вузол для імпорту, експорту та синхронізації рекрутингових даних у робочому просторі.",
+    "connectedSummary": "Активні джерела імпорту",
+    "lastImport": "Останній імпорт",
+    "lastExport": "Останній експорт",
+    "importedRecords": "Імпортовано записів",
+    "exportedRecords": "Експортовано записів",
+    "errors": "Помилки",
+    "neverImported": "Ще не імпортовано",
+    "neverExported": "Ще не експортовано",
+    "open": "Відкрити",
+    "openComingSoon": "Налаштування {name} незабаром будуть доступні.",
+    "sourceLabel": "Джерело",
+    "status": {
+      "connected": "Підключено",
+      "notConnected": "Не підключено"
+    },
+    "tabs": {
+      "imports": "Імпорт",
+      "exports": "Експорт",
+      "synchronization": "Синхронізація",
+      "logs": "Журнал"
+    },
+    "imports": {
+      "googleForms": {
+        "name": "Google Forms",
+        "description": "Імпорт відповідей кандидатів безпосередньо з пов’язаних Google Forms."
+      },
+      "googleSheets": {
+        "name": "Google Sheets",
+        "description": "Синхронізація рядків зі спільних таблиць у воронку кандидатів."
+      },
+      "csvImport": {
+        "name": "Імпорт CSV",
+        "description": "Завантаження CSV-файлів для масового імпорту кандидатів і заявок."
+      },
+      "excelImport": {
+        "name": "Імпорт Excel",
+        "description": "Імпорт структурованих Excel-файлів із зіставленими колонками та валідацією."
+      }
+    },
+    "exports": {
+      "googleSheets": {
+        "name": "Експорт у Google Sheets",
+        "description": "Надсилання знімків воронки та метрик найму в спільні таблиці."
+      },
+      "csvExport": {
+        "name": "Експорт CSV",
+        "description": "Завантаження відфільтрованих списків кандидатів і звітів у CSV."
+      },
+      "excelExport": {
+        "name": "Експорт Excel",
+        "description": "Експорт робочих книг для офлайн-аналізу та обміну."
+      }
+    },
+    "sources": {
+      "google-forms": "Google Forms",
+      "google-sheets": "Google Sheets",
+      "csv-import": "Імпорт CSV",
+      "excel-import": "Імпорт Excel",
+      "csv-export": "Експорт CSV",
+      "excel-export": "Експорт Excel",
+      "synchronization": "Синхронізація"
+    },
+    "sync": {
+      "recentSyncs": "Останні синхронізації",
+      "recentSyncsHint": "Завершені синхронізації за останні 24 години",
+      "pendingImports": "Очікуючі імпорти",
+      "pendingImportsHint": "Файли та відповіді в черзі на обробку",
+      "duplicates": "Дублікати",
+      "duplicatesHint": "Записи, позначені для перевірки злиття",
+      "errors": "Помилки",
+      "errorsHint": "Невдалі імпорти та конфлікти синхронізації",
+      "successRate": "Успішність",
+      "successRateHint": "Частка успішних синхронізацій за тиждень",
+      "last24h": "За 24 год",
+      "awaitingReview": "Очікує перевірки",
+      "needsMerge": "Потребує злиття",
+      "failedRuns": "Невдалі запуски",
+      "healthTitle": "Стан синхронізації",
+      "healthDescription": "Більшість пайплайнів у нормі. Перегляньте дублікати кандидатів і невдалі CSV-рядки у вкладці Журнал."
+    },
+    "logs": {
+      "columns": {
+        "timestamp": "Час",
+        "source": "Джерело",
+        "action": "Дія",
+        "status": "Статус"
+      },
+      "status": {
+        "success": "Успіх",
+        "failed": "Помилка",
+        "warning": "Попередження",
+        "pending": "Очікує"
+      },
+      "actions": {
+        "importCompleted": "Імпорт успішно завершено",
+        "newResponsesImported": "Імпортовано нові відповіді форми",
+        "duplicateReview": "Дублікати позначено для перевірки",
+        "importFailed": "Імпорт не вдався — некоректний формат рядка",
+        "exportCompleted": "Експорт успішно завершено",
+        "scheduledSync": "Заплановану синхронізацію завершено",
+        "connectionPending": "Налаштування підключення очікується",
+        "batchReconciled": "Пакетне узгодження завершено"
+      },
+      "empty": {
+        "title": "Активності ще немає",
+        "description": "Події імпорту, експорту та синхронізації з’являться тут."
+      }
+    }
+  },
+  "departments": {
+    "title": "Відділи",
+    "subtitle": "Перегляд організаційних підрозділів."
+  },
+  "xray": {
+    "eyebrow": "Пошук талантів",
+    "title": "X-Ray пошук",
+    "subtitle": "Пошук кандидатів через відкриті джерела",
+    "form": {
+      "sectionTitle": "Параметри пошуку",
+      "sectionHint": "Назва + навичка або місто + щонайменше одне джерело",
+      "name": "Кого шукаємо?",
+      "namePlaceholder": "Test Technician",
+      "mandatorySkills": "Обов'язкові навички",
+      "skills": "Ключові слова",
+      "skillsPlaceholder": "Введіть ключове слово...",
+      "locations": "Місто пошуку",
+      "locationsPlaceholder": "Введіть місто...",
+      "sources": "Де шукати?",
+      "chooseSources": "Оберіть хоча б одне джерело",
+      "exclude": "Виключити слова",
+      "excludeOptional": "(необов'язково)",
+      "excludePlaceholder": "recruiter, course, junior...",
+      "mode": "Режим",
+      "submit": "Пошук",
+      "searching": "Шукаємо...",
+      "required": "Обов'язково"
+    },
+    "queries": {
+      "toggle": "Показати сформовані X-Ray запити",
+      "copy": "Копіювати",
+      "copied": "Скопійовано"
+    },
+    "state": {
+      "idleTitle": "Готові до пошуку",
+      "idle": "Вкажіть посаду, додайте навичку або місто, оберіть джерела й запустіть пошук.",
+      "loading": "Шукаємо...",
+      "errorFallback": "Не вдалося виконати пошук. Перевірте з'єднання і спробуйте ще раз.",
+      "missingApiKey": "Створіть файл .env.local за зразком, додайте SERPER_API_KEY і перезапустіть npm run dev."
+    },
+    "results": {
+      "sectionTitle": "Результати пошуку",
+      "found": "Знайдено кандидатів: {count}",
+      "shown": "Показано: {count}",
+      "duration": "Час виконання: {duration}",
+      "sourceErrors": "Частина джерел не повернула результати:",
+      "emptyTitle": "Кандидатів не знайдено",
+      "empty": "Спробуйте змінити посаду, навичку, місто або джерела.",
+      "clearFilters": "Очистити фільтри",
+      "loadMore": "Показати ще",
+      "loadingMore": "Завантажуємо...",
+      "end": "Більше результатів за цим запитом немає.",
+      "limitEnd": "Досягнуто максимальну кількість результатів, доступну пошуковим сервісом."
+    },
+    "history": {
+      "title": "Історія пошуків",
+      "empty": "Тут з’являться ваші останні 10 пошуків.",
+      "delete": "Видалити {name}",
+      "restore": "Відновити пошук"
+    },
+    "analytics": {
+      "title": "Активність X-Ray",
+      "description": "Ваша активність у пошуку за обраний період",
+      "searches": "Пошуки",
+      "resultsFound": "Знайдено результатів",
+      "profileOpens": "Перегляди профілів",
+      "originalOpens": "Відкрито оригіналів",
+      "uniqueQueries": "Унікальні запити",
+      "avgResults": "Середньо результатів / пошук",
+      "avgDuration": "Середній час пошуку",
+      "bySource": "Активність за джерелами",
+      "noData": "За цей період активності X-Ray ще немає.",
+      "lastActivity": "Остання активність: {date}",
+      "error": "Не вдалося завантажити статистику X-Ray.",
+      "open": "Відкрити X-Ray"
+    },
+    "status": {
+      "live": "Доступна",
+      "generated": "Згенеровано",
+      "unavailable": "Недоступна",
+      "unknown": "Не підтверджено"
+    },
+    "preview": {
+      "candidate": "Перегляд кандидата",
+      "snapshot": "Generated Snapshot",
+      "snapshotWarning": "Оригінальна сторінка недоступна",
+      "live": "Оригінальна сторінка доступна.",
+      "generated": "Інформацію отримано з результату пошуку; оригінальна сторінка недоступна.",
+      "unavailable": "Оригінальна сторінка зараз недоступна.",
+      "unknown": "Статус оригінальної сторінки ще не підтверджено.",
+      "location": "Локація",
+      "skills": "Ключові навички",
+      "info": "Інформація з профілю",
+      "noInfo": "Пошук повернув лише заголовок. Інших даних немає.",
+      "openOriginal": "Відкрити оригінал",
+      "close": "Закрити"
+    },
+    "chip": {
+      "remove": "Видалити {value}"
+    },
+    "sources": {
+      "all": "Всі ресурси",
+      "choose": "Оберіть ресурси",
+      "remove": "Прибрати {label}"
+    }
+  },
+  "superAdmin": {
+    "eyebrow": "Супер адміністратор",
+    "subtitle": "Моніторинг користувачів, інтеграцій і стану системи без рекрутингових процесів.",
+    "stats": {
+      "totalUsers": "Усього користувачів",
+      "activeUsers": "Активні користувачі",
+      "pendingUsers": "Очікують активації",
+      "integrations": "Підключені інтеграції"
+    },
+    "roleDistribution": {
+      "title": "Користувачі за ролями",
+      "description": "Поточний розподіл облікових записів."
+    },
+    "integrations": {
+      "title": "Інтеграції",
+      "description": "Стан підключення основних сервісів ATS.",
+      "open": "Відкрити",
+      "status": {
+        "connected": "Підключено",
+        "disconnected": "Відключено"
+      }
+    },
+    "errors": {
+      "title": "Системні помилки",
+      "description": "Останні технічні збої, які потребують уваги.",
+      "empty": "Немає нещодавніх системних помилок."
+    },
+    "events": {
+      "title": "Технічні події",
+      "description": "Остання активність конфігурації та інтеграцій.",
+      "severity": {
+        "info": "Інфо",
+        "warning": "Попередження",
+        "error": "Помилка"
+      }
+    },
+    "rolesPage": {
+      "title": "Ролі та дозволи",
+      "description": "Створюйте ролі, налаштовуйте дії модулів і видимість даних без змін у коді.",
+      "resetDefaults": "Скинути стандарт",
+      "newRole": "Нова роль",
+      "systemRole": "Системна",
+      "protectedRole": "Захищена",
+      "protectedHint": "Ця системна роль завжди надає повний доступ і не може бути змінена, вимкнена, дубльована чи видалена.",
+      "customRole": "Власна",
+      "active": "Активна",
+      "inactive": "Неактивна",
+      "assignedUsers": "Призначено користувачів: {count}",
+      "permissionsCount": "Дозволів: {count}",
+      "edit": "Редагувати",
+      "duplicate": "Дублювати",
+      "activate": "Активувати",
+      "deactivate": "Деактивувати",
+      "delete": "Видалити",
+      "cancel": "Скасувати",
+      "deleteConfirm": {
+        "title": "Видалити роль",
+        "description": "Видалити «{name}»? Користувачі з цією роллю втратять її доступ."
+      },
+      "resetConfirm": {
+        "title": "Скинути каталог ролей",
+        "description": "Відновити системні ролі та видалити власні? Історію аудиту буде збережено."
+      },
+      "toast": {
+        "created": "Роль створено",
+        "updated": "Роль оновлено",
+        "duplicated": "Роль дубльовано",
+        "activated": "Роль активовано",
+        "deactivated": "Роль деактивовано",
+        "deleted": "Роль видалено",
+        "reset": "Стандартні ролі відновлено"
+      },
+      "editor": {
+        "createTitle": "Нова роль",
+        "createDescription": "Визначте назву ролі, дії та видимість даних.",
+        "editTitle": "Редагування ролі",
+        "editDescription": "Оновіть дії та видимість даних для цієї ролі.",
+        "name": "Назва ролі",
+        "namePlaceholder": "напр. Інтерв'юер",
+        "description": "Опис",
+        "descriptionPlaceholder": "За що відповідає ця роль",
+        "permissionsTitle": "Дії модулів",
+        "permissionsDescription": "Виберіть дії, які може виконувати ця роль.",
+        "selectModule": "Вибрати все",
+        "clearModule": "Очистити",
+        "scopesTitle": "Видимість даних",
+        "scopesDescription": "Виберіть стандартну область даних для кожного модуля.",
+        "validation": {
+          "nameRequired": "Назва ролі обов'язкова"
+        },
+        "created": "Роль створено",
+        "updated": "Роль оновлено"
+      }
+    },
+    "auditPage": {
+      "title": "Журнал аудиту доступу",
+      "description": "Адміністративні зміни та зміни контролю доступу в цьому робочому просторі.",
+      "empty": {
+        "title": "Подій аудиту немає",
+        "description": "Зміни ролей і дозволів з'являться тут."
+      },
+      "columns": {
+        "when": "Коли",
+        "action": "Дія",
+        "actor": "Хто",
+        "target": "Об'єкт",
+        "details": "Деталі"
+      },
+      "targetTypes": {
+        "role": "Роль",
+        "user": "Користувач"
+      },
+      "showDetails": "Показати деталі",
+      "hideDetails": "Приховати деталі",
+      "actions": {
+        "role_created": "Роль створено",
+        "role_updated": "Роль оновлено",
+        "role_duplicated": "Роль дубльовано",
+        "role_activated": "Роль активовано",
+        "role_deactivated": "Роль деактивовано",
+        "role_deleted": "Роль видалено",
+        "user_role_assigned": "Призначено роль користувачу",
+        "user_overrides_updated": "Оновлено перевизначення користувача",
+        "user_scope_updated": "Оновлено область даних користувача",
+        "impersonation_started": "Розпочато імперсонацію",
+        "impersonation_exited": "Завершено імперсонацію",
+        "impersonation_expired": "Термін імперсонації закінчився",
+        "impersonation_denied": "Імперсонацію заборонено"
+      }
+    }
+  },
+  "impersonation": {
+    "action": {
+      "menu": "Переглянути як користувач",
+      "title": "Відкрити тимчасову сесію",
+      "description": "Захищена сесія з аудитом відкриється в новій вкладці. Ваша сесія залишається активною тут.",
+      "reasonLabel": "Причина (необов'язково)",
+      "reasonPlaceholder": "Навіщо потрібен цей доступ?",
+      "start": "Відкрити в новій вкладці",
+      "starting": "Відкриття…",
+      "success": "Сесію імперсонації відкрито в новій вкладці.",
+      "error": "Не вдалося розпочати сесію імперсонації.",
+      "popupBlocked": "Дозвольте спливні вікна, щоб відкрити сесію імперсонації."
+    },
+    "banner": {
+      "title": "Імперсонація активна",
+      "description": "Перегляд як {name} до {time}. Усі дії фіксуються в журналі аудиту.",
+      "exit": "Завершити імперсонацію",
+      "exiting": "Завершення…",
+      "expired": "Термін сесії імперсонації закінчився.",
+      "preparing": "Підготовка захищеної сесії…",
+      "exitError": "Не вдалося завершити сесію. Спробуйте ще раз."
+    },
+    "enter": {
+      "title": "Підготовка захищеної сесії",
+      "description": "Перевіряємо одноразове посилання імперсонації…",
+      "errorTitle": "Не вдалося розпочати сесію",
+      "back": "Повернутися на панель"
+    }
+  },
+  "analyticsPage": {
+    "title": "Аналітика",
+    "subtitle": "Досліджуйте ефективність рекрутингу за показниками, вимірами та періодами",
+    "view": {
+      "visual": "Візуальний",
+      "table": "Таблиця"
+    },
+    "filters": {
+      "title": "Фільтри",
+      "period": "Період",
+      "recruiter": "Рекрутер",
+      "department": "Підрозділ",
+      "vacancy": "Вакансія",
+      "source": "Джерело",
+      "seniority": "Seniority",
+      "all": "Усі",
+      "reset": "Скинути фільтри"
+    },
+    "presets": {
+      "day": "День",
+      "range": "Діапазон",
+      "month": "Місяць",
+      "months": "Місяці",
+      "quarter": "Квартал",
+      "year": "Рік",
+      "custom": "Власний"
+    },
+    "period": {
+      "from": "З",
+      "to": "По",
+      "months": "Місяці"
+    },
+    "metrics": {
+      "title": "Показники"
+    },
+    "breakdown": {
+      "title": "Розподіл",
+      "dimension": "Вимір"
+    },
+    "empty": "Немає даних аналітики за обраними фільтрами.",
+    "loading": "Завантаження аналітики…",
+    "error": "Не вдалося завантажити дані аналітики.",
+    "retry": "Повторити",
+    "export": {
+      "csv": "CSV",
+      "excel": "Excel",
+      "pdf": "PDF"
+    },
+    "report": {
+      "title": "Конструктор звітів",
+      "name": "Назва звіту",
+      "metrics": "Показники",
+      "grouping": "Групування",
+      "chartType": "Тип діаграми",
+      "save": "Зберегти звіт",
+      "update": "Оновити звіт",
+      "saved": "Звіт збережено.",
+      "updated": "Звіт оновлено.",
+      "deleted": "Звіт видалено.",
+      "new": "Новий звіт",
+      "delete": "Видалити звіт",
+      "empty": "Збережених звітів ще немає.",
+      "personal": "Особисті",
+      "shared": "Спільні",
+      "selectTemplate": "Виберіть шаблон звіту"
+    },
+    "chart": {
+      "bar": "Стовпчаста діаграма",
+      "pie": "Кругова діаграма",
+      "line": "Лінійна діаграма"
+    },
+    "table": {
+      "metric": "Показник",
+      "category": "Категорія",
+      "value": "Значення"
+    },
+    "drilldown": {
+      "title": "Деталі",
+      "empty": "Для цього вибору немає доступних деталей."
+    }
+  }
+}
